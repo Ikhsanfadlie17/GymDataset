@@ -1,0 +1,3812 @@
+name,label,primary_label
+Weight Training,ScienceConcept,EXERCISE
+Chest Muscle Formation,ScienceConcept,OUTCOME
+Chest Muscle,ScienceConcept,PHYSIOLOGY
+Strength Training,ScienceConcept,PROGRAMMING
+Resistance Training,ScienceConcept,PROGRAMMING
+Fitness Center,ScienceConcept,
+Progressive Overload,ScienceConcept,TRAINING_VARIABLE
+Training Volume,ScienceConcept,TRAINING_VARIABLE
+Rest Interval,ScienceConcept,TRAINING_VARIABLE
+Protein Synthesis,ScienceConcept,PHYSIOLOGY
+Type II Fiber,ScienceConcept,PHYSIOLOGY
+DOMS,ScienceConcept,RECOVERY
+Neural Adaptation,ScienceConcept,MECHANISM
+Periodization,ScienceConcept,PROGRAMMING
+Chest Day,ScienceConcept,PROGRAMMING
+Incline Bench Press,ScienceConcept,EXERCISE
+Dumbbell Bench Press,ScienceConcept,EXERCISE
+Dip,ScienceConcept,EXERCISE
+Chest Fly,ScienceConcept,EXERCISE
+Muscle Development,ScienceConcept,OUTCOME
+Intensity,ScienceConcept,TRAINING_VARIABLE
+Recovery Time,ScienceConcept,RECOVERY
+Muscle Fatigue,ScienceConcept,PHYSIOLOGY
+Repetition Maximum,ScienceConcept,TRAINING_VARIABLE
+Mechanical Tension,ScienceConcept,MECHANISM
+Bench Press,ScienceConcept,EXERCISE
+Training Program,ScienceConcept,PROGRAMMING
+Muscle Quality,ScienceConcept,OUTCOME
+Recovery,ScienceConcept,RECOVERY
+Set System,ScienceConcept,PROGRAMMING
+Squat,ScienceConcept,EXERCISE
+Hypertrophy,ScienceConcept,OUTCOME
+Training Frequency,ScienceConcept,TRAINING_VARIABLE
+Muscle Fiber,ScienceConcept,PHYSIOLOGY
+Muscle Strength,ScienceConcept,OUTCOME
+Resistance,ScienceConcept,TRAINING_VARIABLE
+Protein Accumulation,ScienceConcept,PHYSIOLOGY
+Skeletal Muscle,ScienceConcept,PHYSIOLOGY
+Muscle Hypertrophy,ScienceConcept,OUTCOME
+Motor Unit Recruitment,ScienceConcept,MECHANISM
+Metabolic Stress,ScienceConcept,MECHANISM
+Isometric Contraction,ScienceConcept,MECHANISM
+Isotonic Contraction,ScienceConcept,MECHANISM
+Repetition Range,ScienceConcept,TRAINING_VARIABLE
+Proper Technique,ScienceConcept,EXERCISE
+Deadlift,ScienceConcept,EXERCISE
+Flat Bench Press,ScienceConcept,EXERCISE
+Leg Press,ScienceConcept,EXERCISE
+Pull Up,ScienceConcept,EXERCISE
+Dumbell Press,ScienceConcept,EXERCISE
+Concentration Curl,ScienceConcept,EXERCISE
+Standing Calf Raises,ScienceConcept,EXERCISE
+Periodized Training,ScienceConcept,PROGRAMMING
+Strength Training Programme,ScienceConcept,PROGRAMMING
+Progressive Resistance Exercise,ScienceConcept,EXERCISE
+Strength Building Exercises,ScienceConcept,EXERCISE
+Hand-held Weights,ScienceConcept,TRAINING_VARIABLE
+Weighted Packs,ScienceConcept,TRAINING_VARIABLE
+Training With Weights,ScienceConcept,PROGRAMMING
+Muscle Force Production,ScienceConcept,MECHANISM
+Heavy Weights,ScienceConcept,TRAINING_VARIABLE
+Muscular Growth,ScienceConcept,OUTCOME
+Power Lifting,ScienceConcept,PROGRAMMING
+Proper Lifting Technique,ScienceConcept,EXERCISE
+Maximal Efforts,ScienceConcept,TRAINING_VARIABLE
+Resistance Exercise,ScienceConcept,EXERCISE
+Sargent Vertical Jump Test,ScienceConcept,EXERCISE
+Skeletal Muscle Structure,ScienceConcept,PHYSIOLOGY
+Muscle Growth,ScienceConcept,OUTCOME
+Isometric Exercise,ScienceConcept,EXERCISE
+Resistance Exercise Prescription,ScienceConcept,PROGRAMMING
+Muscle Actions,ScienceConcept,MECHANISM
+Isometric Action,ScienceConcept,MECHANISM
+Concentric Action,ScienceConcept,MECHANISM
+Eccentric Action,ScienceConcept,MECHANISM
+Stretch-Shortening Cycle,ScienceConcept,MECHANISM
+Fast Twitch Fibers,ScienceConcept,PHYSIOLOGY
+Slow Twitch Fibers,ScienceConcept,PHYSIOLOGY
+Size Principle,ScienceConcept,MECHANISM
+Firing Rate,ScienceConcept,MECHANISM
+Stretch Reflex,ScienceConcept,MECHANISM
+Muscle Cross-Sectional Area,ScienceConcept,PHYSIOLOGY
+Fast Twitch Fibres,ScienceConcept,PHYSIOLOGY
+Slow Twitch Fibres,ScienceConcept,PHYSIOLOGY
+Agonist Muscle,ScienceConcept,MECHANISM
+Golgi Tendon Organ,ScienceConcept,MECHANISM
+Muscle Fibre Type,ScienceConcept,PHYSIOLOGY
+Training Adaptation,ScienceConcept,OUTCOME
+Heavy Strength Training,ScienceConcept,PROGRAMMING
+Specificity,ScienceConcept,MECHANISM
+Minimum Intensity,ScienceConcept,TRAINING_VARIABLE
+Progressive Resistance Training,ScienceConcept,PROGRAMMING
+Increased Strength,ScienceConcept,OUTCOME
+Training Variation,ScienceConcept,PROGRAMMING
+Muscle Size,ScienceConcept,OUTCOME
+Antagonist Coactivation,ScienceConcept,MECHANISM
+Repetitions,ScienceConcept,TRAINING_VARIABLE
+1 RM,ScienceConcept,TRAINING_VARIABLE
+Muscular Failure,ScienceConcept,MECHANISM
+Strength Quality,ScienceConcept,OUTCOME
+Genetic Potential,ScienceConcept,PHYSIOLOGY
+Muscle Fiber Type,ScienceConcept,PHYSIOLOGY
+Testosterone Secretion,ScienceConcept,PHYSIOLOGY
+Training Experience,ScienceConcept,
+Strength Adaptation,ScienceConcept,OUTCOME
+Strength Gain,ScienceConcept,OUTCOME
+Strength Increases,ScienceConcept,OUTCOME
+Isometric Strength,ScienceConcept,OUTCOME
+Aerobic Endurance Exercise,ScienceConcept,PROGRAMMING
+High Intensity,ScienceConcept,TRAINING_VARIABLE
+Aerobic Endurance,ScienceConcept,OUTCOME
+Training Goals,ScienceConcept,OUTCOME
+Overtraining Stress,ScienceConcept,RECOVERY
+Vertical Jump,ScienceConcept,EXERCISE
+Performance Capacity,ScienceConcept,OUTCOME
+Variation in Training,ScienceConcept,PROGRAMMING
+Intensity and Volume,ScienceConcept,TRAINING_VARIABLE
+Active Insufficiency,ScienceConcept,MECHANISM
+Seated Calf Raise,ScienceConcept,EXERCISE
+Standing Calf Raise,ScienceConcept,EXERCISE
+Passive Insufficiency,ScienceConcept,PHYSIOLOGY
+Task-Specific Strength,ScienceConcept,OUTCOME
+Heavy Slow Resistance Training,ScienceConcept,PROGRAMMING
+Explosive Strength,ScienceConcept,OUTCOME
+Neuro-Muscular Performance,ScienceConcept,OUTCOME
+Training-Induced Adaptations,ScienceConcept,OUTCOME
+Maximal Force,ScienceConcept,OUTCOME
+Power Training,ScienceConcept,PROGRAMMING
+Corticospinal Drive,ScienceConcept,MECHANISM
+Antagonist Muscles,ScienceConcept,PHYSIOLOGY
+Electromyographic Activity,ScienceConcept,MECHANISM
+Muscle Biopsy,ScienceConcept,
+Heavy Resistance Training,ScienceConcept,PROGRAMMING
+Acute Fatigue,ScienceConcept,RECOVERY
+Neural Activation,ScienceConcept,MECHANISM
+High Loads,ScienceConcept,TRAINING_VARIABLE
+Explosive Force Production,ScienceConcept,MECHANISM
+Recovery Between Sets,ScienceConcept,RECOVERY
+High Volume,ScienceConcept,TRAINING_VARIABLE
+High-Volume Training,ScienceConcept,TRAINING_VARIABLE
+Maximal Voluntary Activation,ScienceConcept,MECHANISM
+Basal Serum Testosterone,ScienceConcept,PHYSIOLOGY
+Explosive Training,ScienceConcept,PROGRAMMING
+Recovery After Explosive Protocols,ScienceConcept,RECOVERY
+Strength Gains,ScienceConcept,OUTCOME
+Increased EMG,ScienceConcept,MECHANISM
+Neural Adaptations,ScienceConcept,MECHANISM
+Explosive Resistance Training,ScienceConcept,PROGRAMMING
+Neural Input,ScienceConcept,MECHANISM
+Muscular Hypertrophy,ScienceConcept,OUTCOME
+Strength Training Regimens,ScienceConcept,PROGRAMMING
+Maximal EMG,ScienceConcept,MECHANISM
+Training Intensity,ScienceConcept,TRAINING_VARIABLE
+Explosive Strength Training,ScienceConcept,PROGRAMMING
+Submaximal Loads,ScienceConcept,TRAINING_VARIABLE
+Nervous System,ScienceConcept,PHYSIOLOGY
+High Tension,ScienceConcept,MECHANISM
+Heavy Loads,ScienceConcept,TRAINING_VARIABLE
+Multiple Repetitions,ScienceConcept,TRAINING_VARIABLE
+Hormonal Differences,ScienceConcept,PHYSIOLOGY
+Testosterone Levels,ScienceConcept,PHYSIOLOGY
+Progressive Strength Training,ScienceConcept,PROGRAMMING
+Isometric Strength Training,ScienceConcept,PROGRAMMING
+Maximal Contractions,ScienceConcept,MECHANISM
+Training Regimen,ScienceConcept,PROGRAMMING
+High Tension Isometric Training,ScienceConcept,MECHANISM
+Concentric Strength Training,ScienceConcept,PROGRAMMING
+Isokinetic Strength Training,ScienceConcept,PROGRAMMING
+Eccentric Strength Training,ScienceConcept,PROGRAMMING
+High Tension Eccentric Training,ScienceConcept,MECHANISM
+Training Specificity,ScienceConcept,PROGRAMMING
+Initial Training Phases,ScienceConcept,PROGRAMMING
+Eccentric Exercises,ScienceConcept,EXERCISE
+Different Contraction Types,ScienceConcept,MECHANISM
+Maximal Muscle Force,ScienceConcept,OUTCOME
+Strength Development,ScienceConcept,PROGRAMMING
+Concentric Training Contractions,ScienceConcept,MECHANISM
+High Training Loads,ScienceConcept,TRAINING_VARIABLE
+Eccentric Training Actions,ScienceConcept,MECHANISM
+Specificity of Strength Training,ScienceConcept,PROGRAMMING
+High Force Portions,ScienceConcept,MECHANISM
+Training Conditions,ScienceConcept,
+High Tension Contractions,ScienceConcept,MECHANISM
+Resistance Training Programmes,ScienceConcept,PROGRAMMING
+Stretch-Shortening Cycle Exercises,ScienceConcept,EXERCISE
+Training Loads,ScienceConcept,TRAINING_VARIABLE
+Power-Type Strength Training,ScienceConcept,PROGRAMMING
+Muscle Elasticity,ScienceConcept,PHYSIOLOGY
+Proper Training,ScienceConcept,PROGRAMMING
+Training Variables,ScienceConcept,TRAINING_VARIABLE
+Ballistic Lifting,ScienceConcept,MECHANISM
+Strength Training Volume,ScienceConcept,TRAINING_VARIABLE
+Neuromuscular Adaptations,ScienceConcept,MECHANISM
+Electromyographic Changes,ScienceConcept,MECHANISM
+Heavy Resistance Exercise,ScienceConcept,EXERCISE
+Individualized Programmes,ScienceConcept,PROGRAMMING
+Variation,ScienceConcept,PROGRAMMING
+Exercise Prescription,ScienceConcept,PROGRAMMING
+Window of Adaptation,ScienceConcept,MECHANISM
+Prioritization of Training,ScienceConcept,PROGRAMMING
+Overtraining,ScienceConcept,RECOVERY
+Training Programmes,ScienceConcept,PROGRAMMING
+Resistance Training Programme,ScienceConcept,PROGRAMMING
+Quality Of Training,ScienceConcept,
+Overtraining Syndrome,ScienceConcept,RECOVERY
+Supplementary Exercises,ScienceConcept,EXERCISE
+Successful Recovery,ScienceConcept,RECOVERY
+Training Technologies,ScienceConcept,
+Full Range of Motion,ScienceConcept,TRAINING_VARIABLE
+Biomechanical Analysis,ScienceConcept,MECHANISM
+EMG Activity,ScienceConcept,MECHANISM
+Transfer Specificity,ScienceConcept,PROGRAMMING
+1-RM Strength,ScienceConcept,OUTCOME
+Optimal Training Programme,ScienceConcept,PROGRAMMING
+Energy Sources,ScienceConcept,PHYSIOLOGY
+Muscular Endurance,ScienceConcept,OUTCOME
+Muscle Action,ScienceConcept,MECHANISM
+Elite Power Lifters,ScienceConcept,
+Isometric Training,ScienceConcept,PROGRAMMING
+Prehabilitation,ScienceConcept,RECOVERY
+Acute Programme Variables,ScienceConcept,TRAINING_VARIABLE
+Weight Training Systems,ScienceConcept,PROGRAMMING
+Choice of Exercise,ScienceConcept,PROGRAMMING
+Structural Exercises,ScienceConcept,EXERCISE
+Multijoint Exercises,ScienceConcept,EXERCISE
+Primary Exercises,ScienceConcept,EXERCISE
+Assistance Exercises,ScienceConcept,PROGRAMMING
+Bicep Curl,ScienceConcept,EXERCISE
+Power Cleans,ScienceConcept,EXERCISE
+Deadlifts,ScienceConcept,EXERCISE
+Lunges,ScienceConcept,EXERCISE
+Strength Movements,ScienceConcept,EXERCISE
+Whole Body Exercises,ScienceConcept,EXERCISE
+Order Of Exercise,ScienceConcept,PROGRAMMING
+Larger Muscle Groups,ScienceConcept,
+Pre-Exhaustion Methods,ScienceConcept,PROGRAMMING
+Fatigue,ScienceConcept,RECOVERY
+Physiological Signal,ScienceConcept,PHYSIOLOGY
+Priority System,ScienceConcept,PROGRAMMING
+Power Type Exercises,ScienceConcept,EXERCISE
+Maximal Power,ScienceConcept,OUTCOME
+High Levels of Force,ScienceConcept,MECHANISM
+Poor Technique,ScienceConcept,
+Motor Skill Performance,ScienceConcept,OUTCOME
+Exercise Order,ScienceConcept,PROGRAMMING
+Pre-Exhaustion,ScienceConcept,MECHANISM
+Arm-to-Leg Ordering,ScienceConcept,PROGRAMMING
+Short Rest Periods,ScienceConcept,TRAINING_VARIABLE
+Number of Sets,ScienceConcept,TRAINING_VARIABLE
+Multiple Set Systems,ScienceConcept,PROGRAMMING
+Resistance Exercise Volume,ScienceConcept,TRAINING_VARIABLE
+Low Repetition Sets,ScienceConcept,TRAINING_VARIABLE
+Single Set Exercise,ScienceConcept,PROGRAMMING
+Rest Periods,ScienceConcept,TRAINING_VARIABLE
+Multiple Sets,ScienceConcept,TRAINING_VARIABLE
+Low-Volume Programmes,ScienceConcept,TRAINING_VARIABLE
+Short Rest Workouts,ScienceConcept,PROGRAMMING
+High Intensity Workouts,ScienceConcept,PROGRAMMING
+Rest Period Length,ScienceConcept,TRAINING_VARIABLE
+Training Acid-Base Aspects,ScienceConcept,PHYSIOLOGY
+Long Rest Periods,ScienceConcept,TRAINING_VARIABLE
+Resistance Used,ScienceConcept,TRAINING_VARIABLE
+Training RM Target,ScienceConcept,TRAINING_VARIABLE
+Short Rest,ScienceConcept,TRAINING_VARIABLE
+Moderate Rest,ScienceConcept,TRAINING_VARIABLE
+Long Rest,ScienceConcept,TRAINING_VARIABLE
+Percentage of 1 RM,ScienceConcept,TRAINING_VARIABLE
+RM Target Zone,ScienceConcept,TRAINING_VARIABLE
+3-5 RM Zone,ScienceConcept,TRAINING_VARIABLE
+Complete Failure,ScienceConcept,TRAINING_VARIABLE
+Larger Muscle Group Exercises,ScienceConcept,EXERCISE
+22 RM,ScienceConcept,TRAINING_VARIABLE
+Submaximal Load,ScienceConcept,TRAINING_VARIABLE
+Charts,ScienceConcept,
+Velocity of Movement,ScienceConcept,TRAINING_VARIABLE
+Force-Velocity Curve,ScienceConcept,MECHANISM
+Training Adaptations,ScienceConcept,OUTCOME
+Slow Speed Training,ScienceConcept,PROGRAMMING
+High Speed Training,ScienceConcept,PROGRAMMING
+Exercise Stimulus,ScienceConcept,MECHANISM
+Optimal Exercise Stimulus,ScienceConcept,MECHANISM
+Recovery Ability,ScienceConcept,RECOVERY
+Delayed Muscular Soreness,ScienceConcept,RECOVERY
+Periodized Training Cycles,ScienceConcept,PROGRAMMING
+Progression in Frequency,ScienceConcept,TRAINING_VARIABLE
+Rest Between Training Days,ScienceConcept,TRAINING_VARIABLE
+Excessive Soreness,ScienceConcept,RECOVERY
+Workout Loads,ScienceConcept,TRAINING_VARIABLE
+Exercise Intensity,ScienceConcept,TRAINING_VARIABLE
+Skill Training,ScienceConcept,PROGRAMMING
+Training Pattern,ScienceConcept,PROGRAMMING
+Repetitions Per Set,ScienceConcept,TRAINING_VARIABLE
+Sets Performed,ScienceConcept,TRAINING_VARIABLE
+Three Sets of Ten Repetitions,ScienceConcept,TRAINING_VARIABLE
+Blood Lactic Acid,ScienceConcept,PHYSIOLOGY
+Type I Fiber,ScienceConcept,PHYSIOLOGY
+Resistance Training Variables,ScienceConcept,TRAINING_VARIABLE
+Longer Rest Periods,ScienceConcept,TRAINING_VARIABLE
+Active Recovery,ScienceConcept,RECOVERY
+Hypertrophy Phase,ScienceConcept,PROGRAMMING
+Strength Phase,ScienceConcept,PROGRAMMING
+Power Phase,ScienceConcept,MECHANISM
+Peaking Phase,ScienceConcept,PROGRAMMING
+Repetitions per Set,ScienceConcept,TRAINING_VARIABLE
+Sets,ScienceConcept,TRAINING_VARIABLE
+Strength Power Periodization,ScienceConcept,PROGRAMMING
+Neural Factors,ScienceConcept,MECHANISM
+Type IIB Muscle Fibers,ScienceConcept,PHYSIOLOGY
+Short-Term Studies,ScienceConcept,
+Type IIB Transformation,ScienceConcept,MECHANISM
+Strength/Power Increases,ScienceConcept,OUTCOME
+Periodized Models,ScienceConcept,PROGRAMMING
+Periodization Model,ScienceConcept,PROGRAMMING
+Strength Comparisons,ScienceConcept,OUTCOME
+Multiset Programme,ScienceConcept,PROGRAMMING
+Single Set Programme,ScienceConcept,PROGRAMMING
+Undulating Periodization,ScienceConcept,PROGRAMMING
+Training Zones,ScienceConcept,TRAINING_VARIABLE
+Planned Rest Periods,ScienceConcept,TRAINING_VARIABLE
+Strength/Power Model,ScienceConcept,PROGRAMMING
+Undulating Model,ScienceConcept,PROGRAMMING
+Hypertrophy Training,ScienceConcept,PROGRAMMING
+Strength/Power Session,ScienceConcept,PROGRAMMING
+One-Set Programme,ScienceConcept,PROGRAMMING
+Periodized Programmes,ScienceConcept,PROGRAMMING
+Motor Performance,ScienceConcept,OUTCOME
+Progressive Resistance,ScienceConcept,TRAINING_VARIABLE
+Strength Power Training,ScienceConcept,PROGRAMMING
+Periodization of Training,ScienceConcept,PROGRAMMING
+General Adaptation Syndrome,ScienceConcept,PHYSIOLOGY
+Periodization Concepts,ScienceConcept,PROGRAMMING
+Macrocycle,ScienceConcept,PROGRAMMING
+Mesocycle,ScienceConcept,PROGRAMMING
+Microcycle,ScienceConcept,PROGRAMMING
+General Strength Training,ScienceConcept,PROGRAMMING
+Sport-Specific Training,ScienceConcept,PROGRAMMING
+Competition-Specific Training,ScienceConcept,PROGRAMMING
+General Preparatory Conditioning,ScienceConcept,PROGRAMMING
+Proper Progression,ScienceConcept,PROGRAMMING
+Base Programme,ScienceConcept,PROGRAMMING
+Teaching Proper Techniques,ScienceConcept,
+Power Output,ScienceConcept,OUTCOME
+Linear Periodization,ScienceConcept,PROGRAMMING
+Microcycle Variation,ScienceConcept,PROGRAMMING
+High-Volume Exercise,ScienceConcept,TRAINING_VARIABLE
+Periodized Programme,ScienceConcept,PROGRAMMING
+Heavier Weights,ScienceConcept,TRAINING_VARIABLE
+Active Recovery Phases,ScienceConcept,RECOVERY
+Linear Method,ScienceConcept,PROGRAMMING
+Non-Linear Periodized Programmes,ScienceConcept,PROGRAMMING
+Intensity Variation,ScienceConcept,TRAINING_VARIABLE
+Non-linear Programmes,ScienceConcept,PROGRAMMING
+Workout Rotation,ScienceConcept,PROGRAMMING
+Periodized Exercises,ScienceConcept,PROGRAMMING
+Supplementary Training,ScienceConcept,PROGRAMMING
+Exercise Technique,ScienceConcept,EXERCISE
+Circuit Format,ScienceConcept,PROGRAMMING
+Muscle Soreness,ScienceConcept,RECOVERY
+Muscle Glycogen,ScienceConcept,PHYSIOLOGY
+Knee Extensor Strength,ScienceConcept,OUTCOME
+Hip Extensor Contraction,ScienceConcept,MECHANISM
+Exercise Mode,ScienceConcept,EXERCISE
+Proprioceptive Reflexes,ScienceConcept,PHYSIOLOGY
+Joint Angles,ScienceConcept,TRAINING_VARIABLE
+Single Leg Exercises,ScienceConcept,EXERCISE
+Free Weights,ScienceConcept,EXERCISE
+Rate Of Force Development Training,ScienceConcept,PROGRAMMING
+Acceleration Training,ScienceConcept,PROGRAMMING
+Plyometric Training,ScienceConcept,PROGRAMMING
+Muscle Fibers,ScienceConcept,PHYSIOLOGY
+Non-Linear Periodization,ScienceConcept,PROGRAMMING
+Explosive Strength Phase,ScienceConcept,PROGRAMMING
+Maximum Force Phase,ScienceConcept,MECHANISM
+Plyometrics Training,ScienceConcept,PROGRAMMING
+Endurance Training,ScienceConcept,PROGRAMMING
+Distance Running,ScienceConcept,EXERCISE
+Mesocycles,ScienceConcept,PROGRAMMING
+Strength Cycle,ScienceConcept,PROGRAMMING
+Power Cycle,ScienceConcept,PROGRAMMING
+Systematic Variation,ScienceConcept,PROGRAMMING
+Physiological Systems,ScienceConcept,PHYSIOLOGY
+Concurrent Training,ScienceConcept,PROGRAMMING
+Heavy Squat Training,ScienceConcept,PROGRAMMING
+Lactate Threshold,ScienceConcept,PHYSIOLOGY
+Higher Threshold Fast Twitch Fibres,ScienceConcept,PHYSIOLOGY
+Dynamic Training Programmes,ScienceConcept,PROGRAMMING
+Needs Analysis,ScienceConcept,PROGRAMMING
+Upper Body Strength,ScienceConcept,OUTCOME
+Isometric Endurance,ScienceConcept,OUTCOME
+Push Component Exercise,ScienceConcept,EXERCISE
+Pull Component Exercise,ScienceConcept,EXERCISE
+Abdominal Exercises,ScienceConcept,EXERCISE
+Maintenance Programme,ScienceConcept,PROGRAMMING
+Plyometric Exercises,ScienceConcept,EXERCISE
+Non-Linear Progression,ScienceConcept,PROGRAMMING
+Closed Kinetic Chain,ScienceConcept,MECHANISM
+Strength and Power,ScienceConcept,OUTCOME
+Exercise Selection,ScienceConcept,PROGRAMMING
+Shoulder Injury,ScienceConcept,
+External Rotator Muscles,ScienceConcept,PHYSIOLOGY
+Hydrodynamic Drag Force,ScienceConcept,
+Shoulder Muscles,ScienceConcept,PHYSIOLOGY
+Injury Rehabilitation,ScienceConcept,RECOVERY
+Muscle Stabilization,ScienceConcept,MECHANISM
+Abdominal Workout,ScienceConcept,PROGRAMMING
+Single Arm Dumb-bell Bench Press,ScienceConcept,EXERCISE
+Muscular Strength,ScienceConcept,OUTCOME
+Weight Management,ScienceConcept,OUTCOME
+Injury Prevention,ScienceConcept,RECOVERY
+Physical Demands,ScienceConcept,
+Strength Conditioning,ScienceConcept,PROGRAMMING
+Metabolic Acidosis,ScienceConcept,PHYSIOLOGY
+Lactic Acid,ScienceConcept,PHYSIOLOGY
+Blood Lactate,ScienceConcept,PHYSIOLOGY
+Reduced pH,ScienceConcept,PHYSIOLOGY
+Interval Sprint Training,ScienceConcept,EXERCISE
+Lactic Acid Production,ScienceConcept,PHYSIOLOGY
+Muscle Mass,ScienceConcept,OUTCOME
+Circuit Training,ScienceConcept,PROGRAMMING
+Metabolic Maintenance,ScienceConcept,PHYSIOLOGY
+High Lactic Acid,ScienceConcept,PHYSIOLOGY
+Power Exercise,ScienceConcept,EXERCISE
+Individualized Program,ScienceConcept,PROGRAMMING
+Power Development,ScienceConcept,OUTCOME
+Non-linear Periodization,ScienceConcept,PROGRAMMING
+Rep Range,ScienceConcept,TRAINING_VARIABLE
+Resistance Exercise Programme,ScienceConcept,PROGRAMMING
+High Power Activities,ScienceConcept,OUTCOME
+Eccentric Strength,ScienceConcept,OUTCOME
+Jump Frequency,ScienceConcept,TRAINING_VARIABLE
+Anaerobic Energy Sources,ScienceConcept,PHYSIOLOGY
+Resistance Exercises,ScienceConcept,EXERCISE
+High Power Exercises,ScienceConcept,EXERCISE
+Closed Kinetic Chain Exercises,ScienceConcept,EXERCISE
+Common Injured Areas,ScienceConcept,
+Relative Training Intensity,ScienceConcept,TRAINING_VARIABLE
+Off-Season Mesocycle,ScienceConcept,PROGRAMMING
+In-Season Training Volume,ScienceConcept,PROGRAMMING
+Recovery Phase,ScienceConcept,RECOVERY
+Core Exercises,ScienceConcept,EXERCISE
+Hang Power Snatch,ScienceConcept,EXERCISE
+Push Press,ScienceConcept,EXERCISE
+Power Zone Muscles,ScienceConcept,PHYSIOLOGY
+Heaviest Loads,ScienceConcept,TRAINING_VARIABLE
+Front Squats,ScienceConcept,EXERCISE
+Leg Curls,ScienceConcept,EXERCISE
+Push Jerks,ScienceConcept,EXERCISE
+Resistance Exercise Protocol,ScienceConcept,PROGRAMMING
+High Repetitions,ScienceConcept,TRAINING_VARIABLE
+Variety in Resistance Training,ScienceConcept,PROGRAMMING
+Light and Heavy Days,ScienceConcept,PROGRAMMING
+Different Relative Intensity,ScienceConcept,TRAINING_VARIABLE
+"Cleans, Snatches, Push Jerks",ScienceConcept,EXERCISE
+Resistance Exercise Training Sessions,ScienceConcept,PROGRAMMING
+Light Training Days,ScienceConcept,PROGRAMMING
+Peak Strength and Power Condition,ScienceConcept,OUTCOME
+Muscle Contraction Speed,ScienceConcept,MECHANISM
+Acute Injury,ScienceConcept,RECOVERY
+Chronic Injury,ScienceConcept,RECOVERY
+Strength and Conditioning,ScienceConcept,PROGRAMMING
+General Conditioning,ScienceConcept,PROGRAMMING
+Strengthening Shoulders,ScienceConcept,OUTCOME
+Rate Of Force Development,ScienceConcept,OUTCOME
+Ballistic Movements,ScienceConcept,MECHANISM
+Interval Training,ScienceConcept,PROGRAMMING
+Progression,ScienceConcept,PROGRAMMING
+Anaerobic Metabolism,ScienceConcept,PHYSIOLOGY
+High Energy Phosphates,ScienceConcept,PHYSIOLOGY
+Lactic Acid System,ScienceConcept,PHYSIOLOGY
+Sport-Specific Components,ScienceConcept,PROGRAMMING
+Longer Rest Intervals,ScienceConcept,TRAINING_VARIABLE
+Shorter Rest Periods,ScienceConcept,TRAINING_VARIABLE
+High Intensity Endurance,ScienceConcept,OUTCOME
+Resistance Training Needs,ScienceConcept,
+Short Rest Programmes,ScienceConcept,PROGRAMMING
+Biomechanics,ScienceConcept,MECHANISM
+Isometric Muscle Actions,ScienceConcept,MECHANISM
+Upper Body Actions,ScienceConcept,EXERCISE
+Lower Body Muscles,ScienceConcept,PHYSIOLOGY
+Dynamic Resistance Training,ScienceConcept,PROGRAMMING
+Isometric Resistance Training,ScienceConcept,PROGRAMMING
+Knee Extension,ScienceConcept,MECHANISM
+Hip Extension,ScienceConcept,EXERCISE
+Arm Swing,ScienceConcept,EXERCISE
+Arm Extension,ScienceConcept,EXERCISE
+Wrist Flexion,ScienceConcept,MECHANISM
+Antagonist Agonist Imbalance,ScienceConcept,MECHANISM
+Forehand Drive,ScienceConcept,EXERCISE
+Internal Rotator Muscles,ScienceConcept,EXERCISE
+Contralateral Imbalance,ScienceConcept,PHYSIOLOGY
+Eccentric Muscle Action,ScienceConcept,MECHANISM
+Training Weights,ScienceConcept,TRAINING_VARIABLE
+Stronger Muscle Group,ScienceConcept,OUTCOME
+Injury Profile,ScienceConcept,
+Increased Sets,ScienceConcept,TRAINING_VARIABLE
+Volume of Exercise,ScienceConcept,TRAINING_VARIABLE
+Weaker Side,ScienceConcept,OUTCOME
+Proper Resistance Training,ScienceConcept,PROGRAMMING
+Heavy Load,ScienceConcept,TRAINING_VARIABLE
+Moderate Load,ScienceConcept,TRAINING_VARIABLE
+Exercise Stress,ScienceConcept,RECOVERY
+Larger Muscle Group,ScienceConcept,
+Isolation Exercises,ScienceConcept,PROGRAMMING
+Power Exercises,ScienceConcept,EXERCISE
+Plyometric Programme,ScienceConcept,PROGRAMMING
+Muscle Group Exercises,ScienceConcept,EXERCISE
+Olympic-Style Lifts,ScienceConcept,EXERCISE
+Absolute Strength,ScienceConcept,OUTCOME
+Lower Body Strength,ScienceConcept,OUTCOME
+Leg Press Strength,ScienceConcept,OUTCOME
+Isokinetic Strength,ScienceConcept,OUTCOME
+Women’s Power Output,ScienceConcept,OUTCOME
+Maximal Vertical Jump,ScienceConcept,EXERCISE
+Standing Long Jump,ScienceConcept,EXERCISE
+Women’s Standing Long Jump,ScienceConcept,OUTCOME
+Muscle Fiber Size,ScienceConcept,PHYSIOLOGY
+Lean Body Mass,ScienceConcept,OUTCOME
+Muscle Fiber Distribution,ScienceConcept,PHYSIOLOGY
+Testosterone,ScienceConcept,PHYSIOLOGY
+Upper Body Musculature,ScienceConcept,PHYSIOLOGY
+Muscle Force Output,ScienceConcept,OUTCOME
+Type I Fibers,ScienceConcept,PHYSIOLOGY
+Type II Fibers,ScienceConcept,PHYSIOLOGY
+Testosterone Concentrations,ScienceConcept,PHYSIOLOGY
+Anabolic Drugs,ScienceConcept,PHYSIOLOGY
+Periodized Resistance Training,ScienceConcept,PROGRAMMING
+Hormonal Response,ScienceConcept,PHYSIOLOGY
+Maximal Force Training,ScienceConcept,PROGRAMMING
+Menstrual Cycle,ScienceConcept,PHYSIOLOGY
+Detraining,ScienceConcept,PROGRAMMING
+Incorrect Form,ScienceConcept,EXERCISE
+Detraining Period,ScienceConcept,PROGRAMMING
+Maximal Neural Activation,ScienceConcept,MECHANISM
+Strength Decrease,ScienceConcept,OUTCOME
+High Training Volume,ScienceConcept,TRAINING_VARIABLE
+Strength Training Planning,ScienceConcept,PROGRAMMING
+High-Intensity Training,ScienceConcept,TRAINING_VARIABLE
+Supercompensation,ScienceConcept,RECOVERY
+Exhaustion,ScienceConcept,RECOVERY
+Overreaching,ScienceConcept,RECOVERY
+Recovery Requirements,ScienceConcept,RECOVERY
+Cortisol,ScienceConcept,PHYSIOLOGY
+Acute Resistance Exercise,ScienceConcept,PROGRAMMING
+Intensity (Load),ScienceConcept,TRAINING_VARIABLE
+Rest Between Sets,ScienceConcept,TRAINING_VARIABLE
+Muscle Involvement,ScienceConcept,PHYSIOLOGY
+Synergistic Muscle Activity,ScienceConcept,MECHANISM
+Large Muscle Mass,ScienceConcept,OUTCOME
+Total Training Capacity,ScienceConcept,TRAINING_VARIABLE
+Barbell Squat,ScienceConcept,EXERCISE
+Leg Extensions,ScienceConcept,EXERCISE
+Total Training Volume,ScienceConcept,TRAINING_VARIABLE
+Specific Adaptation,ScienceConcept,OUTCOME
+High Velocity,ScienceConcept,TRAINING_VARIABLE
+Full Range of Movement,ScienceConcept,TRAINING_VARIABLE
+Partial Range of Movement,ScienceConcept,TRAINING_VARIABLE
+Technique Deviation,ScienceConcept,
+Dynamic Constant External Resistance,ScienceConcept,MECHANISM
+Variable Resistance Machines,ScienceConcept,
+Eccentric Loading,ScienceConcept,TRAINING_VARIABLE
+Training Tolerance,ScienceConcept,RECOVERY
+Training Programs,ScienceConcept,PROGRAMMING
+Eccentric Activity,ScienceConcept,MECHANISM
+Order of Exercise,ScienceConcept,PROGRAMMING
+Large Muscle Mass Exercises,ScienceConcept,EXERCISE
+Fatiguing Exercises,ScienceConcept,EXERCISE
+Improper Ordering,ScienceConcept,PROGRAMMING
+Resistance Training Volume,ScienceConcept,TRAINING_VARIABLE
+Work,ScienceConcept,TRAINING_VARIABLE
+Volume Load,ScienceConcept,TRAINING_VARIABLE
+Excessive Training Volume,ScienceConcept,TRAINING_VARIABLE
+Relative Intensity,ScienceConcept,TRAINING_VARIABLE
+10-RM Load,ScienceConcept,TRAINING_VARIABLE
+Training Periodization,ScienceConcept,PROGRAMMING
+Glycolytic Energy System,ScienceConcept,PHYSIOLOGY
+Excessive Intensity,ScienceConcept,TRAINING_VARIABLE
+Low Volume,ScienceConcept,TRAINING_VARIABLE
+Properly Designed Programme,ScienceConcept,PROGRAMMING
+Inadequate Recovery,ScienceConcept,RECOVERY
+Muscle Imbalances,ScienceConcept,PHYSIOLOGY
+Eccentric Muscle Actions,ScienceConcept,MECHANISM
+Performance Decrease,ScienceConcept,OUTCOME
+High-Intensity Overtraining,ScienceConcept,RECOVERY
+Combination Training,ScienceConcept,PROGRAMMING
+Overtraining Phenomenon,ScienceConcept,RECOVERY
+Muscle Damage,ScienceConcept,MECHANISM
+Improper Exercise Prescription,ScienceConcept,PROGRAMMING
+Sympathetic Overtraining,ScienceConcept,RECOVERY
+High Volume Training,ScienceConcept,PROGRAMMING
+High Relative Intensity,ScienceConcept,TRAINING_VARIABLE
+Testosterone : Cortisol Ratio,ScienceConcept,PHYSIOLOGY
+High Relative Intensity Training,ScienceConcept,PROGRAMMING
+Resistance Exercise Overtraining,ScienceConcept,RECOVERY
+Hypertrophy Response,ScienceConcept,OUTCOME
+Fibre Type Transitions,ScienceConcept,PHYSIOLOGY
+High Volumes of Resistance Exercise,ScienceConcept,TRAINING_VARIABLE
+Postexercise Blood Glucose,ScienceConcept,PHYSIOLOGY
+Proper Periodization,ScienceConcept,PROGRAMMING
+Neurological Mechanisms,ScienceConcept,MECHANISM
+Medicine Ball Power Exercises,ScienceConcept,EXERCISE
+Maximal Resistances,ScienceConcept,TRAINING_VARIABLE
+Supervision and Spotting,ScienceConcept,
+Progressive Loading,ScienceConcept,TRAINING_VARIABLE
+Recovery Phenomenon,ScienceConcept,RECOVERY
+Simultaneous Training,ScienceConcept,PROGRAMMING
+Neural Recruitment Patterns,ScienceConcept,MECHANISM
+Simultaneous Sprint Training,ScienceConcept,PROGRAMMING
+Simultaneous Endurance Training,ScienceConcept,PROGRAMMING
+Oxidative Stress,ScienceConcept,PHYSIOLOGY
+Muscle Fibre Adaptations,ScienceConcept,PHYSIOLOGY
+Neural Mechanisms,ScienceConcept,MECHANISM
+High Intensity Exercise,ScienceConcept,TRAINING_VARIABLE
+Supplementary Training Modes,ScienceConcept,PROGRAMMING
+Overtraining State,ScienceConcept,RECOVERY
+Muscle Fiber Types,ScienceConcept,PHYSIOLOGY
+Training Quality,ScienceConcept,
+Medical Clearance,ScienceConcept,
+Squat Exercises,ScienceConcept,EXERCISE
+Back Strength Training,ScienceConcept,PROGRAMMING
+Abdominal Training,ScienceConcept,PROGRAMMING
+Eccentric Exercise,ScienceConcept,EXERCISE
+Proper Spotting Technique,ScienceConcept,EXERCISE
+Training Partner,ScienceConcept,
+Light Resistance,ScienceConcept,TRAINING_VARIABLE
+Proper Exercise Technique,ScienceConcept,EXERCISE
+Weight Training Belt,ScienceConcept,TRAINING_VARIABLE
+Resistance Training Accessories,ScienceConcept,
+Tightly Cinched Belt,ScienceConcept,
+Higher Blood Pressure,ScienceConcept,PHYSIOLOGY
+Wearing Belt,ScienceConcept,TRAINING_VARIABLE
+Strong Abdominals,ScienceConcept,OUTCOME
+Resistance Training Gloves,ScienceConcept,
+Weight Training Shoes,ScienceConcept,TRAINING_VARIABLE
+Non-Slip Surface,ScienceConcept,
+Combined Endurance,ScienceConcept,OUTCOME
+Eccentric Training,ScienceConcept,PROGRAMMING
+Overtraining Risk,ScienceConcept,RECOVERY
+Resistance Modality,ScienceConcept,TRAINING_VARIABLE
+Recovery Times,ScienceConcept,RECOVERY
+Intensity of Exercise,ScienceConcept,TRAINING_VARIABLE
+Rest Period,ScienceConcept,TRAINING_VARIABLE
+Periodization Studies,ScienceConcept,PROGRAMMING
+Variable Resistance Training,ScienceConcept,TRAINING_VARIABLE
+Overtraining Risks,ScienceConcept,RECOVERY
+Physical Activity,ScienceConcept,
+Regular Exercise,ScienceConcept,PROGRAMMING
+Fitness Instructor,ScienceConcept,
+Exercise,ScienceConcept,EXERCISE
+Heart Rate,ScienceConcept,PHYSIOLOGY
+Stroke Volume,ScienceConcept,PHYSIOLOGY
+Temperature Increase,ScienceConcept,PHYSIOLOGY
+Fats,ScienceConcept,PHYSIOLOGY
+Adrenergic Response,ScienceConcept,PHYSIOLOGY
+Acidosis,ScienceConcept,PHYSIOLOGY
+Ca2 Sensitivity,ScienceConcept,PHYSIOLOGY
+Skeletal Muscle Fatigue,ScienceConcept,PHYSIOLOGY
+Excitation-Contraction Coupling,ScienceConcept,MECHANISM
+Calcium Handling Proteins,ScienceConcept,PHYSIOLOGY
+Frequency of Activation,ScienceConcept,MECHANISM
+Calcium Concentration,ScienceConcept,PHYSIOLOGY
+Force-Length Relationship,ScienceConcept,PHYSIOLOGY
+Force-Velocity Relationship,ScienceConcept,MECHANISM
+Force-Frequency Relationship,ScienceConcept,PHYSIOLOGY
+Muscle Plasticity,ScienceConcept,PHYSIOLOGY
+Muscle Atrophy,ScienceConcept,OUTCOME
+Calcium Transient,ScienceConcept,PHYSIOLOGY
+Twitch Contraction,ScienceConcept,MECHANISM
+Tetanic Contraction,ScienceConcept,MECHANISM
+Active Force,ScienceConcept,MECHANISM
+Calcium Ions,ScienceConcept,PHYSIOLOGY
+Force Response,ScienceConcept,MECHANISM
+Activation Frequency,ScienceConcept,MECHANISM
+Ca2+ Sensitivity,ScienceConcept,PHYSIOLOGY
+Myosin Light Chain Kinase,ScienceConcept,PHYSIOLOGY
+Crossbridge Formation,ScienceConcept,MECHANISM
+Temperature,ScienceConcept,PHYSIOLOGY
+Decreased Force,ScienceConcept,OUTCOME
+Crossbridge Engagement,ScienceConcept,MECHANISM
+Shortening Velocity,ScienceConcept,MECHANISM
+Force Per Crossbridge,ScienceConcept,PHYSIOLOGY
+Muscle Activation,ScienceConcept,MECHANISM
+Cadence,ScienceConcept,TRAINING_VARIABLE
+Force-Velocity Properties,ScienceConcept,MECHANISM
+Fast-Twitch Units,ScienceConcept,PHYSIOLOGY
+Lactate Rise,ScienceConcept,PHYSIOLOGY
+Efficiency,ScienceConcept,OUTCOME
+Efficiency Profile,ScienceConcept,OUTCOME
+Gross Efficiency,ScienceConcept,PHYSIOLOGY
+Net Efficiency,ScienceConcept,
+Economy of Locomotion,ScienceConcept,OUTCOME
+Carbohydrate Intake,ScienceConcept,RECOVERY
+Protein Intake,ScienceConcept,PHYSIOLOGY
+Fluid Replacement,ScienceConcept,RECOVERY
+Pre-event Nutrition,ScienceConcept,RECOVERY
+Carbohydrate Depletion,ScienceConcept,PHYSIOLOGY
+Muscle Protein Synthesis,ScienceConcept,PHYSIOLOGY
+Fluid Needs,ScienceConcept,RECOVERY
+Excess Protein,ScienceConcept,PHYSIOLOGY
+Recovery Snack,ScienceConcept,RECOVERY
+High-Quality Protein,ScienceConcept,RECOVERY
+Protein Sources,ScienceConcept,PHYSIOLOGY
+Posttetanic Potentiation,ScienceConcept,MECHANISM
+Postactivation Potentiation,ScienceConcept,MECHANISM
+Enhanced Contractile Response,ScienceConcept,MECHANISM
+Electrical Stimulation,ScienceConcept,MECHANISM
+High Intensity Warm-Up,ScienceConcept,PROGRAMMING
+Maximal Rate of Force Development,ScienceConcept,OUTCOME
+Low-Frequency Fatigue,ScienceConcept,RECOVERY
+Fatigue Detection,ScienceConcept,RECOVERY
+Recovery from Fatigue,ScienceConcept,RECOVERY
+Motor Command Pathway,ScienceConcept,MECHANISM
+Central Fatigue,ScienceConcept,PHYSIOLOGY
+Peripheral Fatigue,ScienceConcept,RECOVERY
+Glycogen Depletion,ScienceConcept,PHYSIOLOGY
+Calcium Release,ScienceConcept,PHYSIOLOGY
+Lactate,ScienceConcept,PHYSIOLOGY
+Increased Pi,ScienceConcept,PHYSIOLOGY
+Muscle Wisdom Hypothesis,ScienceConcept,MECHANISM
+Submaximal Contractions,ScienceConcept,TRAINING_VARIABLE
+Metabolite Accumulation,ScienceConcept,MECHANISM
+Contractile Properties,ScienceConcept,PHYSIOLOGY
+Slow-Twitch Fibers,ScienceConcept,PHYSIOLOGY
+Muscle Activation Pattern,ScienceConcept,MECHANISM
+Cross-Reinnervation,ScienceConcept,MECHANISM
+Training,ScienceConcept,PROGRAMMING
+Tendon Stiffness,ScienceConcept,PHYSIOLOGY
+Patellar Tendon Stiffness,ScienceConcept,PHYSIOLOGY
+Muscle Contraction,ScienceConcept,MECHANISM
+High Tendon Compliance,ScienceConcept,PHYSIOLOGY
+Low Tendon Compliance,ScienceConcept,PHYSIOLOGY
+Stiff Tendon,ScienceConcept,PHYSIOLOGY
+Energy Transfer,ScienceConcept,PHYSIOLOGY
+Muscle Fiber Shortening,ScienceConcept,MECHANISM
+Increased Motor Unit Recruitment,ScienceConcept,MECHANISM
+Fast-Twitch Muscle Fibers,ScienceConcept,PHYSIOLOGY
+Aerobic Metabolism,ScienceConcept,PHYSIOLOGY
+Non-Aerobic Metabolism,ScienceConcept,PHYSIOLOGY
+Muscle Acidosis,ScienceConcept,PHYSIOLOGY
+Glycolysis,ScienceConcept,PHYSIOLOGY
+Cl– Channels,ScienceConcept,PHYSIOLOGY
+Extracellular K+,ScienceConcept,PHYSIOLOGY
+H+ Accumulation,ScienceConcept,PHYSIOLOGY
+K+ Loss,ScienceConcept,PHYSIOLOGY
+Energy Delivery,ScienceConcept,PHYSIOLOGY
+Slow-Twitch Motor Units,ScienceConcept,PHYSIOLOGY
+Repetition Duration,ScienceConcept,TRAINING_VARIABLE
+Skeletal Muscle Hypertrophy,ScienceConcept,OUTCOME
+Neuromuscular System,ScienceConcept,PHYSIOLOGY
+Myofibrils,ScienceConcept,PHYSIOLOGY
+Motor Unit,ScienceConcept,MECHANISM
+Calcium,ScienceConcept,PHYSIOLOGY
+Crossbridge Cycling,ScienceConcept,MECHANISM
+Mitochondrial Density,ScienceConcept,PHYSIOLOGY
+Capillary Density,ScienceConcept,PHYSIOLOGY
+Type IIx Fibers,ScienceConcept,PHYSIOLOGY
+Muscle Tissue,ScienceConcept,PHYSIOLOGY
+Oxidative Properties,ScienceConcept,PHYSIOLOGY
+Vastus Lateralis Muscle,ScienceConcept,PHYSIOLOGY
+Neural Drive,ScienceConcept,MECHANISM
+EMG Amplitude,ScienceConcept,MECHANISM
+Voluntary Activation,ScienceConcept,MECHANISM
+Muscle Fiber Recruitment,ScienceConcept,MECHANISM
+Low Loads,ScienceConcept,TRAINING_VARIABLE
+Recruitment Threshold,ScienceConcept,MECHANISM
+Dynamic Actions,ScienceConcept,MECHANISM
+Submaximal Cycle Exercise,ScienceConcept,EXERCISE
+Rate Coding,ScienceConcept,MECHANISM
+Motor Unit Synchronization,ScienceConcept,MECHANISM
+Doublets,ScienceConcept,MECHANISM
+Muscle Protein Turnover,ScienceConcept,PHYSIOLOGY
+Ribosome Biogenesis,ScienceConcept,PHYSIOLOGY
+Translational Efficiency,ScienceConcept,PHYSIOLOGY
+Mechanical Overload,ScienceConcept,MECHANISM
+Anabolic Environment,ScienceConcept,PHYSIOLOGY
+Contractile Hypertrophy,ScienceConcept,OUTCOME
+Serial Hypertrophy,ScienceConcept,OUTCOME
+Cyclic Stretch,ScienceConcept,MECHANISM
+Eccentric Actions,ScienceConcept,MECHANISM
+Concentric Actions,ScienceConcept,MECHANISM
+High-Speed Training,ScienceConcept,TRAINING_VARIABLE
+Sarcoplasmic Hypertrophy,ScienceConcept,OUTCOME
+Lighter-Load Training,ScienceConcept,TRAINING_VARIABLE
+Bodybuilders,ScienceConcept,
+Glycogen Content,ScienceConcept,PHYSIOLOGY
+Intracellular Hydration,ScienceConcept,PHYSIOLOGY
+Mitochondrial Volumes,ScienceConcept,PHYSIOLOGY
+Actin Concentrations,ScienceConcept,PHYSIOLOGY
+Satellite Cell Activation,ScienceConcept,MECHANISM
+Satellite Cell Response,ScienceConcept,PHYSIOLOGY
+Satellite Cells,ScienceConcept,PHYSIOLOGY
+Daughter Cells,ScienceConcept,PHYSIOLOGY
+Myoblasts,ScienceConcept,PHYSIOLOGY
+Mechanical Stimulus,ScienceConcept,MECHANISM
+Nuclear Donation,ScienceConcept,PHYSIOLOGY
+Myonuclear Domain,ScienceConcept,PHYSIOLOGY
+Load-Induced Growth,ScienceConcept,MECHANISM
+Hypertrophic Responders,ScienceConcept,OUTCOME
+Extracellular Matrix,ScienceConcept,PHYSIOLOGY
+Myofiber Hypertrophy,ScienceConcept,OUTCOME
+Satellite Cell Function,ScienceConcept,PHYSIOLOGY
+Testosterone Propionate,ScienceConcept,
+Hypertrophic Adaptations,ScienceConcept,OUTCOME
+Resistive Exercise,ScienceConcept,EXERCISE
+Fiber Number,ScienceConcept,PHYSIOLOGY
+Anabolic Hormones,ScienceConcept,PHYSIOLOGY
+Insulin-Like Growth Factor 1,ScienceConcept,PHYSIOLOGY
+Protein Breakdown,ScienceConcept,PHYSIOLOGY
+Mechanical Loading,ScienceConcept,TRAINING_VARIABLE
+Systemic IGF-1,ScienceConcept,PHYSIOLOGY
+Growth Hormone,ScienceConcept,PHYSIOLOGY
+Testosterone and GH,ScienceConcept,PHYSIOLOGY
+Low Testosterone Levels,ScienceConcept,PHYSIOLOGY
+Androgen Receptors,ScienceConcept,PHYSIOLOGY
+Androgen Receptor Concentration,ScienceConcept,PHYSIOLOGY
+Androgen Receptor Levels,ScienceConcept,PHYSIOLOGY
+Insulin,ScienceConcept,PHYSIOLOGY
+mTOR,ScienceConcept,PHYSIOLOGY
+Blood Flow Restriction,ScienceConcept,MECHANISM
+Hypertrophy-Type Training,ScienceConcept,PROGRAMMING
+Hormonal Spikes,ScienceConcept,PHYSIOLOGY
+Supercompensatory Response,ScienceConcept,RECOVERY
+Exercise-Induced Hormonal Elevations,ScienceConcept,PHYSIOLOGY
+Post-Exercise Anabolic Hormones,ScienceConcept,PHYSIOLOGY
+Acute Protein Synthetic Response,ScienceConcept,PHYSIOLOGY
+Post-Exercise Hormonal Release,ScienceConcept,PHYSIOLOGY
+Elbow Flexor Exercise,ScienceConcept,EXERCISE
+Mechanical Stimuli,ScienceConcept,MECHANISM
+Hormonal Condition,ScienceConcept,PHYSIOLOGY
+Acute Hormonal Elevations,ScienceConcept,PHYSIOLOGY
+Resistance Training Experience,ScienceConcept,
+Exercise Training,ScienceConcept,PROGRAMMING
+Myokines,ScienceConcept,PHYSIOLOGY
+Mechano Growth Factor,ScienceConcept,PHYSIOLOGY
+Interleukins,ScienceConcept,PHYSIOLOGY
+IL-6,ScienceConcept,PHYSIOLOGY
+Myostatin,ScienceConcept,PHYSIOLOGY
+Hepatocyte Growth Factor,ScienceConcept,PHYSIOLOGY
+Leukemia Inhibitory Factor,ScienceConcept,PHYSIOLOGY
+IGF-1,ScienceConcept,PHYSIOLOGY
+MGF Expression,ScienceConcept,PHYSIOLOGY
+Muscle Remodeling,ScienceConcept,OUTCOME
+Post-Exercise Response,ScienceConcept,PHYSIOLOGY
+Myoblasts Number,ScienceConcept,PHYSIOLOGY
+Catabolic Processes,ScienceConcept,PHYSIOLOGY
+Exercise-Induced Metabolic Stress,ScienceConcept,MECHANISM
+Post-Exercise IL-6 Expression,ScienceConcept,PHYSIOLOGY
+IL-15,ScienceConcept,PHYSIOLOGY
+Chronic Inflammation,ScienceConcept,PHYSIOLOGY
+MSTN Inhibition,ScienceConcept,PHYSIOLOGY
+MSTN Gene Mutation,ScienceConcept,PHYSIOLOGY
+MSTN Disruption,ScienceConcept,PHYSIOLOGY
+MSTN Deficiency,ScienceConcept,PHYSIOLOGY
+MSTN Dysfunction,ScienceConcept,PHYSIOLOGY
+MSTN,ScienceConcept,PHYSIOLOGY
+HGF,ScienceConcept,PHYSIOLOGY
+Mechanical Signaling,ScienceConcept,MECHANISM
+Muscular Overload,ScienceConcept,MECHANISM
+LIF,ScienceConcept,
+Calcium-Calmodulin Signaling,ScienceConcept,PHYSIOLOGY
+MSTN mRNA,ScienceConcept,PHYSIOLOGY
+Mechanical Stimulation,ScienceConcept,MECHANISM
+Time Under Tension,ScienceConcept,TRAINING_VARIABLE
+Isometric Actions,ScienceConcept,MECHANISM
+Dynamic Muscular Actions,ScienceConcept,MECHANISM
+Phosphatidic Acid,ScienceConcept,PHYSIOLOGY
+Peak Tension,ScienceConcept,MECHANISM
+Mechanical Forces,ScienceConcept,MECHANISM
+Integrins,ScienceConcept,PHYSIOLOGY
+Mechanosensors,ScienceConcept,MECHANISM
+Focal Adhesion Complexes,ScienceConcept,PHYSIOLOGY
+Cytoskeletal Proteins,ScienceConcept,PHYSIOLOGY
+High Stiffness,ScienceConcept,PHYSIOLOGY
+Mechanical Force Transduction,ScienceConcept,MECHANISM
+Myonuclei Flattening,ScienceConcept,PHYSIOLOGY
+Intracellular Signaling,ScienceConcept,PHYSIOLOGY
+PI3K/Akt Pathway,ScienceConcept,PHYSIOLOGY
+AMPK Pathway,ScienceConcept,PHYSIOLOGY
+MSTN-SMAD Pathway,ScienceConcept,PHYSIOLOGY
+mTOR Pathway,ScienceConcept,PHYSIOLOGY
+Akt1 Isoform,ScienceConcept,PHYSIOLOGY
+mTORC1,ScienceConcept,PHYSIOLOGY
+Energy Levels,ScienceConcept,PHYSIOLOGY
+Nutrient Availability,ScienceConcept,RECOVERY
+p70S6K,ScienceConcept,PHYSIOLOGY
+Akt,ScienceConcept,PHYSIOLOGY
+PI3K/Akt,ScienceConcept,PHYSIOLOGY
+Akt1,ScienceConcept,PHYSIOLOGY
+MAPK Pathways,ScienceConcept,PHYSIOLOGY
+MAPK,ScienceConcept,PHYSIOLOGY
+ERK1/2,ScienceConcept,PHYSIOLOGY
+p38 MAPK,ScienceConcept,PHYSIOLOGY
+p38γ,ScienceConcept,PHYSIOLOGY
+Notch Signaling,ScienceConcept,PHYSIOLOGY
+JNK Phosphorylation,ScienceConcept,PHYSIOLOGY
+Calcium Levels,ScienceConcept,PHYSIOLOGY
+Extracellular ATP,ScienceConcept,PHYSIOLOGY
+Calcineurin,ScienceConcept,PHYSIOLOGY
+Calcineurin Inhibition,ScienceConcept,PHYSIOLOGY
+Activation of Calcineurin,ScienceConcept,PHYSIOLOGY
+CaMKII Activation,ScienceConcept,PHYSIOLOGY
+Overexpression of PLD1,ScienceConcept,PHYSIOLOGY
+Akt Phosphorylation,ScienceConcept,PHYSIOLOGY
+mTOR Signaling,ScienceConcept,PHYSIOLOGY
+AMPK Activation,ScienceConcept,PHYSIOLOGY
+AMPK,ScienceConcept,PHYSIOLOGY
+Protein Degradation,ScienceConcept,PHYSIOLOGY
+Atrogin-1 Expression,ScienceConcept,PHYSIOLOGY
+AMPK Inhibition,ScienceConcept,PHYSIOLOGY
+MSTN Gene Knockout,ScienceConcept,PHYSIOLOGY
+MSTN Overexpression,ScienceConcept,PHYSIOLOGY
+MSTN Reductions,ScienceConcept,PHYSIOLOGY
+Anaerobic Glycolysis,ScienceConcept,PHYSIOLOGY
+Metabolite Buildup,ScienceConcept,MECHANISM
+Short Rest Intervals,ScienceConcept,TRAINING_VARIABLE
+Bodybuilding-Type Routines,ScienceConcept,PROGRAMMING
+Lactate Administration,ScienceConcept,PHYSIOLOGY
+Lactate Injection,ScienceConcept,PHYSIOLOGY
+Calcium-Dependent Signaling,ScienceConcept,PHYSIOLOGY
+Fiber Recruitment,ScienceConcept,MECHANISM
+Fast-Twitch Fibers,ScienceConcept,PHYSIOLOGY
+Higher-Threshold Motor Units,ScienceConcept,MECHANISM
+BFR Training,ScienceConcept,PROGRAMMING
+Ischemia,ScienceConcept,MECHANISM
+Hypoxia,ScienceConcept,PHYSIOLOGY
+Low-Intensity Exercise,ScienceConcept,TRAINING_VARIABLE
+Inorganic Phosphate,ScienceConcept,PHYSIOLOGY
+Surface EMG Amplitudes,ScienceConcept,MECHANISM
+High-Threshold Motor Units,ScienceConcept,MECHANISM
+Anabolic Myokines,ScienceConcept,PHYSIOLOGY
+MSTN Levels,ScienceConcept,PHYSIOLOGY
+MSTN Gene Expression,ScienceConcept,PHYSIOLOGY
+Cell Swelling,ScienceConcept,MECHANISM
+Intramuscular Lactate,ScienceConcept,PHYSIOLOGY
+Increased Swelling,ScienceConcept,PHYSIOLOGY
+Lactate Production,ScienceConcept,PHYSIOLOGY
+Exercise-Induced Buildup,ScienceConcept,MECHANISM
+Exercise-Induced Muscle Damage,ScienceConcept,MECHANISM
+EIMD,ScienceConcept,MECHANISM
+Higher Exercise Volumes,ScienceConcept,TRAINING_VARIABLE
+Calcium Homeostasis,ScienceConcept,PHYSIOLOGY
+α7β1 Integrin,ScienceConcept,
+Repeated Bout Effect,ScienceConcept,RECOVERY
+Delayed-Onset Muscle Soreness,ScienceConcept,RECOVERY
+Mechanical Stress,ScienceConcept,MECHANISM
+EIMD Symptoms,ScienceConcept,MECHANISM
+Inflammation,ScienceConcept,PHYSIOLOGY
+Structural Alterations,ScienceConcept,PHYSIOLOGY
+Low-Intensity Training,ScienceConcept,TRAINING_VARIABLE
+Creatine Kinase Activity,ScienceConcept,PHYSIOLOGY
+EIMD Attenuation,ScienceConcept,RECOVERY
+Inflammatory Processes,ScienceConcept,PHYSIOLOGY
+Neutrophils,ScienceConcept,PHYSIOLOGY
+Reactive Oxygen Species,ScienceConcept,PHYSIOLOGY
+Antioxidant Supplementation,ScienceConcept,RECOVERY
+Macrophage Accumulation,ScienceConcept,PHYSIOLOGY
+Vascular Endothelial Growth Factor,ScienceConcept,PHYSIOLOGY
+Fibroblast Growth Factors,ScienceConcept,PHYSIOLOGY
+Satellite Cell Activity,ScienceConcept,MECHANISM
+COX-2 Pathway,ScienceConcept,PHYSIOLOGY
+NSAIDs,ScienceConcept,RECOVERY
+Muscle-Derived Nitric Oxide,ScienceConcept,PHYSIOLOGY
+IGF-1 System,ScienceConcept,PHYSIOLOGY
+Prostanoids,ScienceConcept,PHYSIOLOGY
+COX Enzymes,ScienceConcept,PHYSIOLOGY
+NSAID Administration,ScienceConcept,RECOVERY
+Cellular Hydration,ScienceConcept,PHYSIOLOGY
+Microtrauma,ScienceConcept,MECHANISM
+Excessive EIMD,ScienceConcept,MECHANISM
+IGF-1 Production,ScienceConcept,PHYSIOLOGY
+Lean Mass Changes,ScienceConcept,OUTCOME
+D3-Creatine Dilution Method,ScienceConcept,
+Skeletal Muscle Mass,ScienceConcept,OUTCOME
+Body Composition,ScienceConcept,OUTCOME
+Fat-Free Mass,ScienceConcept,OUTCOME
+BIA,ScienceConcept,
+Two-Dimensional Measurements,ScienceConcept,
+Anatomical Cross-Sectional Area,ScienceConcept,PHYSIOLOGY
+Physiological Cross-Sectional Area,ScienceConcept,PHYSIOLOGY
+Muscle Volume,ScienceConcept,OUTCOME
+Concentric Training,ScienceConcept,PROGRAMMING
+Training Strategies,ScienceConcept,PROGRAMMING
+Cross-Sectional Area,ScienceConcept,PHYSIOLOGY
+Isokinetic Resistance Training,ScienceConcept,PROGRAMMING
+Extended Field-of-View,ScienceConcept,
+Muscle Thickness,ScienceConcept,OUTCOME
+Resistance Training Program,ScienceConcept,PROGRAMMING
+Biopsy Measures,ScienceConcept,
+MRI,ScienceConcept,
+Biopsy,ScienceConcept,
+Microscopic Methods,ScienceConcept,
+Ultrasound,ScienceConcept,
+Hypertrophic Response,ScienceConcept,OUTCOME
+Volume,ScienceConcept,TRAINING_VARIABLE
+SAID Principle,ScienceConcept,MECHANISM
+Neuromuscular Electrical Stimulation,ScienceConcept,TRAINING_VARIABLE
+Higher Training Volumes,ScienceConcept,TRAINING_VARIABLE
+Set Volume,ScienceConcept,TRAINING_VARIABLE
+Higher Volumes,ScienceConcept,TRAINING_VARIABLE
+Multiple-Set Protocols,ScienceConcept,PROGRAMMING
+Higher Training Volume,ScienceConcept,TRAINING_VARIABLE
+Volume Threshold,ScienceConcept,TRAINING_VARIABLE
+High Volume Protocols,ScienceConcept,PROGRAMMING
+Progressive Volume Increase,ScienceConcept,TRAINING_VARIABLE
+Deload Periods,ScienceConcept,PROGRAMMING
+Total-Body Training,ScienceConcept,PROGRAMMING
+Biceps Exercise,ScienceConcept,EXERCISE
+Resistance Training Protocol,ScienceConcept,PROGRAMMING
+High-Volume Condition,ScienceConcept,TRAINING_VARIABLE
+Set Number,ScienceConcept,TRAINING_VARIABLE
+Elbow Flexor Exercises,ScienceConcept,EXERCISE
+Quadriceps Thickness,ScienceConcept,PHYSIOLOGY
+Sets Per Exercise,ScienceConcept,TRAINING_VARIABLE
+Progressively Increasing Volume,ScienceConcept,TRAINING_VARIABLE
+Reduced Training Volume,ScienceConcept,TRAINING_VARIABLE
+High Volumes,ScienceConcept,TRAINING_VARIABLE
+Hypertrophic Benefits,ScienceConcept,OUTCOME
+Total-body Workouts,ScienceConcept,PROGRAMMING
+Lagging Muscle Groups,ScienceConcept,OUTCOME
+Higher Volume,ScienceConcept,TRAINING_VARIABLE
+Deltoids,ScienceConcept,PHYSIOLOGY
+Split Routines,ScienceConcept,PROGRAMMING
+Resistance Bouts,ScienceConcept,TRAINING_VARIABLE
+Metabolically Fatigued Muscle,ScienceConcept,PHYSIOLOGY
+High-Volume Routine,ScienceConcept,PROGRAMMING
+Multiple Exercises,ScienceConcept,PROGRAMMING
+Skeletal Muscle RNA,ScienceConcept,PHYSIOLOGY
+Higher Training Frequencies,ScienceConcept,TRAINING_VARIABLE
+Weekly Volume,ScienceConcept,TRAINING_VARIABLE
+Double-Split Routine,ScienceConcept,PROGRAMMING
+Higher Training Frequency,ScienceConcept,TRAINING_VARIABLE
+Double-Split Routines,ScienceConcept,PROGRAMMING
+Myofibrillar Protein Synthesis,ScienceConcept,PHYSIOLOGY
+Low Per-Session Volumes,ScienceConcept,TRAINING_VARIABLE
+Muscle Protein Synthetic Response,ScienceConcept,PHYSIOLOGY
+Higher-Frequency Condition,ScienceConcept,TRAINING_VARIABLE
+Lower-Frequency Condition,ScienceConcept,
+Volitional Failure,ScienceConcept,TRAINING_VARIABLE
+Lean Mass,ScienceConcept,OUTCOME
+Elbow Flexor,ScienceConcept,PHYSIOLOGY
+Load Lifted,ScienceConcept,TRAINING_VARIABLE
+Intensity of Load,ScienceConcept,TRAINING_VARIABLE
+Repetition Ranges,ScienceConcept,TRAINING_VARIABLE
+Total-Body Routines,ScienceConcept,PROGRAMMING
+Dividing Workouts,ScienceConcept,PROGRAMMING
+Medium-Repetition Range,ScienceConcept,TRAINING_VARIABLE
+Heavy Loading,ScienceConcept,TRAINING_VARIABLE
+High Intensity Load,ScienceConcept,TRAINING_VARIABLE
+Low-Repetition Range,ScienceConcept,TRAINING_VARIABLE
+Light-Load Training,ScienceConcept,TRAINING_VARIABLE
+Medium Loading,ScienceConcept,TRAINING_VARIABLE
+Fast-Glycolytic System,ScienceConcept,PHYSIOLOGY
+Concentric Muscular Failure,ScienceConcept,TRAINING_VARIABLE
+Minimum Load,ScienceConcept,TRAINING_VARIABLE
+Type IIa Fibers,ScienceConcept,PHYSIOLOGY
+Type IIax and IIx Fibers,ScienceConcept,PHYSIOLOGY
+Low-Load Training,ScienceConcept,TRAINING_VARIABLE
+Low-Load BFR Training,ScienceConcept,TRAINING_VARIABLE
+Leg Press Exercises,ScienceConcept,EXERCISE
+Heavy Load Training,ScienceConcept,TRAINING_VARIABLE
+Moderate Load Training,ScienceConcept,TRAINING_VARIABLE
+Training to Failure,ScienceConcept,TRAINING_VARIABLE
+High Intensity Effort,ScienceConcept,TRAINING_VARIABLE
+Loading Zones,ScienceConcept,TRAINING_VARIABLE
+Hypertrophy Range,ScienceConcept,TRAINING_VARIABLE
+Volume Equated,ScienceConcept,TRAINING_VARIABLE
+Moderate Loading,ScienceConcept,TRAINING_VARIABLE
+Repetitions Range,ScienceConcept,TRAINING_VARIABLE
+Bodybuilding Routine,ScienceConcept,PROGRAMMING
+Powerlifting Routine,ScienceConcept,PROGRAMMING
+Training Time,ScienceConcept,TRAINING_VARIABLE
+Strength Group,ScienceConcept,
+Load,ScienceConcept,TRAINING_VARIABLE
+High Repetition Training,ScienceConcept,PROGRAMMING
+High-Intensity Exercise,ScienceConcept,TRAINING_VARIABLE
+30% of 1RM,ScienceConcept,TRAINING_VARIABLE
+CSA,ScienceConcept,PHYSIOLOGY
+Type II Fiber Hypertrophy,ScienceConcept,OUTCOME
+Strength,ScienceConcept,OUTCOME
+1RM,ScienceConcept,TRAINING_VARIABLE
+Knee Extensions,ScienceConcept,EXERCISE
+Squats,ScienceConcept,EXERCISE
+High-Load Training,ScienceConcept,TRAINING_VARIABLE
+Type I Hypertrophy,ScienceConcept,OUTCOME
+70% of 1RM,ScienceConcept,TRAINING_VARIABLE
+Exercise Variation,ScienceConcept,PROGRAMMING
+Knee Extension Exercises,ScienceConcept,EXERCISE
+Triceps Extension Exercise,ScienceConcept,EXERCISE
+Close-Grip Bench Press,ScienceConcept,EXERCISE
+Multi-Joint Exercises,ScienceConcept,EXERCISE
+Single-Joint Exercises,ScienceConcept,EXERCISE
+Regular Exercise Rotation,ScienceConcept,PROGRAMMING
+Periodized Training Program,ScienceConcept,PROGRAMMING
+Free-Form Exercises,ScienceConcept,EXERCISE
+Myofiber Disruptions,ScienceConcept,MECHANISM
+Satellite Cell Responses,ScienceConcept,PHYSIOLOGY
+Maximal Eccentric Strength,ScienceConcept,OUTCOME
+Quadriceps Hypertrophy,ScienceConcept,OUTCOME
+Maximal Reps,ScienceConcept,TRAINING_VARIABLE
+Eccentric Condition,ScienceConcept,MECHANISM
+Rest Interval Length,ScienceConcept,TRAINING_VARIABLE
+30-Second Rest Intervals,ScienceConcept,TRAINING_VARIABLE
+Metabolic Enhancement,ScienceConcept,PHYSIOLOGY
+Long Rest Intervals,ScienceConcept,TRAINING_VARIABLE
+Strength Capacity,ScienceConcept,OUTCOME
+Moderate Rest Periods,ScienceConcept,TRAINING_VARIABLE
+90-Second Rest,ScienceConcept,TRAINING_VARIABLE
+60-Second Rest Intervals,ScienceConcept,TRAINING_VARIABLE
+Moderate Rest Intervals,ScienceConcept,TRAINING_VARIABLE
+Descending Rest Intervals,ScienceConcept,TRAINING_VARIABLE
+Multi-joint Exercises,ScienceConcept,EXERCISE
+Resting 2 Minutes,ScienceConcept,RECOVERY
+Rest Periods 60-90 Seconds,ScienceConcept,TRAINING_VARIABLE
+Greater Metabolic Disturbances,ScienceConcept,MECHANISM
+Resistance Training Protocols,ScienceConcept,PROGRAMMING
+Shorter Rest Intervals,ScienceConcept,TRAINING_VARIABLE
+Increased Capillary Density,ScienceConcept,PHYSIOLOGY
+Tempo Manipulation,ScienceConcept,TRAINING_VARIABLE
+Lighter Loads,ScienceConcept,TRAINING_VARIABLE
+Superslow Training,ScienceConcept,TRAINING_VARIABLE
+Traditional Tempo,ScienceConcept,TRAINING_VARIABLE
+Training Condition,ScienceConcept,
+Concentric Velocity,ScienceConcept,TRAINING_VARIABLE
+Eccentric Tempo,ScienceConcept,TRAINING_VARIABLE
+Fast Eccentric Actions,ScienceConcept,MECHANISM
+Eccentric Action Duration,ScienceConcept,TRAINING_VARIABLE
+Isotonic Training,ScienceConcept,PROGRAMMING
+Internal Focus,ScienceConcept,
+Attentional Focus,ScienceConcept,
+Ischemia and Hypoxia,ScienceConcept,MECHANISM
+Mind Muscle Connection,ScienceConcept,MECHANISM
+Concentric Tempo,ScienceConcept,TRAINING_VARIABLE
+Slow Repetition Durations,ScienceConcept,TRAINING_VARIABLE
+Different Repetition Durations,ScienceConcept,TRAINING_VARIABLE
+Moderate Intensity,ScienceConcept,TRAINING_VARIABLE
+Fast Concentric Actions,ScienceConcept,MECHANISM
+Slow Tempo,ScienceConcept,TRAINING_VARIABLE
+Fast Concentric Contractions,ScienceConcept,MECHANISM
+Traditional Training,ScienceConcept,PROGRAMMING
+Total TUT,ScienceConcept,TRAINING_VARIABLE
+Powerlifting-Style Workout,ScienceConcept,PROGRAMMING
+Bodybuilding-Style Workout,ScienceConcept,PROGRAMMING
+Small-Muscle Exercises,ScienceConcept,EXERCISE
+Lower-Body Exercise,ScienceConcept,EXERCISE
+Full ROM Training,ScienceConcept,PROGRAMMING
+Partial ROM Training,ScienceConcept,TRAINING_VARIABLE
+Deep Squats,ScienceConcept,EXERCISE
+Hypertrophic Benefit,ScienceConcept,OUTCOME
+Elbow Flexors,ScienceConcept,PHYSIOLOGY
+Shallow Squats,ScienceConcept,EXERCISE
+Training Through Full ROM,ScienceConcept,TRAINING_VARIABLE
+Muscle Specific Response,ScienceConcept,MECHANISM
+Partial-ROM Training,ScienceConcept,TRAINING_VARIABLE
+Long Muscle Lengths,ScienceConcept,MECHANISM
+Stretched Muscle,ScienceConcept,MECHANISM
+Full ROM Movements,ScienceConcept,EXERCISE
+Partial-Range Movements,ScienceConcept,TRAINING_VARIABLE
+Full ROM,ScienceConcept,TRAINING_VARIABLE
+Partial ROM,ScienceConcept,TRAINING_VARIABLE
+Intensity Of Effort,ScienceConcept,TRAINING_VARIABLE
+Training To Failure,ScienceConcept,TRAINING_VARIABLE
+High Threshold Motor Units,ScienceConcept,MECHANISM
+Low Threshold Motor Units,ScienceConcept,MECHANISM
+Protein Accretion,ScienceConcept,PHYSIOLOGY
+Acute Hypoxia,ScienceConcept,PHYSIOLOGY
+Biceps Brachii Thickness,ScienceConcept,OUTCOME
+Quadriceps Cross-Sectional Area,ScienceConcept,PHYSIOLOGY
+Hypertrophic Increases,ScienceConcept,OUTCOME
+Proximity To Failure,ScienceConcept,TRAINING_VARIABLE
+Submaximal Percentages,ScienceConcept,TRAINING_VARIABLE
+Failure Training,ScienceConcept,PROGRAMMING
+Managing Failure Training,ScienceConcept,PROGRAMMING
+Stopping Short Of Failure,ScienceConcept,PROGRAMMING
+Selective Inclusion Of Failure Training,ScienceConcept,PROGRAMMING
+Progressive Challenges,ScienceConcept,PROGRAMMING
+High-Repetition Training,ScienceConcept,TRAINING_VARIABLE
+Quadriceps Muscle Thickness,ScienceConcept,PHYSIOLOGY
+Biceps Curl,ScienceConcept,EXERCISE
+High Load,ScienceConcept,TRAINING_VARIABLE
+Low Load,ScienceConcept,TRAINING_VARIABLE
+Velocity Loss,ScienceConcept,TRAINING_VARIABLE
+Maximal Acceleration,ScienceConcept,MECHANISM
+Multiset Protocols,ScienceConcept,PROGRAMMING
+Supramaximal Eccentric Loading,ScienceConcept,MECHANISM
+Rest Intervals,ScienceConcept,TRAINING_VARIABLE
+Mind-Muscle Connection,ScienceConcept,MECHANISM
+Full-ROM Movements,ScienceConcept,EXERCISE
+Lagging Muscles,ScienceConcept,OUTCOME
+Repetition Durations,ScienceConcept,TRAINING_VARIABLE
+Hypertrophic Potential,ScienceConcept,OUTCOME
+Loading Capacity,ScienceConcept,TRAINING_VARIABLE
+Passive Stretch,ScienceConcept,MECHANISM
+Passive Stretching,ScienceConcept,MECHANISM
+Loaded Stretch,ScienceConcept,MECHANISM
+Progressive Stretch,ScienceConcept,MECHANISM
+Interset Stretching,ScienceConcept,RECOVERY
+Dorsiflexion Training,ScienceConcept,EXERCISE
+Loaded Stretch Training,ScienceConcept,PROGRAMMING
+Intraset Rest Training,ScienceConcept,PROGRAMMING
+Intraset Rest Periods,ScienceConcept,TRAINING_VARIABLE
+Traditional Resistance Training,ScienceConcept,PROGRAMMING
+Cluster Set Protocol,ScienceConcept,PROGRAMMING
+Lean Mass Gain,ScienceConcept,OUTCOME
+Motor Unit Fatigue,ScienceConcept,MECHANISM
+Anabolic Response,ScienceConcept,PHYSIOLOGY
+Time Under Load,ScienceConcept,TRAINING_VARIABLE
+Constant Tension,ScienceConcept,MECHANISM
+Drop Set Training,ScienceConcept,PROGRAMMING
+Heavy-Load Resistance Training,ScienceConcept,PROGRAMMING
+Hypertrophy-Oriented Routine,ScienceConcept,PROGRAMMING
+Drop Sets,ScienceConcept,TRAINING_VARIABLE
+Higher Total Training Volume,ScienceConcept,TRAINING_VARIABLE
+Cold-Water Immersion,ScienceConcept,RECOVERY
+Cold Temperatures,ScienceConcept,RECOVERY
+Heat Therapy,ScienceConcept,RECOVERY
+Topical Heat Application,ScienceConcept,RECOVERY
+Heavy-load Resistance Training,ScienceConcept,PROGRAMMING
+Light-load Resistance Training,ScienceConcept,TRAINING_VARIABLE
+Single-set Heavy-load Training,ScienceConcept,PROGRAMMING
+Superset Training,ScienceConcept,PROGRAMMING
+Paired-set Training,ScienceConcept,PROGRAMMING
+Compound Supersets,ScienceConcept,PROGRAMMING
+Electromyography Studies,ScienceConcept,MECHANISM
+Paired-Set Training,ScienceConcept,PROGRAMMING
+Supersets,ScienceConcept,PROGRAMMING
+Compound Sets,ScienceConcept,PROGRAMMING
+Eccentric Overload Training,ScienceConcept,PROGRAMMING
+Eccentric Overload,ScienceConcept,TRAINING_VARIABLE
+Type IIx Fiber,ScienceConcept,PHYSIOLOGY
+Training Modality,ScienceConcept,PROGRAMMING
+Flywheel Training,ScienceConcept,EXERCISE
+Foam Rolling,ScienceConcept,RECOVERY
+Flywheel Exercise,ScienceConcept,EXERCISE
+Leg Extension,ScienceConcept,EXERCISE
+Advanced Training Strategies,ScienceConcept,PROGRAMMING
+Aerobic Exercise,ScienceConcept,EXERCISE
+Anaerobic Exercise,ScienceConcept,EXERCISE
+AMPK Phosphorylation,ScienceConcept,PHYSIOLOGY
+mTOR Activation,ScienceConcept,PHYSIOLOGY
+Aerobic Training,ScienceConcept,PROGRAMMING
+Blood Flow,ScienceConcept,MECHANISM
+Mitochondrial Proliferation,ScienceConcept,PHYSIOLOGY
+Cycle Ergometry Training,ScienceConcept,EXERCISE
+Chronic Interference,ScienceConcept,PROGRAMMING
+Sarcoplasmic Protein Fractions,ScienceConcept,PHYSIOLOGY
+Residual Fatigue,ScienceConcept,RECOVERY
+Type II Fiber CSA,ScienceConcept,PHYSIOLOGY
+Whole-Muscle Quadriceps CSA,ScienceConcept,OUTCOME
+Type I Fiber CSA,ScienceConcept,PHYSIOLOGY
+Muscle CSA,ScienceConcept,PHYSIOLOGY
+Quadriceps CSA,ScienceConcept,PHYSIOLOGY
+Loading Variation,ScienceConcept,PROGRAMMING
+Type IIa Fiber CSA,ScienceConcept,PHYSIOLOGY
+Type IIx Fiber CSA,ScienceConcept,PHYSIOLOGY
+Loading Intensity,ScienceConcept,TRAINING_VARIABLE
+Aerobic Exercise Intensity,ScienceConcept,TRAINING_VARIABLE
+mTORC1 Pathway,ScienceConcept,PHYSIOLOGY
+Type I Fiber Area,ScienceConcept,PHYSIOLOGY
+Maximal Strength,ScienceConcept,OUTCOME
+Aerobic Frequency,ScienceConcept,TRAINING_VARIABLE
+Running,ScienceConcept,EXERCISE
+Cycling,ScienceConcept,EXERCISE
+Post-Exercise Adaptive Response,ScienceConcept,OUTCOME
+Aerobic Endurance Training,ScienceConcept,PROGRAMMING
+Acute Interference Hypothesis,ScienceConcept,PROGRAMMING
+Cycling Before Resistance Exercise,ScienceConcept,PROGRAMMING
+Order of Performance,ScienceConcept,PROGRAMMING
+Training Sequence,ScienceConcept,PROGRAMMING
+Resistance-Only Group,ScienceConcept,
+Higher Capillary Densities,ScienceConcept,PHYSIOLOGY
+Aerobic Intensities,ScienceConcept,TRAINING_VARIABLE
+Blood Flow Capacity,ScienceConcept,PHYSIOLOGY
+Genotype,ScienceConcept,PHYSIOLOGY
+Phenotype,ScienceConcept,PHYSIOLOGY
+Genetics,ScienceConcept,PHYSIOLOGY
+Body Build,ScienceConcept,OUTCOME
+BMP2 Gene,ScienceConcept,PHYSIOLOGY
+IL-15 Gene,ScienceConcept,PHYSIOLOGY
+IL-15 Signaling,ScienceConcept,PHYSIOLOGY
+Micro RNAs,ScienceConcept,PHYSIOLOGY
+Muscle Morphology,ScienceConcept,PHYSIOLOGY
+Genetic Factors,ScienceConcept,PHYSIOLOGY
+Muscle Memory,ScienceConcept,PHYSIOLOGY
+DNA Methylation,ScienceConcept,PHYSIOLOGY
+Acute Exercise,ScienceConcept,PROGRAMMING
+Sarcopenia,ScienceConcept,OUTCOME
+Exercise-Induced Hypertrophy,ScienceConcept,OUTCOME
+UBR5 Gene,ScienceConcept,PHYSIOLOGY
+Chronic Systemic Inflammation,ScienceConcept,PHYSIOLOGY
+Aging Process,ScienceConcept,PHYSIOLOGY
+Skeletal Muscle Proteins,ScienceConcept,PHYSIOLOGY
+p70S6K Phosphorylation,ScienceConcept,PHYSIOLOGY
+Anabolic Resistance,ScienceConcept,PHYSIOLOGY
+Satellite Cell Content,ScienceConcept,PHYSIOLOGY
+Muscle Injury,ScienceConcept,RECOVERY
+Aging,ScienceConcept,PHYSIOLOGY
+Weekly Training Sessions,ScienceConcept,TRAINING_VARIABLE
+Elderly Individuals,ScienceConcept,
+Estrogen,ScienceConcept,PHYSIOLOGY
+Sexual Dimorphism,ScienceConcept,PHYSIOLOGY
+Age,ScienceConcept,PHYSIOLOGY
+Elderly,ScienceConcept,
+Men,ScienceConcept,
+Elderly Women,ScienceConcept,
+Protein Feeding,ScienceConcept,PHYSIOLOGY
+Training Status,ScienceConcept,PROGRAMMING
+Untrained Individuals,ScienceConcept,
+Anabolic Signaling,ScienceConcept,PHYSIOLOGY
+Phosphorylation Levels,ScienceConcept,PHYSIOLOGY
+S6 Ribosomal Protein,ScienceConcept,PHYSIOLOGY
+Adaptation Ceiling,ScienceConcept,OUTCOME
+Exercise-Induced Adaptations,ScienceConcept,OUTCOME
+Hypertrophic Gains,ScienceConcept,OUTCOME
+Novel Stimulus,ScienceConcept,MECHANISM
+Hypertrophic Ceiling,ScienceConcept,OUTCOME
+Regular Resistance Exercise,ScienceConcept,PROGRAMMING
+Hypertrophic Capacity,ScienceConcept,OUTCOME
+Anabolic Intracellular Signaling,ScienceConcept,PHYSIOLOGY
+Program Variables,ScienceConcept,TRAINING_VARIABLE
+Biomechanical Factors,ScienceConcept,MECHANISM
+Length–Tension Relationship,ScienceConcept,MECHANISM
+Optimal Force-Producing Capacity,ScienceConcept,OUTCOME
+Passive Tension,ScienceConcept,MECHANISM
+Training Angle,ScienceConcept,TRAINING_VARIABLE
+Hand and Foot Spacing,ScienceConcept,TRAINING_VARIABLE
+Muscular Development,ScienceConcept,OUTCOME
+Torque-Angle Classification,ScienceConcept,
+External Focus,ScienceConcept,
+Hypertrophy Benefit,ScienceConcept,OUTCOME
+Electromyography Activity,ScienceConcept,MECHANISM
+Internal Attentional Focus,ScienceConcept,
+Multiplanar Approach,ScienceConcept,PROGRAMMING
+Multi-Joint Exercise,ScienceConcept,EXERCISE
+Single-Joint Exercise,ScienceConcept,EXERCISE
+Pectoralis Major,ScienceConcept,PHYSIOLOGY
+Biceps Brachii,ScienceConcept,
+Set and Volume Prescription,ScienceConcept,PROGRAMMING
+Humeral Adduction,ScienceConcept,MECHANISM
+Back Musculature,ScienceConcept,PHYSIOLOGY
+Pullover Exercise,ScienceConcept,EXERCISE
+Training Angles,ScienceConcept,TRAINING_VARIABLE
+Narrow Grip,ScienceConcept,EXERCISE
+Dumbbell Pullover,ScienceConcept,EXERCISE
+Muscular Tension,ScienceConcept,MECHANISM
+Strength Curve,ScienceConcept,MECHANISM
+Shoulder Press,ScienceConcept,EXERCISE
+Shoulder Rotation,ScienceConcept,EXERCISE
+Lateral Raise,ScienceConcept,EXERCISE
+Horizontal Abduction,ScienceConcept,MECHANISM
+Muscle Contractions,ScienceConcept,MECHANISM
+Hammer Curl,ScienceConcept,EXERCISE
+Overhead Triceps Extension,ScienceConcept,EXERCISE
+Triceps Pushdown,ScienceConcept,EXERCISE
+Lying Triceps Extension,ScienceConcept,EXERCISE
+Gluteus Maximus,ScienceConcept,PHYSIOLOGY
+Multi-Joint Movements,ScienceConcept,EXERCISE
+Hip Thrust,ScienceConcept,EXERCISE
+Frontal Plane Abduction,ScienceConcept,EXERCISE
+Multi-Joint Lower-Body Movements,ScienceConcept,EXERCISE
+Foot Position,ScienceConcept,TRAINING_VARIABLE
+Wider Stance,ScienceConcept,TRAINING_VARIABLE
+Hamstrings,ScienceConcept,
+Knee Flexion Exercise,ScienceConcept,EXERCISE
+Hip Extension Movement,ScienceConcept,EXERCISE
+Straight-Leg Plantar Flexion,ScienceConcept,EXERCISE
+Rectus Abdominis,ScienceConcept,PHYSIOLOGY
+Crunch Variations,ScienceConcept,EXERCISE
+Posterior Pelvic Tilt,ScienceConcept,EXERCISE
+Spinal Flexion,ScienceConcept,MECHANISM
+Isometric Exercises,ScienceConcept,EXERCISE
+Progressive Challenge,ScienceConcept,PROGRAMMING
+Excessive Stress,ScienceConcept,RECOVERY
+Nonlinear Periodization,ScienceConcept,PROGRAMMING
+Reverse Periodization,ScienceConcept,PROGRAMMING
+Evening Resistance Exercise,ScienceConcept,PROGRAMMING
+Acrophase,ScienceConcept,PHYSIOLOGY
+Linear Progression,ScienceConcept,PROGRAMMING
+Muscle Endurance Phase,ScienceConcept,PROGRAMMING
+Training Schedule,ScienceConcept,PROGRAMMING
+Neural Improvements,ScienceConcept,OUTCOME
+Daily Undulating Periodization,ScienceConcept,PROGRAMMING
+Nonlinear Approach,ScienceConcept,PROGRAMMING
+Training Volume Load,ScienceConcept,TRAINING_VARIABLE
+Hypertrophy Mesocycle,ScienceConcept,PROGRAMMING
+Volume and Hypertrophy,ScienceConcept,TRAINING_VARIABLE
+Linear Model,ScienceConcept,PROGRAMMING
+Hypertrophy Training Studies,ScienceConcept,
+Nonperiodized Group,ScienceConcept,PROGRAMMING
+Total-Body Resistance Training,ScienceConcept,PROGRAMMING
+Periodized Group,ScienceConcept,PROGRAMMING
+Weekly Undulating Program,ScienceConcept,PROGRAMMING
+Linear Periodized Protocol,ScienceConcept,PROGRAMMING
+Nonperiodized Training,ScienceConcept,PROGRAMMING
+Quadriceps Femoris Thickness,ScienceConcept,PHYSIOLOGY
+Local Muscular Endurance,ScienceConcept,OUTCOME
+Deloading Periods,ScienceConcept,PROGRAMMING
+Excessive Training,ScienceConcept,PROGRAMMING
+Muscle Proteins,ScienceConcept,PHYSIOLOGY
+Catabolic Proteins,ScienceConcept,PHYSIOLOGY
+Anabolic Factors,ScienceConcept,PHYSIOLOGY
+Chronic Resistance Training,ScienceConcept,PROGRAMMING
+Deloading Period,ScienceConcept,PROGRAMMING
+Pyramid Systems,ScienceConcept,PROGRAMMING
+Sleep Deprivation,ScienceConcept,RECOVERY
+Poor Sleep,ScienceConcept,RECOVERY
+Melatonin Treatment,ScienceConcept,RECOVERY
+Sleep,ScienceConcept,RECOVERY
+Linear Approach,ScienceConcept,PROGRAMMING
+Step Loading,ScienceConcept,PROGRAMMING
+High Training Volumes,ScienceConcept,TRAINING_VARIABLE
+Excessive Volume,ScienceConcept,TRAINING_VARIABLE
+Functional Overreaching,ScienceConcept,RECOVERY
+Lower Training Volume,ScienceConcept,TRAINING_VARIABLE
+Higher-Volume Condition,ScienceConcept,TRAINING_VARIABLE
+Volume Programming,ScienceConcept,PROGRAMMING
+Neuroendocrine System,ScienceConcept,PHYSIOLOGY
+Maximum Recoverable Volume,ScienceConcept,TRAINING_VARIABLE
+Volume Prescription,ScienceConcept,PROGRAMMING
+Exercise Modality,ScienceConcept,EXERCISE
+Body Region,ScienceConcept,
+Number of Joints,ScienceConcept,TRAINING_VARIABLE
+Autoregulated Exercise Selection,ScienceConcept,PROGRAMMING
+Complex Exercises,ScienceConcept,EXERCISE
+Hypertrophy-oriented Training,ScienceConcept,PROGRAMMING
+Energy Balance,ScienceConcept,PHYSIOLOGY
+Caloric Restriction,ScienceConcept,OUTCOME
+Caloric Deficit,ScienceConcept,OUTCOME
+Positive Energy Balance,ScienceConcept,PHYSIOLOGY
+Energy Surplus,ScienceConcept,PHYSIOLOGY
+Caloric Surplus,ScienceConcept,OUTCOME
+Amino Acids,ScienceConcept,PHYSIOLOGY
+Essential Amino Acids,ScienceConcept,PHYSIOLOGY
+Nonessential Amino Acids,ScienceConcept,PHYSIOLOGY
+Leucine,ScienceConcept,PHYSIOLOGY
+mTOR Phosphorylation,ScienceConcept,PHYSIOLOGY
+Leucine Threshold,ScienceConcept,PHYSIOLOGY
+Higher Leucinemia,ScienceConcept,PHYSIOLOGY
+Positive Nitrogen Balance,ScienceConcept,PHYSIOLOGY
+Intense Exercise,ScienceConcept,EXERCISE
+Leucine Supplementation,ScienceConcept,PHYSIOLOGY
+Protein Requirements,ScienceConcept,PHYSIOLOGY
+Higher Protein Dosage,ScienceConcept,RECOVERY
+Protein Quality,ScienceConcept,PHYSIOLOGY
+Leucine Sources,ScienceConcept,PHYSIOLOGY
+Whey Protein,ScienceConcept,RECOVERY
+EAA Consumption,ScienceConcept,RECOVERY
+Leucine Assimilation,ScienceConcept,PHYSIOLOGY
+High-Quality Proteins,ScienceConcept,RECOVERY
+Slow-Digesting Proteins,ScienceConcept,PHYSIOLOGY
+ATP Production,ScienceConcept,PHYSIOLOGY
+Muscle Glycogen Depletion,ScienceConcept,PHYSIOLOGY
+Muscular Fatigue,ScienceConcept,RECOVERY
+Low Glycogen Levels,ScienceConcept,PHYSIOLOGY
+High Glycogen Stores,ScienceConcept,PHYSIOLOGY
+Glycogen Inhibition,ScienceConcept,PHYSIOLOGY
+Cortisol Concentrations,ScienceConcept,PHYSIOLOGY
+Ketogenic Diet,ScienceConcept,RECOVERY
+Low Carbohydrate Diet,ScienceConcept,RECOVERY
+Ubiquitin–Proteasome Pathway,ScienceConcept,PHYSIOLOGY
+Dietary Fat Intake,ScienceConcept,RECOVERY
+Polyunsaturated Fatty Acids,ScienceConcept,
+Feeding Frequency,ScienceConcept,RECOVERY
+Muscle Full Concept,ScienceConcept,
+Protein Consumption,ScienceConcept,PHYSIOLOGY
+Intermediate Feeding,ScienceConcept,
+Frequent Feedings,ScienceConcept,
+Mixed Meal,ScienceConcept,
+Even Distribution,ScienceConcept,PROGRAMMING
+Protein Pulse Feeding,ScienceConcept,PHYSIOLOGY
+Higher Protein Doses,ScienceConcept,RECOVERY
+Myofibrillar Fractional Synthetic Rate,ScienceConcept,PHYSIOLOGY
+Nutrient Timing,ScienceConcept,RECOVERY
+Post-Exercise Period,ScienceConcept,RECOVERY
+Anabolic Window,ScienceConcept,RECOVERY
+Carbohydrate Consumption,ScienceConcept,RECOVERY
+Nutrient Administration,ScienceConcept,RECOVERY
+Protein Timing,ScienceConcept,PHYSIOLOGY
+Post-Workout Nutrition,ScienceConcept,RECOVERY
+Muscle Catabolism,ScienceConcept,PHYSIOLOGY
+Insulin Levels,ScienceConcept,PHYSIOLOGY
+Insulin Concentrations,ScienceConcept,PHYSIOLOGY
+GLUT4 Protein,ScienceConcept,PHYSIOLOGY
+Glycogen Synthase,ScienceConcept,PHYSIOLOGY
+Hypertrophy-Type Protocols,ScienceConcept,PROGRAMMING
+Protein-Rich Meal,ScienceConcept,RECOVERY
+Glycogen Replenishment,ScienceConcept,PHYSIOLOGY
+Higher Energy Surplus,ScienceConcept,RECOVERY
+Smaller Surplus,ScienceConcept,TRAINING_VARIABLE
+Higher Carbohydrate Intakes,ScienceConcept,RECOVERY
+Muscle Fiber Formation,ScienceConcept,PHYSIOLOGY
+Localized Infusion of IGF-I,ScienceConcept,PHYSIOLOGY
+Interleukin-6,ScienceConcept,PHYSIOLOGY
+Progressive Stretch Overload,ScienceConcept,MECHANISM
+Insulin Action,ScienceConcept,PHYSIOLOGY
+Low-load High Volume,ScienceConcept,TRAINING_VARIABLE
+Resistance Training Regimens,ScienceConcept,PROGRAMMING
+Satellite Cell Depletion,ScienceConcept,PHYSIOLOGY
+Elevated Myonuclear Density,ScienceConcept,PHYSIOLOGY
+Mechanical Signals,ScienceConcept,MECHANISM
+Muscle Fiber Hypertrophy,ScienceConcept,PHYSIOLOGY
+Muscle Fiber Conduction Velocity,ScienceConcept,PHYSIOLOGY
+Insulin Signaling,ScienceConcept,PHYSIOLOGY
+Resistance Loading,ScienceConcept,TRAINING_VARIABLE
+Myostatin mRNA,ScienceConcept,PHYSIOLOGY
+Body Growth,ScienceConcept,OUTCOME
+Muscular Activation,ScienceConcept,MECHANISM
+Hormonal Responses,ScienceConcept,PHYSIOLOGY
+Anabolic Hormonal Responses,ScienceConcept,PHYSIOLOGY
+IGF-I Responses,ScienceConcept,PHYSIOLOGY
+Testosterone Production,ScienceConcept,PHYSIOLOGY
+Serum IGF-I-deficiency,ScienceConcept,PHYSIOLOGY
+Myostatin Dysfunction,ScienceConcept,PHYSIOLOGY
+Androgen Receptor Content,ScienceConcept,PHYSIOLOGY
+Resistance Exercise Training,ScienceConcept,PROGRAMMING
+IGF1/Akt/mTOR Pathway,ScienceConcept,PHYSIOLOGY
+Satellite Cell Addition,ScienceConcept,MECHANISM
+Fiber Types,ScienceConcept,PHYSIOLOGY
+Myonuclear Addition,ScienceConcept,PHYSIOLOGY
+Cytokine Expression,ScienceConcept,PHYSIOLOGY
+Mixed Muscle Protein,ScienceConcept,PHYSIOLOGY
+Maximal Motor Unit,ScienceConcept,MECHANISM
+Interleukin-15,ScienceConcept,PHYSIOLOGY
+Post-absorptive Muscle Protein Turnover,ScienceConcept,PHYSIOLOGY
+Satellite Cell Fusion,ScienceConcept,MECHANISM
+Muscle Regeneration,ScienceConcept,RECOVERY
+Phosphocreatine Content,ScienceConcept,PHYSIOLOGY
+Muscle Adaptations,ScienceConcept,OUTCOME
+High-Intensity Resistance Training,ScienceConcept,TRAINING_VARIABLE
+Testosterone Supplementation,ScienceConcept,
+Mechanical Load,ScienceConcept,TRAINING_VARIABLE
+Endogenous Testosterone Concentrations,ScienceConcept,PHYSIOLOGY
+Heavy-Resistance Training,ScienceConcept,PROGRAMMING
+Titin-based Mechanosensing,ScienceConcept,MECHANISM
+Satellite Cell Regulation,ScienceConcept,PHYSIOLOGY
+Myostatin Inhibition,ScienceConcept,PHYSIOLOGY
+Kaatsu Resistance Training,ScienceConcept,PROGRAMMING
+Muscle IGF-I,ScienceConcept,PHYSIOLOGY
+Akt/mTOR Pathway,ScienceConcept,PHYSIOLOGY
+Resistive Exercise Rest Interval,ScienceConcept,TRAINING_VARIABLE
+Resistance-Training Regimens,ScienceConcept,PROGRAMMING
+Eccentric Resistance Exercises,ScienceConcept,EXERCISE
+Low-Load Blood Flow-Restricted Exercise,ScienceConcept,TRAINING_VARIABLE
+Eccentric Contractions,ScienceConcept,MECHANISM
+Maximal Lengthening Contractions,ScienceConcept,MECHANISM
+mTORC1 Signaling,ScienceConcept,PHYSIOLOGY
+Resistance Exercise Intensity,ScienceConcept,TRAINING_VARIABLE
+Antioxidant Genes,ScienceConcept,PHYSIOLOGY
+Growth Hormone Response,ScienceConcept,PHYSIOLOGY
+Muscle Aging,ScienceConcept,PHYSIOLOGY
+Muscle Satellite Cells,ScienceConcept,PHYSIOLOGY
+Exercise-Induced Muscle Growth,ScienceConcept,OUTCOME
+Muscle Stiffness,ScienceConcept,PHYSIOLOGY
+Intracellular Calcium Levels,ScienceConcept,PHYSIOLOGY
+Hypertrophy Resistance Exercise,ScienceConcept,EXERCISE
+Satellite Cell Proliferation,ScienceConcept,PHYSIOLOGY
+Muscle Fiber Activation,ScienceConcept,MECHANISM
+Myofibrillar Protein Degradation,ScienceConcept,PHYSIOLOGY
+Skeletal Muscle Fiber,ScienceConcept,PHYSIOLOGY
+Exercise-Induced Cytokines,ScienceConcept,PHYSIOLOGY
+Mixed Lactate,ScienceConcept,PHYSIOLOGY
+Phosphoinositide 3-Kinase,ScienceConcept,PHYSIOLOGY
+Stretch-Induced Myoblast Proliferation,ScienceConcept,PHYSIOLOGY
+COX-2 Inhibitor,ScienceConcept,PHYSIOLOGY
+mTORC1 Signalling,ScienceConcept,PHYSIOLOGY
+Protein Turnover,ScienceConcept,PHYSIOLOGY
+Strength Training Stimulus,ScienceConcept,MECHANISM
+Water Fluxes,ScienceConcept,PHYSIOLOGY
+Plasma Growth Hormone,ScienceConcept,PHYSIOLOGY
+Muscular Function,ScienceConcept,MECHANISM
+Muscle Oxygenation,ScienceConcept,PHYSIOLOGY
+p70S6 Kinase,ScienceConcept,PHYSIOLOGY
+Mechanical Signal Transduction,ScienceConcept,MECHANISM
+Cytokine Response,ScienceConcept,PHYSIOLOGY
+Skeletal Muscle Macrophages,ScienceConcept,PHYSIOLOGY
+Low-Load Resistance Exercise,ScienceConcept,TRAINING_VARIABLE
+Acute Resistance Training,ScienceConcept,PROGRAMMING
+Postexercise Protein Intake,ScienceConcept,RECOVERY
+Muscle Morphological Adaptations,ScienceConcept,OUTCOME
+Strength Adaptations,ScienceConcept,OUTCOME
+High Load Training,ScienceConcept,PROGRAMMING
+Low Load Training,ScienceConcept,PROGRAMMING
+Muscle Architecture,ScienceConcept,PHYSIOLOGY
+Body Composition Changes,ScienceConcept,OUTCOME
+Slow Speed Movement,ScienceConcept,TRAINING_VARIABLE
+High-Frequency Resistance Training,ScienceConcept,PROGRAMMING
+Total Number of Sets,ScienceConcept,TRAINING_VARIABLE
+Resistance Training Frequency,ScienceConcept,TRAINING_VARIABLE
+Type 1 Muscle Fiber,ScienceConcept,PHYSIOLOGY
+Low-Load High Volume,ScienceConcept,TRAINING_VARIABLE
+Muscular Adaptations,ScienceConcept,OUTCOME
+Protein Supplementation,ScienceConcept,PHYSIOLOGY
+Changes in Exercises,ScienceConcept,PROGRAMMING
+Lower-Load Resistance Training,ScienceConcept,TRAINING_VARIABLE
+Partial Range of Motion Exercise,ScienceConcept,EXERCISE
+Weekly Resistance-Training Volume,ScienceConcept,TRAINING_VARIABLE
+Heavy Loading Intensity,ScienceConcept,TRAINING_VARIABLE
+High-Volume Set Configuration,ScienceConcept,TRAINING_VARIABLE
+Resistance Training Techniques,ScienceConcept,MECHANISM
+Skeletal Muscle Protein Synthesis,ScienceConcept,PHYSIOLOGY
+Eccentric Muscle Conditioning,ScienceConcept,PROGRAMMING
+Muscle Phenotype,ScienceConcept,PHYSIOLOGY
+Range of Motion,ScienceConcept,TRAINING_VARIABLE
+Muscular Adaptation,ScienceConcept,OUTCOME
+Resistance Exercise Load,ScienceConcept,TRAINING_VARIABLE
+Contraction Velocity,ScienceConcept,MECHANISM
+Maximal Shortening Contractions,ScienceConcept,MECHANISM
+Weight Training Volume,ScienceConcept,TRAINING_VARIABLE
+Eccentric Exercise Velocity,ScienceConcept,TRAINING_VARIABLE
+Repetition Failure,ScienceConcept,TRAINING_VARIABLE
+Strength Training Adaptation,ScienceConcept,OUTCOME
+Load and Training Pattern,ScienceConcept,TRAINING_VARIABLE
+Movement Velocity,ScienceConcept,TRAINING_VARIABLE
+Interset Rest Periods,ScienceConcept,TRAINING_VARIABLE
+Weekly Resistance Training Volume,ScienceConcept,TRAINING_VARIABLE
+Moderate Loads,ScienceConcept,TRAINING_VARIABLE
+Low-Load Resistance Training,ScienceConcept,TRAINING_VARIABLE
+High-Load Resistance Training,ScienceConcept,TRAINING_VARIABLE
+Eccentric Phase Duration,ScienceConcept,TRAINING_VARIABLE
+Rest Interval Lengths,ScienceConcept,TRAINING_VARIABLE
+Strength Training Frequency,ScienceConcept,TRAINING_VARIABLE
+High External Resistance,ScienceConcept,TRAINING_VARIABLE
+Resistance Exercise Mode,ScienceConcept,TRAINING_VARIABLE
+Slow-Movement Resistance Exercise,ScienceConcept,EXERCISE
+Low-Intensity Resistance Training,ScienceConcept,TRAINING_VARIABLE
+Resistance Exercise Order,ScienceConcept,PROGRAMMING
+Regular Resistance Training,ScienceConcept,PROGRAMMING
+High Resistance-Training Frequency,ScienceConcept,TRAINING_VARIABLE
+Resistance Training-Specific Rating,ScienceConcept,
+Slow Speed of Movement,ScienceConcept,TRAINING_VARIABLE
+Pre-Exhaustion Exercise,ScienceConcept,EXERCISE
+Stretching Program,ScienceConcept,PROGRAMMING
+Lengthening Contractions,ScienceConcept,MECHANISM
+Drop Set Resistance Training,ScienceConcept,PROGRAMMING
+Muscle Activity,ScienceConcept,MECHANISM
+Training Program Variation,ScienceConcept,PROGRAMMING
+Cold Water Immersion,ScienceConcept,RECOVERY
+Compound Set,ScienceConcept,PROGRAMMING
+Flywheel Resistance Training,ScienceConcept,EXERCISE
+Intraset Rest Intervals,ScienceConcept,TRAINING_VARIABLE
+Cluster Sets,ScienceConcept,PROGRAMMING
+Traditional Set Training,ScienceConcept,PROGRAMMING
+Rest-Pause Training,ScienceConcept,PROGRAMMING
+High-Velocity Training,ScienceConcept,TRAINING_VARIABLE
+Inertial Flywheel Training,ScienceConcept,EXERCISE
+Angiogenesis,ScienceConcept,PHYSIOLOGY
+Muscle Glycogen Availability,ScienceConcept,PHYSIOLOGY
+Exercise-Induced Changes,ScienceConcept,OUTCOME
+Combined Training,ScienceConcept,PROGRAMMING
+mTOR Signalling,ScienceConcept,PHYSIOLOGY
+Muscle Water Content,ScienceConcept,PHYSIOLOGY
+Insulin Sensitivity,ScienceConcept,PHYSIOLOGY
+Body Fat Distribution,ScienceConcept,PHYSIOLOGY
+Thigh Muscle Mass,ScienceConcept,OUTCOME
+High-Intensity Interval Cycling,ScienceConcept,EXERCISE
+Insulin-Like Growth Factor,ScienceConcept,PHYSIOLOGY
+Age and Gender,ScienceConcept,PHYSIOLOGY
+Muscle Size Variability,ScienceConcept,OUTCOME
+Myostatin Genotype,ScienceConcept,PHYSIOLOGY
+Time Course,ScienceConcept,PHYSIOLOGY
+Strength Exercise,ScienceConcept,EXERCISE
+Muscle Fiber Number,ScienceConcept,PHYSIOLOGY
+IL-15/IL-15Ralpha,ScienceConcept,PHYSIOLOGY
+Satellite Cell-Mediated,ScienceConcept,PHYSIOLOGY
+Protein Balance,ScienceConcept,PHYSIOLOGY
+Leucine-enriched Protein,ScienceConcept,PHYSIOLOGY
+Weight-lifting Exercise,ScienceConcept,EXERCISE
+Single Joint Exercises,ScienceConcept,EXERCISE
+High-Frequency Training,ScienceConcept,PROGRAMMING
+Gluteal Activation,ScienceConcept,MECHANISM
+Periodization Strategies,ScienceConcept,PROGRAMMING
+Gluteus Maximus EMG,ScienceConcept,MECHANISM
+Transversus Abdominis Thickness,ScienceConcept,OUTCOME
+Quadriceps Femoris,ScienceConcept,
+Hypertrophy Adaptations,ScienceConcept,OUTCOME
+Modified German Volume Training,ScienceConcept,PROGRAMMING
+Knee Flexion Angle,ScienceConcept,
+Periodization Theory,ScienceConcept,PROGRAMMING
+Squat Training,ScienceConcept,PROGRAMMING
+Grip Width,ScienceConcept,TRAINING_VARIABLE
+Stance Width,ScienceConcept,TRAINING_VARIABLE
+Periodic Resistance Training,ScienceConcept,PROGRAMMING
+Periodization Effects,ScienceConcept,PROGRAMMING
+Daily Undulating Periodized Training,ScienceConcept,PROGRAMMING
+Resistance Training Prescription,ScienceConcept,PROGRAMMING
+Nonlinear Periodized Training,ScienceConcept,PROGRAMMING
+Verbal Instruction,ScienceConcept,
+Resistance Training Exercises,ScienceConcept,EXERCISE
+Training Session,ScienceConcept,PROGRAMMING
+Protein Feeding Pattern,ScienceConcept,PHYSIOLOGY
+High Protein Diet,ScienceConcept,RECOVERY
+Muscle Protein Recovery,ScienceConcept,RECOVERY
+Low Muscle Glycogen,ScienceConcept,PHYSIOLOGY
+High Protein Intake,ScienceConcept,RECOVERY
+Preexercise Muscle Glycogen,ScienceConcept,PHYSIOLOGY
+Protein and Amino Acids,ScienceConcept,PHYSIOLOGY
+Heavy-Resistance Exercise,ScienceConcept,EXERCISE
+Muscle Mass Development,ScienceConcept,OUTCOME
+Nutritional Intervention,ScienceConcept,RECOVERY
+Long-Chain Omega-3 Fatty Acids,ScienceConcept,PHYSIOLOGY
+Muscle Protein Accretion,ScienceConcept,PHYSIOLOGY
+Skeletal Muscle Adaptations,ScienceConcept,OUTCOME
+Glycogen Availability,ScienceConcept,PHYSIOLOGY
+Protein Coingestion,ScienceConcept,PHYSIOLOGY
+Postexercise Nutrient Timing,ScienceConcept,RECOVERY
+Higher Dietary Protein,ScienceConcept,RECOVERY
+Protein Distribution,ScienceConcept,PHYSIOLOGY
+Time-Restricted Feeding,ScienceConcept,
+Carbohydrate Status,ScienceConcept,PHYSIOLOGY
+Muscle Glycogen Stores,ScienceConcept,PHYSIOLOGY
+Amino Acid Ingestion,ScienceConcept,RECOVERY
+Insulin Response,ScienceConcept,PHYSIOLOGY
+Energy Deprivation,ScienceConcept,PHYSIOLOGY
+Dietary Protein,ScienceConcept,RECOVERY
+Protein Blend Ingestion,ScienceConcept,PHYSIOLOGY
+Delayed Onset Muscle Soreness,ScienceConcept,RECOVERY
+Isometric Muscle Action,ScienceConcept,MECHANISM
+Type II Muscle Fibers,ScienceConcept,PHYSIOLOGY
+Training Protocol,ScienceConcept,PROGRAMMING
+Resistance Training Programs,ScienceConcept,PROGRAMMING
+Overload Stimulus,ScienceConcept,MECHANISM
+Myofiber Perturbations,ScienceConcept,MECHANISM
+Myogenic Events,ScienceConcept,PHYSIOLOGY
+Sarcomeres in Parallel,ScienceConcept,PHYSIOLOGY
+In-Series Hypertrophy,ScienceConcept,OUTCOME
+Exercise Types,ScienceConcept,EXERCISE
+Concentric Contractions,ScienceConcept,MECHANISM
+Chronic Adaptations,ScienceConcept,OUTCOME
+Mitogen-Activated Protein Kinase,ScienceConcept,PHYSIOLOGY
+Myogenic Regulatory Factors,ScienceConcept,PHYSIOLOGY
+Calcium-Dependent Pathways,ScienceConcept,PHYSIOLOGY
+Hormones,ScienceConcept,PHYSIOLOGY
+MGF,ScienceConcept,PHYSIOLOGY
+Increased Glycogen Storage,ScienceConcept,PHYSIOLOGY
+Vascular Occlusion,ScienceConcept,MECHANISM
+Exercise Regimens,ScienceConcept,PROGRAMMING
+Muscle Hypoxia,ScienceConcept,PHYSIOLOGY
+Lactate Accumulation,ScienceConcept,PHYSIOLOGY
+Nitric Oxide,ScienceConcept,PHYSIOLOGY
+AKT/mTOR Pathway,ScienceConcept,PHYSIOLOGY
+Muscle Ischemia,ScienceConcept,PHYSIOLOGY
+Glycolytic Training,ScienceConcept,PROGRAMMING
+Moderate Repetition Range,ScienceConcept,TRAINING_VARIABLE
+Intramuscular Blood Plasma,ScienceConcept,PHYSIOLOGY
+Fluid Accumulation,ScienceConcept,PHYSIOLOGY
+Moderate Repetition Schemes,ScienceConcept,TRAINING_VARIABLE
+Higher Volume Protocols,ScienceConcept,PROGRAMMING
+Higher Volume Workloads,ScienceConcept,TRAINING_VARIABLE
+Higher Volume Programs,ScienceConcept,PROGRAMMING
+Higher-Volume Routines,ScienceConcept,PROGRAMMING
+Split Routine,ScienceConcept,PROGRAMMING
+Heavier Daily Training Loads,ScienceConcept,TRAINING_VARIABLE
+Progressive Increase,ScienceConcept,PROGRAMMING
+Muscle Activation Patterns,ScienceConcept,MECHANISM
+Mechanical Activity,ScienceConcept,MECHANISM
+Elbow Flexion,ScienceConcept,EXERCISE
+Multijoint Movements,ScienceConcept,EXERCISE
+Single-Joint Movements,ScienceConcept,EXERCISE
+Squat Performance,ScienceConcept,OUTCOME
+Muscle Tension,ScienceConcept,MECHANISM
+Moderate Repetition Speeds,ScienceConcept,TRAINING_VARIABLE
+Continuous Muscle Tension,ScienceConcept,MECHANISM
+Lengthening Exercise,ScienceConcept,EXERCISE
+Training Regimens,ScienceConcept,PROGRAMMING
+Concentric Repetitions,ScienceConcept,TRAINING_VARIABLE
+Eccentric Repetitions,ScienceConcept,TRAINING_VARIABLE
+Contractile Activity,ScienceConcept,MECHANISM
+Fatiguing Heavy-Resistance Protocols,ScienceConcept,EXERCISE
+Short-Term Strength Training,ScienceConcept,PROGRAMMING
+Concentric and Eccentric Training,ScienceConcept,PROGRAMMING
+Split-Body Training,ScienceConcept,PROGRAMMING
+Acute Hormonal Responses,ScienceConcept,PHYSIOLOGY
+Eccentric Loads,ScienceConcept,TRAINING_VARIABLE
+Low-Resistance Training,ScienceConcept,TRAINING_VARIABLE
+Cytokine Hypothesis,ScienceConcept,PHYSIOLOGY
+Tissue Trauma,ScienceConcept,MECHANISM
+Creatine Supplementation,ScienceConcept,RECOVERY
+Single-Set Programs,ScienceConcept,PROGRAMMING
+IGF-I Isoform,ScienceConcept,PHYSIOLOGY
+Volume-Load,ScienceConcept,TRAINING_VARIABLE
+Frequency,ScienceConcept,TRAINING_VARIABLE
+Principle of Individuality,ScienceConcept,PROGRAMMING
+Principle of Specificity,ScienceConcept,PROGRAMMING
+Principle of Overload,ScienceConcept,TRAINING_VARIABLE
+Principle of Progression,ScienceConcept,PROGRAMMING
+Chronic Fatigue,ScienceConcept,RECOVERY
+Training Age,ScienceConcept,
+Hang Clean,ScienceConcept,EXERCISE
+Rest and Recovery,ScienceConcept,RECOVERY
+Technique,ScienceConcept,
+Training Stressors,ScienceConcept,MECHANISM
+Annual Plan,ScienceConcept,PROGRAMMING
+Alarm Phase,ScienceConcept,RECOVERY
+Resistance Phase,ScienceConcept,PROGRAMMING
+Exhaustion Phase,ScienceConcept,MECHANISM
+Training Load,ScienceConcept,TRAINING_VARIABLE
+Warm-Up,ScienceConcept,RECOVERY
+Oxygen Delivery,ScienceConcept,PHYSIOLOGY
+Metabolic Reactions,ScienceConcept,PHYSIOLOGY
+Dynamic Stretching,ScienceConcept,
+BB Deadlift,ScienceConcept,EXERCISE
+BB Incline Bench Press,ScienceConcept,EXERCISE
+BB Back Squat,ScienceConcept,EXERCISE
+BB Push Press,ScienceConcept,EXERCISE
+Ab Planks,ScienceConcept,EXERCISE
+BB Romanian Deadlift,ScienceConcept,EXERCISE
+Triceps Choice,ScienceConcept,
+Pulling Choice,ScienceConcept,
+BB Clean,ScienceConcept,EXERCISE
+BB High Pull,ScienceConcept,EXERCISE
+Barbell Back Squat,ScienceConcept,EXERCISE
+Barbell Romanian Deadlift,ScienceConcept,EXERCISE
+Barbell Bench Press,ScienceConcept,EXERCISE
+Push Jerk,ScienceConcept,EXERCISE
+Explosive Exercises,ScienceConcept,EXERCISE
+Single Leg Choice,ScienceConcept,
+Youth Resistance Training,ScienceConcept,PROGRAMMING
+Static Stretching,ScienceConcept,RECOVERY
+Flexibility,ScienceConcept,OUTCOME
+Proper Exercise Execution,ScienceConcept,EXERCISE
+Competent Spotting,ScienceConcept,
+Explosive Power,ScienceConcept,OUTCOME
+Triple Extension,ScienceConcept,MECHANISM
+Barbell Front Squat,ScienceConcept,EXERCISE
+Heel Touches,ScienceConcept,EXERCISE
+Barbell Power Clean,ScienceConcept,EXERCISE
+Controlled Manner,ScienceConcept,TRAINING_VARIABLE
+Shoulder Alignment,ScienceConcept,
+Core Engagement,ScienceConcept,MECHANISM
+Hips and Knees,ScienceConcept,EXERCISE
+Quarter Squat Position,ScienceConcept,EXERCISE
+Quarter Squat,ScienceConcept,EXERCISE
+Pull-Ups,ScienceConcept,EXERCISE
+Controlled Lowering,ScienceConcept,EXERCISE
+Shoulder Blade Squeeze,ScienceConcept,EXERCISE
+Full Squats,ScienceConcept,EXERCISE
+Core Muscles,ScienceConcept,PHYSIOLOGY
+Squat Exercise,ScienceConcept,EXERCISE
+Erect Position,ScienceConcept,
+Squat Depth,ScienceConcept,TRAINING_VARIABLE
+Barbell Clean Deadlift,ScienceConcept,EXERCISE
+Controlled Motion,ScienceConcept,TRAINING_VARIABLE
+Proper Form,ScienceConcept,EXERCISE
+Weight Distribution,ScienceConcept,TRAINING_VARIABLE
+Squat Technique,ScienceConcept,TRAINING_VARIABLE
+Deep Breath,ScienceConcept,
+Constant Back Angle,ScienceConcept,TRAINING_VARIABLE
+Single-Leg Choice,ScienceConcept,
+Walking Lunge,ScienceConcept,EXERCISE
+Barbell Incline Bench Press,ScienceConcept,EXERCISE
+Explosive Weight Drive,ScienceConcept,MECHANISM
+Wrist Alignment,ScienceConcept,
+Controlled Bar Lowering,ScienceConcept,EXERCISE
+Five-Point Body Contact,ScienceConcept,EXERCISE
+Dumbbell Incline Bench Press,ScienceConcept,EXERCISE
+Lower Back Contact,ScienceConcept,
+Abdominal Muscles,ScienceConcept,PHYSIOLOGY
+Amortization Phase,ScienceConcept,MECHANISM
+Concentric Muscle Action,ScienceConcept,MECHANISM
+Musculoskeletal System,ScienceConcept,
+Strength Base,ScienceConcept,OUTOUTCOME
+Plyometrics,ScienceConcept,EXERCISE
+Conventional Resistance Training,ScienceConcept,PROGRAMMING
+Deceleration Training,ScienceConcept,PROGRAMMING
+Eccentric Muscle Contractions,ScienceConcept,MECHANISM
+Exercise Physiology,ScienceConcept,PHYSIOLOGY
+Sports Medicine,ScienceConcept,
+Sports Nutrition,ScienceConcept,RECOVERY
+Dietary Plans,ScienceConcept,RECOVERY
+Chest Muscle Strength,ScienceConcept,OUTCOME
+Physical Vitality,ScienceConcept,
+Training Equipment,ScienceConcept,
+Muscle Repair,ScienceConcept,RECOVERY
+Strength Improvement,ScienceConcept,OUTCOME
+Training Results,ScienceConcept,OUTCOME
+Muscle Endurance,ScienceConcept,OUTCOME
+Pectoral Muscle,ScienceConcept,PHYSIOLOGY
+Individual Specificity,ScienceConcept,PROGRAMMING
+Lack of Training,ScienceConcept,PROGRAMMING
+Energy Restoration,ScienceConcept,RECOVERY
+Training Effectiveness,ScienceConcept,OUTCOME
+Leg Muscles,ScienceConcept,PHYSIOLOGY
+3 Times Per Week,ScienceConcept,PROGRAMMING
+2-3 Sets,ScienceConcept,TRAINING_VARIABLE
+60-90 Seconds,ScienceConcept,TRAINING_VARIABLE
+High Intensity Training,ScienceConcept,PROGRAMMING
+Increased Training Load,ScienceConcept,TRAINING_VARIABLE
+Muscle Adaptation,ScienceConcept,OUTCOME
+Gene Expression,ScienceConcept,PHYSIOLOGY
+High Plasticity,ScienceConcept,PHYSIOLOGY
+Muscle Response,ScienceConcept,MECHANISM
+Motor Control,ScienceConcept,MECHANISM
+Muscle Shortening,ScienceConcept,MECHANISM
+Muscle Recovery,ScienceConcept,RECOVERY
+Injury Risk,ScienceConcept,
+Back Muscles,ScienceConcept,PHYSIOLOGY
+Chest Muscles,ScienceConcept,PHYSIOLOGY
+Quadriceps,ScienceConcept,
+Biceps,ScienceConcept,
+Calf Muscles,ScienceConcept,EXERCISE
+Sport Performance,ScienceConcept,OUTCOME
+Athlete's Physical Abilities,ScienceConcept,OUTCOME
+Athlete's Needs,ScienceConcept,PROGRAMMING
+Athlete's Strength Fitness,ScienceConcept,OUTCOME
+Milos,ScienceConcept,
+military purposes,ScienceConcept,
+Galen,ScienceConcept,
+Roman Armies,ScienceConcept,
+improved health,ScienceConcept,OUTCOME
+evolve,ScienceConcept,
+Excessive Size,ScienceConcept,OUTCOME
+Physical Ability,ScienceConcept,OUTCOME
+Slowness,ScienceConcept,
+Muscular Build,ScienceConcept,OUTCOME
+Tremendous Strength,ScienceConcept,OUTCOME
+desired trait,ScienceConcept,OUTCOME
+barbell squat,ScienceConcept,EXERCISE
+bench press,ScienceConcept,EXERCISE
+dead lift,ScienceConcept,EXERCISE
+success,ScienceConcept,
+high levels of power,ScienceConcept,OUTCOME
+popularity,ScienceConcept,
+sporting performance,ScienceConcept,OUTCOME
+throwers in track and field,ScienceConcept,
+athletes,ScienceConcept,
+Increasing Size of Muscle Fibres,ScienceConcept,OUTCOME
+Lower Body Muscular Power,ScienceConcept,OUTCOME
+Strength Training Research,ScienceConcept,
+Muscle Performance,ScienceConcept,OUTCOME
+European Sports,ScienceConcept,
+Sargent,ScienceConcept,
+Dudley Allen Sargent,ScienceConcept,
+Debilitating Injuries,ScienceConcept,
+10 Repetition Maximum,ScienceConcept,TRAINING_VARIABLE
+Muscle Strength Gains,ScienceConcept,OUTCOME
+Resistance Exercise Training Theory,ScienceConcept,PROGRAMMING
+Training Stimulus,ScienceConcept,MECHANISM
+Optimal Performance,ScienceConcept,OUTCOME
+Sporting Populations,ScienceConcept,
+New Training Methods,ScienceConcept,PROGRAMMING
+Torque,ScienceConcept,MECHANISM
+Movement,ScienceConcept,MECHANISM
+Force Production,ScienceConcept,MECHANISM
+High Forces,ScienceConcept,MECHANISM
+Endurance,ScienceConcept,OUTCOME
+Recruitment Order,ScienceConcept,MECHANISM
+Muscle Receptors,ScienceConcept,PHYSIOLOGY
+Higher Power Output,ScienceConcept,OUTCOME
+Less Force,ScienceConcept,MECHANISM
+Antagonist Relaxation,ScienceConcept,MECHANISM
+"Force, Power, Speed",ScienceConcept,OUTCOME
+Slow and Fast Twitch Fibers,ScienceConcept,PHYSIOLOGY
+Increased Exercise Load,ScienceConcept,TRAINING_VARIABLE
+Progression of Loads,ScienceConcept,TRAINING_VARIABLE
+Adaptation to Loading,ScienceConcept,OUTCOME
+Coordination of Agonists,ScienceConcept,MECHANISM
+Higher Firing Frequencies,ScienceConcept,MECHANISM
+Increased Training Loads,ScienceConcept,TRAINING_VARIABLE
+Resistance Training Session,ScienceConcept,PROGRAMMING
+Relative Load,ScienceConcept,TRAINING_VARIABLE
+Maximum Strength,ScienceConcept,OUTCOME
+Repetitions Completed,ScienceConcept,TRAINING_VARIABLE
+Total Work,ScienceConcept,TRAINING_VARIABLE
+Adaptation Degree,ScienceConcept,OUTCOME
+Strength Limits,ScienceConcept,OUTCOME
+Endocrine Status,ScienceConcept,PHYSIOLOGY
+Innovative Programming,ScienceConcept,PROGRAMMING
+Adaptation Rate,ScienceConcept,OUTCOME
+Muscle Groups,ScienceConcept,PHYSIOLOGY
+Movement Pattern,ScienceConcept,MECHANISM
+Joint Ranges,ScienceConcept,TRAINING_VARIABLE
+Velocity of Contraction,ScienceConcept,TRAINING_VARIABLE
+Type of Muscle Action,ScienceConcept,MECHANISM
+Dynamic Strength,ScienceConcept,OUTCOME
+Voluntary Strength,ScienceConcept,OUTCOME
+Cross Transfer,ScienceConcept,MECHANISM
+Strength Level,ScienceConcept,OUTCOME
+Maintenance Programmes,ScienceConcept,PROGRAMMING
+In-Season Training,ScienceConcept,PROGRAMMING
+Novel Training,ScienceConcept,PROGRAMMING
+Motivation,ScienceConcept,
+Training Parameters,ScienceConcept,TRAINING_VARIABLE
+Soleus Muscle,ScienceConcept,PHYSIOLOGY
+Gastrocnemius Muscle,ScienceConcept,PHYSIOLOGY
+Movement Analysis,ScienceConcept,MECHANISM
+High Power Outputs,ScienceConcept,OUTCOME
+Strength Diagnosis,ScienceConcept,OUTCOME
+Net Strength Production,ScienceConcept,OUTCOME
+Functional Adaptations,ScienceConcept,OUTCOME
+Hormonal Factors,ScienceConcept,PHYSIOLOGY
+Neuromuscular Performance,ScienceConcept,OUTCOME
+Low Repetitions,ScienceConcept,TRAINING_VARIABLE
+strain of loading,ScienceConcept,MECHANISM
+loading characteristics,ScienceConcept,TRAINING_VARIABLE
+acute fatigue,ScienceConcept,RECOVERY
+blood lactate accumulation,ScienceConcept,PHYSIOLOGY
+maximal force,ScienceConcept,OUTCOME
+explosive force production,ScienceConcept,OUTCOME
+fatigue in nervous system,ScienceConcept,RECOVERY
+After Hypertrophic Session,ScienceConcept,
+Force-Time Curve Changes,ScienceConcept,MECHANISM
+Session Type,ScienceConcept,PROGRAMMING
+Maximal Activation,ScienceConcept,MECHANISM
+Synergist Coactivation,ScienceConcept,MECHANISM
+Increase in Muscle Size,ScienceConcept,OUTCOME
+Neural Strength Training Stimuli,ScienceConcept,MECHANISM
+women and men,ScienceConcept,
+women than men,ScienceConcept,
+force-velocity curve,ScienceConcept,MECHANISM
+explosive resistance training,ScienceConcept,PROGRAMMING
+explosive exercises,ScienceConcept,EXERCISE
+heavy resistance training,ScienceConcept,PROGRAMMING
+antagonist coactivation,ScienceConcept,MECHANISM
+mixed and matched,ScienceConcept,PROGRAMMING
+Very High,ScienceConcept,
+Relatively Minor,ScienceConcept,
+Periodically Decreased,ScienceConcept,PROGRAMMING
+Explosive Force,ScienceConcept,OUTCOME
+Fibre Areas,ScienceConcept,PHYSIOLOGY
+Maximum EMGs,ScienceConcept,MECHANISM
+Amino Acid Uptake,ScienceConcept,PHYSIOLOGY
+Initial Strength Increases,ScienceConcept,OUTCOME
+Adjustments,ScienceConcept,PROGRAMMING
+Minor Effects,ScienceConcept,
+Increases in Strength,ScienceConcept,OUTCOME
+Increased Muscle Strength,ScienceConcept,OUTCOME
+Heavy Resistance,ScienceConcept,TRAINING_VARIABLE
+Depressed Strength,ScienceConcept,OUTCOME
+Severe Muscle Soreness,ScienceConcept,RECOVERY
+Maximal Force Development,ScienceConcept,MECHANISM
+Tailored Programmes,ScienceConcept,PROGRAMMING
+Force Production Improvements,ScienceConcept,OUTCOME
+Greater Strength Increases,ScienceConcept,OUTCOME
+Muscular Performance,ScienceConcept,OUTCOME
+Isometric Force-Time Curves,ScienceConcept,MECHANISM
+Force and Velocity Improvements,ScienceConcept,OUTCOME
+Long Duration,ScienceConcept,TRAINING_VARIABLE
+For Athletes,ScienceConcept,
+Force-Velocity Curves,ScienceConcept,MECHANISM
+Force-Time Curve,ScienceConcept,MECHANISM
+High Contraction Velocities,ScienceConcept,MECHANISM
+Increases in Tolerance,ScienceConcept,OUTCOME
+Sports-Specific Attributes,ScienceConcept,PHYSIOLOGY
+Sports Specific Training,ScienceConcept,PROGRAMMING
+daily sessions,ScienceConcept,TRAINING_VARIABLE
+strength training,ScienceConcept,PROGRAMMING
+anabolic hormones,ScienceConcept,PHYSIOLOGY
+muscle strength,ScienceConcept,OUTCOME
+endocrine function,ScienceConcept,PHYSIOLOGY
+Optimal Training Adaptations,ScienceConcept,OUTCOME
+Successful Training Programmes,ScienceConcept,PROGRAMMING
+Evaluation System,ScienceConcept,
+Better Quantification,ScienceConcept,
+Performance Outcomes,ScienceConcept,OUTCOME
+Potential for Change,ScienceConcept,
+Load Intensity,ScienceConcept,TRAINING_VARIABLE
+Avoided,ScienceConcept,
+Source of Mystery,ScienceConcept,
+Individual Needs,ScienceConcept,PROGRAMMING
+Training Priorities,ScienceConcept,PROGRAMMING
+Strength Conditioning Programmes,ScienceConcept,PROGRAMMING
+Lack Of Strength Gains,ScienceConcept,OUTCOME
+Sufficient Stimulus,ScienceConcept,MECHANISM
+Difficult To Measure,ScienceConcept,
+Optimal Training,ScienceConcept,PROGRAMMING
+Coaching Art,ScienceConcept,
+Feedback Quality,ScienceConcept,
+Muscle Training Similarity,ScienceConcept,
+Major Body Joints,ScienceConcept,
+Conditioning Process,ScienceConcept,PROGRAMMING
+Coaches and Trainers,ScienceConcept,
+Trainable Variables,ScienceConcept,TRAINING_VARIABLE
+Specific Features,ScienceConcept,
+Carry-Over,ScienceConcept,OUTCOME
+Programme Design,ScienceConcept,PROGRAMMING
+Slower Rate,ScienceConcept,
+Performance,ScienceConcept,OUTCOME
+Injury Extent,ScienceConcept,
+Initial Injury,ScienceConcept,RECOVERY
+Tissue Strength,ScienceConcept,OUTCOME
+Injury Recovery,ScienceConcept,RECOVERY
+Re-injury,ScienceConcept,RECOVERY
+Exercise Stimuli,ScienceConcept,MECHANISM
+Single Workout Session,ScienceConcept,PROGRAMMING
+Muscle Tissue Activation,ScienceConcept,MECHANISM
+Activation Pattern,ScienceConcept,MECHANISM
+Neural Communication,ScienceConcept,MECHANISM
+Coordinated Movement,ScienceConcept,MECHANISM
+Agonist Muscles,ScienceConcept,MECHANISM
+Agonist Movement,ScienceConcept,MECHANISM
+Single Joint Exercise,ScienceConcept,EXERCISE
+Multijoint Exercise,ScienceConcept,EXERCISE
+Basis of Success,ScienceConcept,
+Multijoint Coordination,ScienceConcept,MECHANISM
+Training Effect,ScienceConcept,OUTCOME
+Greater Muscle Mass,ScienceConcept,OUTCOME
+Fatigue In Muscles,ScienceConcept,RECOVERY
+Effective Training Stimulus,ScienceConcept,MECHANISM
+Continuous Repetition,ScienceConcept,TRAINING_VARIABLE
+Accumulation of Fatigue,ScienceConcept,RECOVERY
+Focus on Goals,ScienceConcept,
+Early in Session,ScienceConcept,PROGRAMMING
+Fatigue Development,ScienceConcept,RECOVERY
+Conditions of Fatigue,ScienceConcept,RECOVERY
+Circuit Weight Training,ScienceConcept,PROGRAMMING
+Muscle Size Gains,ScienceConcept,OUTCOME
+Optimal Quality,ScienceConcept,
+Beginners,ScienceConcept,
+High Activation Levels,ScienceConcept,MECHANISM
+ATP-PC Recovery,ScienceConcept,RECOVERY
+Hormonal Concentrations,ScienceConcept,PHYSIOLOGY
+Optimal Recovery,ScienceConcept,RECOVERY
+Training Progression,ScienceConcept,PROGRAMMING
+Blood Lactate Responses,ScienceConcept,PHYSIOLOGY
+Psychological Anxiety,ScienceConcept,
+Increased Muscle Fatigue,ScienceConcept,PHYSIOLOGY
+Physiological Variables,ScienceConcept,PHYSIOLOGY
+Natural Buffer Mechanisms,ScienceConcept,PHYSIOLOGY
+Neural Recruitment,ScienceConcept,MECHANISM
+Weight Indicated,ScienceConcept,TRAINING_VARIABLE
+High RM Resistance,ScienceConcept,TRAINING_VARIABLE
+heavier loads,ScienceConcept,TRAINING_VARIABLE
+very heavy loads,ScienceConcept,TRAINING_VARIABLE
+training resistance,ScienceConcept,TRAINING_VARIABLE
+30-60% of 1 RM,ScienceConcept,TRAINING_VARIABLE
+training load,ScienceConcept,TRAINING_VARIABLE
+without regular testing,ScienceConcept,
+characteristics of RM continuum,ScienceConcept,TRAINING_VARIABLE
+given load,ScienceConcept,TRAINING_VARIABLE
+joint pain,ScienceConcept,
+resistances for lifts,ScienceConcept,TRAINING_VARIABLE
+higher percentages of 1 RM,ScienceConcept,TRAINING_VARIABLE
+local muscular endurance,ScienceConcept,OUTCOME
+linear relationship,ScienceConcept,
+type of resistance,ScienceConcept,TRAINING_VARIABLE
+continuum of velocities,ScienceConcept,TRAINING_VARIABLE
+specificity of training,ScienceConcept,PROGRAMMING
+slow speed development,ScienceConcept,TRAINING_VARIABLE
+slower speed development,ScienceConcept,TRAINING_VARIABLE
+different loads and intensities,ScienceConcept,TRAINING_VARIABLE
+resistance training workout,ScienceConcept,PROGRAMMING
+configuration of variables,ScienceConcept,TRAINING_VARIABLE
+altered workouts,ScienceConcept,PROGRAMMING
+athlete training cycle,ScienceConcept,PROGRAMMING
+Individual Factors,ScienceConcept,PROGRAMMING
+Heavy Eccentric Actions,ScienceConcept,MECHANISM
+Variations in Frequency,ScienceConcept,TRAINING_VARIABLE
+Tolerance of Training,ScienceConcept,RECOVERY
+Adequate Recovery,ScienceConcept,RECOVERY
+Excessive Training Frequency,ScienceConcept,TRAINING_VARIABLE
+exercise required,ScienceConcept,
+resistance training,ScienceConcept,PROGRAMMING
+consecutive training days,ScienceConcept,TRAINING_VARIABLE
+planned progress,ScienceConcept,PROGRAMMING
+exercise stress too demanding,ScienceConcept,
+training frequency,ScienceConcept,TRAINING_VARIABLE
+amount of exercise,ScienceConcept,TRAINING_VARIABLE
+Strength Performance,ScienceConcept,OUTCOME
+Peak Performances,ScienceConcept,OUTCOME
+Prior Competition,ScienceConcept,RECOVERY
+For Each Athlete,ScienceConcept,
+Physiological Responses,ScienceConcept,PHYSIOLOGY
+Greater Growth Hormone Response,ScienceConcept,PHYSIOLOGY
+Greater Blood Lactic Acid,ScienceConcept,PHYSIOLOGY
+Serum Growth Hormone,ScienceConcept,PHYSIOLOGY
+Workout Design,ScienceConcept,PROGRAMMING
+Moderate Volume,ScienceConcept,TRAINING_VARIABLE
+Hypertrophy to Peaking,ScienceConcept,PROGRAMMING
+Power to Peaking,ScienceConcept,PROGRAMMING
+Strength Power,ScienceConcept,OUTCOME
+Strength Power Increases,ScienceConcept,OUTCOME
+Type IIA Muscle Fibers,ScienceConcept,PHYSIOLOGY
+Adaptations,ScienceConcept,OUTCOME
+Performance Goals,ScienceConcept,OUTCOME
+Type IIA Muscle Fiber,ScienceConcept,PHYSIOLOGY
+lower rate,ScienceConcept,
+Non-Periodized Models,ScienceConcept,PROGRAMMING
+Greater Gains,ScienceConcept,OUTCOME
+Non-Periodized Training,ScienceConcept,PROGRAMMING
+8 Weeks,ScienceConcept,PROGRAMMING
+Local Muscle Endurance,ScienceConcept,OUTCOME
+Body Fat Percentage,ScienceConcept,OUTCOME
+Total Body Weight,ScienceConcept,
+Physical Fitness,ScienceConcept,OUTCOME
+1-3 RM,ScienceConcept,TRAINING_VARIABLE
+4-6 RM,ScienceConcept,TRAINING_VARIABLE
+8-10 RM,ScienceConcept,TRAINING_VARIABLE
+12-15 RM,ScienceConcept,TRAINING_VARIABLE
+12 Weeks,ScienceConcept,PROGRAMMING
+Strength/Power,ScienceConcept,OUTCOME
+Classic Strength/Power Model,ScienceConcept,PROGRAMMING
+greater strength gains,ScienceConcept,OUTCOME
+greater body mass,ScienceConcept,OUTCOME
+percentage body fat,ScienceConcept,OUTCOME
+muscle endurance,ScienceConcept,OUTCOME
+multi-joint exercises,ScienceConcept,EXERCISE
+undulating programme,ScienceConcept,PROGRAMMING
+greater Strength Gain,ScienceConcept,OUTCOME
+Strength Endurance,ScienceConcept,OUTCOME
+Strength Power Athletes,ScienceConcept,
+Physiological Adaptation,ScienceConcept,OUTCOME
+Optimal Physical Development,ScienceConcept,OUTCOME
+Physical Development Programmes,ScienceConcept,PROGRAMMING
+Yearly Training Plan,ScienceConcept,PROGRAMMING
+Training Phases,ScienceConcept,PROGRAMMING
+Training Period,ScienceConcept,PROGRAMMING
+Overall Strength Capabilities,ScienceConcept,OUTCOME
+Training Drills,ScienceConcept,EXERCISE
+Athletes for Competition,ScienceConcept,PROGRAMMING
+Physical Toleration,ScienceConcept,
+Gradual Entry,ScienceConcept,PROGRAMMING
+Athlete's Ability,ScienceConcept,OUTCOME
+Light Loads,ScienceConcept,TRAINING_VARIABLE
+Compromised Progress,ScienceConcept,
+Physical Restoration,ScienceConcept,RECOVERY
+Nervous System Adaptations,ScienceConcept,PHYSIOLOGY
+Overtraining Problems,ScienceConcept,RECOVERY
+Hypertrophy Development,ScienceConcept,OUTCOME
+Variation in Training Stimulus,ScienceConcept,PROGRAMMING
+7-10-day cycle,ScienceConcept,PROGRAMMING
+15-RM range,ScienceConcept,TRAINING_VARIABLE
+neuromuscular system,ScienceConcept,PHYSIOLOGY
+workout stimulus,ScienceConcept,MECHANISM
+primary exercises,ScienceConcept,EXERCISE
+carefully,ScienceConcept,
+Training Success,ScienceConcept,OUTCOME
+Major Muscle Groups,ScienceConcept,
+Further Recovery,ScienceConcept,RECOVERY
+Anaerobic Performance,ScienceConcept,OUTCOME
+Kick Performance,ScienceConcept,OUTCOME
+Soccer Kick,ScienceConcept,EXERCISE
+Peak Ball Velocity,ScienceConcept,OUTCOME
+Strength Recovery,ScienceConcept,RECOVERY
+1-2 Minutes,ScienceConcept,TRAINING_VARIABLE
+Body Balance Control,ScienceConcept,MECHANISM
+Exercise Effectiveness,ScienceConcept,OUTCOME
+Machines,ScienceConcept,EXERCISE
+Performance Factors,ScienceConcept,OUTCOME
+Maximal Force Exertion,ScienceConcept,MECHANISM
+Force Ballistically,ScienceConcept,MECHANISM
+Maximal Force Production,ScienceConcept,MECHANISM
+3-4 Minutes,ScienceConcept,TRAINING_VARIABLE
+Catabolic Responses,ScienceConcept,PHYSIOLOGY
+Maximal Force Generation,ScienceConcept,MECHANISM
+Explosiveness,ScienceConcept,OUTCOME
+Intensity Level,ScienceConcept,TRAINING_VARIABLE
+Last Week,ScienceConcept,
+Recovery Week,ScienceConcept,RECOVERY
+Plyometric Training Intensity,ScienceConcept,TRAINING_VARIABLE
+Injury,ScienceConcept,
+Severe Exhaustion,ScienceConcept,RECOVERY
+Metabolic Continuum,ScienceConcept,PHYSIOLOGY
+Running Economy,ScienceConcept,OUTCOME
+Repetitions and Sets,ScienceConcept,TRAINING_VARIABLE
+variation of acute programme variables,ScienceConcept,PROGRAMMING
+competitive cycle,ScienceConcept,PROGRAMMING
+non-intensive relaxed manner,ScienceConcept,
+performance gains,ScienceConcept,OUTCOME
+training outcomes,ScienceConcept,OUTCOME
+intense training,ScienceConcept,TRAINING_VARIABLE
+rest,ScienceConcept,RECOVERY
+Aerobic Performance,ScienceConcept,OUTCOME
+Endurance Development,ScienceConcept,OUTCOME
+10-km Run Times,ScienceConcept,OUTCOME
+Athlete Performance,ScienceConcept,OUTCOME
+Running Performance,ScienceConcept,OUTCOME
+Contraction Force,ScienceConcept,MECHANISM
+Ground Reaction Forces,ScienceConcept,MECHANISM
+Responsive,ScienceConcept,
+Postural Support,ScienceConcept,
+Postural Muscle Support Loss,ScienceConcept,OUTCOME
+Foot Strike Time,ScienceConcept,TRAINING_VARIABLE
+Volume and Intensity,ScienceConcept,TRAINING_VARIABLE
+Squats and Lunges,ScienceConcept,EXERCISE
+Seated Rows,ScienceConcept,EXERCISE
+Crunches and L-Seats,ScienceConcept,EXERCISE
+Explosive Power Training,ScienceConcept,PROGRAMMING
+Training Flexibility,ScienceConcept,
+Swimming Performance,ScienceConcept,OUTCOME
+Muscle Efficiency,ScienceConcept,PHYSIOLOGY
+Swimming Speed,ScienceConcept,OUTCOME
+Overuse,ScienceConcept,RECOVERY
+Shoulder Strength,ScienceConcept,OUTCOME
+Velocity,ScienceConcept,TRAINING_VARIABLE
+Swimming Velocity,ScienceConcept,OUTCOME
+Training Programme,ScienceConcept,PROGRAMMING
+Increased Repetitions,ScienceConcept,TRAINING_VARIABLE
+Joint Stability,ScienceConcept,MECHANISM
+Crunches,ScienceConcept,EXERCISE
+Weights Programme,ScienceConcept,PROGRAMMING
+Athlete Programming,ScienceConcept,PROGRAMMING
+Physical Performance,ScienceConcept,OUTCOME
+Vital Role,ScienceConcept,
+Weight Loss,ScienceConcept,OUTCOME
+Physical Conditioning,ScienceConcept,PROGRAMMING
+Wrestling Performance,ScienceConcept,OUTCOME
+Physical Stress,ScienceConcept,MECHANISM
+Muscular Activity,ScienceConcept,MECHANISM
+Muscle Lactate,ScienceConcept,PHYSIOLOGY
+Buffered,ScienceConcept,MECHANISM
+Power Movements,ScienceConcept,EXERCISE
+Maximal Aerobic Capacity,ScienceConcept,OUTCOME
+Wrestling Moves,ScienceConcept,EXERCISE
+Conditioning Programme,ScienceConcept,PROGRAMMING
+Wrestling Match,ScienceConcept,
+Wrestler's Fat-Free Mass,ScienceConcept,OUTCOME
+Recovery Nutrition,ScienceConcept,RECOVERY
+Strength Power Base,ScienceConcept,OUTCOME
+Acidosis Effects,ScienceConcept,PHYSIOLOGY
+Wrestling,ScienceConcept,
+Loading Specific,ScienceConcept,PROGRAMMING
+Optimal Physical Status,ScienceConcept,
+Volleyball Performance,ScienceConcept,OUTCOME
+Agility Levels,ScienceConcept,OUTCOME
+Player Position,ScienceConcept,
+Vertical Jump Power,ScienceConcept,OUTCOME
+Volleyball,ScienceConcept,
+Open Kinetic Chain Exercises,ScienceConcept,EXERCISE
+Shoulder Musculature,ScienceConcept,PHYSIOLOGY
+Knees and Ankles,ScienceConcept,
+Military Press,ScienceConcept,EXERCISE
+Dumb-bell Bump Raise,ScienceConcept,EXERCISE
+Upright Row,ScienceConcept,EXERCISE
+Split Squat,ScienceConcept,EXERCISE
+Lunge,ScienceConcept,EXERCISE
+Side Squat,ScienceConcept,EXERCISE
+Pull Over,ScienceConcept,EXERCISE
+Seated Row,ScienceConcept,EXERCISE
+Lateral Pull Down,ScienceConcept,EXERCISE
+Calf Raise,ScienceConcept,EXERCISE
+Snatch,ScienceConcept,EXERCISE
+Acute Training Variables,ScienceConcept,TRAINING_VARIABLE
+Hang Power Clean,ScienceConcept,EXERCISE
+10 RM Loads,ScienceConcept,TRAINING_VARIABLE
+5 RM Loads,ScienceConcept,TRAINING_VARIABLE
+Lower Repetition Ranges,ScienceConcept,TRAINING_VARIABLE
+Back Squat,ScienceConcept,EXERCISE
+Split Squats,ScienceConcept,EXERCISE
+Side Squats,ScienceConcept,EXERCISE
+every 2 weeks,ScienceConcept,TRAINING_VARIABLE
+slightly,ScienceConcept,
+Military Presses,ScienceConcept,EXERCISE
+Overhead Work,ScienceConcept,EXERCISE
+bold,ScienceConcept,
+Pre-season Mesocycle,ScienceConcept,PROGRAMMING
+Three Sessions Per Week,ScienceConcept,TRAINING_VARIABLE
+Every 2 Weeks,ScienceConcept,PROGRAMMING
+Peak Athletes,ScienceConcept,
+Back Squats,ScienceConcept,EXERCISE
+Minimize Training Time,ScienceConcept,PROGRAMMING
+In-season Mesocycle,ScienceConcept,PROGRAMMING
+mesocycle,ScienceConcept,PROGRAMMING
+maintenance of strength,ScienceConcept,OUTCOME
+strength and power,ScienceConcept,OUTCOME
+stimulus change,ScienceConcept,PROGRAMMING
+further variety,ScienceConcept,PROGRAMMING
+undulating pattern,ScienceConcept,PROGRAMMING
+variety during training,ScienceConcept,PROGRAMMING
+competitive season,ScienceConcept,PROGRAMMING
+very short,ScienceConcept,TRAINING_VARIABLE
+accommodate fatigue,ScienceConcept,RECOVERY
+volume is low,ScienceConcept,TRAINING_VARIABLE
+important contests,ScienceConcept,
+Anaerobic Energy Systems,ScienceConcept,PHYSIOLOGY
+Training Hours,ScienceConcept,TRAINING_VARIABLE
+Greater Opportunity,ScienceConcept,
+Injury Prevention Regimens,ScienceConcept,PROGRAMMING
+Strength Building,ScienceConcept,PROGRAMMING
+Increased Force Development,ScienceConcept,MECHANISM
+Energy Systems,ScienceConcept,PHYSIOLOGY
+Overuse Symptoms,ScienceConcept,RECOVERY
+programme design,ScienceConcept,PROGRAMMING
+gymnastics training,ScienceConcept,PROGRAMMING
+periodized training programmes,ScienceConcept,PROGRAMMING
+pre-season,ScienceConcept,PROGRAMMING
+2 to 3 minutes,ScienceConcept,TRAINING_VARIABLE
+performance,ScienceConcept,OUTCOME
+injury,ScienceConcept,RECOVERY
+competitive career,ScienceConcept,
+overall strength,ScienceConcept,OUTCOME
+muscle development,ScienceConcept,OUTCOME
+overuse injuries,ScienceConcept,RECOVERY
+power game,ScienceConcept,OUTCOME
+ATP,ScienceConcept,PHYSIOLOGY
+Immediate Fuel,ScienceConcept,
+Carbohydrate Breakdown,ScienceConcept,PHYSIOLOGY
+Injuries,ScienceConcept,RECOVERY
+Metabolic Function,ScienceConcept,PHYSIOLOGY
+Stored ATP-PC,ScienceConcept,PHYSIOLOGY
+Lactic Acid Levels,ScienceConcept,PHYSIOLOGY
+Resistance Training Workout,ScienceConcept,PROGRAMMING
+Greater Fatigue,ScienceConcept,RECOVERY
+Metabolic Preparation,ScienceConcept,PHYSIOLOGY
+Psychological Toleration,ScienceConcept,
+Time Economy,ScienceConcept,
+Metabolic Dimension,ScienceConcept,
+Human Movement,ScienceConcept,MECHANISM
+tolerate forces on muscles,ScienceConcept,MECHANISM
+force on the ball,ScienceConcept,
+tennis,ScienceConcept,
+applying force against ground,ScienceConcept,MECHANISM
+stability and alignment,ScienceConcept,MECHANISM
+Specific Joint Angle,ScienceConcept,TRAINING_VARIABLE
+Biomechanical Profile,ScienceConcept,MECHANISM
+Serve,ScienceConcept,
+Gluteals,ScienceConcept,PHYSIOLOGY
+Pectorals,ScienceConcept,PHYSIOLOGY
+Triceps,ScienceConcept,
+Wrist Flexors,ScienceConcept,PHYSIOLOGY
+Handgrip Strength,ScienceConcept,OUTCOME
+Biceps Strength Increase,ScienceConcept,OUTCOME
+Tennis Actions,ScienceConcept,EXERCISE
+Strength Ratios,ScienceConcept,OUTCOME
+Deceleration Forces,ScienceConcept,MECHANISM
+Equal Contribution,ScienceConcept,
+Individual Considerations,ScienceConcept,PROGRAMMING
+Tennis-Induced Muscle Hypertrophy,ScienceConcept,OUTCOME
+Size and Strength,ScienceConcept,OUTCOME
+Muscle Size Increases,ScienceConcept,OUTCOME
+Tennis-Specific Components,ScienceConcept,PROGRAMMING
+Individual Programming,ScienceConcept,PROGRAMMING
+Increasing Strength and Hypertrophy,ScienceConcept,OUTCOME
+Sport-Induced Differences,ScienceConcept,PHYSIOLOGY
+Workout Variation,ScienceConcept,PROGRAMMING
+Competition Schedule,ScienceConcept,PROGRAMMING
+Metabolic Profile,ScienceConcept,PHYSIOLOGY
+Workout Guidelines,ScienceConcept,PROGRAMMING
+Exercise Load,ScienceConcept,TRAINING_VARIABLE
+Bent Over Row,ScienceConcept,EXERCISE
+Leg Curl,ScienceConcept,EXERCISE
+Physical Development,ScienceConcept,OUTCOME
+High Quality Repetitions,ScienceConcept,TRAINING_VARIABLE
+Performance Levels,ScienceConcept,OUTCOME
+Exercise Performance,ScienceConcept,OUTCOME
+Skill Development,ScienceConcept,OUTCOME
+Complex Techniques,ScienceConcept,
+2-3 min,ScienceConcept,TRAINING_VARIABLE
+Cleans and Pulls,ScienceConcept,EXERCISE
+1.5-1 min Rest,ScienceConcept,TRAINING_VARIABLE
+Sex Differences,ScienceConcept,PHYSIOLOGY
+Program Design,ScienceConcept,PROGRAMMING
+Weaker in Women,ScienceConcept,OUTCOME
+Closer to Men,ScienceConcept,
+Sex Difference,ScienceConcept,PHYSIOLOGY
+Relative to Body Weight,ScienceConcept,TRAINING_VARIABLE
+50% of Men,ScienceConcept,
+55.8% of Men,ScienceConcept,
+Concentric Strength,ScienceConcept,OUTCOME
+Success,ScienceConcept,OUTCOME
+Men’s Power Output,ScienceConcept,OUTCOME
+Rate of Force Development,ScienceConcept,OUTCOME
+Women than Men,ScienceConcept,PHYSIOLOGY
+Both Sexes,ScienceConcept,
+Vertical Jump Ability,ScienceConcept,OUTCOME
+Force Development,ScienceConcept,MECHANISM
+Mental Aggressiveness,ScienceConcept,
+After 3-5 Months,ScienceConcept,
+Staleness,ScienceConcept,RECOVERY
+Greatest Strength Difference,ScienceConcept,OUTCOME
+Upper Body Development,ScienceConcept,OUTCOME
+Muscle to Muscle,ScienceConcept,
+Men than Women,ScienceConcept,
+Fibre Size Differences,ScienceConcept,PHYSIOLOGY
+Force Capabilities,ScienceConcept,MECHANISM
+Upper Arm Size,ScienceConcept,OUTCOME
+Performance Requirements,ScienceConcept,OUTCOME
+Sporting Performance,ScienceConcept,OUTCOME
+Training Program Adjustment,ScienceConcept,PROGRAMMING
+Exercise Volume,ScienceConcept,TRAINING_VARIABLE
+Neural Activation Decrease,ScienceConcept,MECHANISM
+Vertical Jumping Power,ScienceConcept,OUTCOME
+Decreases in Power,ScienceConcept,OUTCOME
+Recovery Periods,ScienceConcept,RECOVERY
+Muscle Mass Maintenance,ScienceConcept,OUTCOME
+Periodical Peaking,ScienceConcept,PROGRAMMING
+Power Decrease,ScienceConcept,OUTCOME
+Effects of Detraining,ScienceConcept,OUTCOME
+Performance Decrement,ScienceConcept,OUTCOME
+Proper Training Principles,ScienceConcept,PROGRAMMING
+Overtraining Problem,ScienceConcept,RECOVERY
+Biological Stress Response,ScienceConcept,PHYSIOLOGY
+New Level of Performance,ScienceConcept,OUTCOME
+Impairments in Performance,ScienceConcept,OUTCOME
+Short-Term Decreases in Performance,ScienceConcept,RECOVERY
+Pre-Season Training,ScienceConcept,PROGRAMMING
+Impaired Performances,ScienceConcept,OUTCOME
+Performance Decrements,ScienceConcept,OUTCOME
+Below Par Performance,ScienceConcept,OUTCOME
+Risk of Overtraining,ScienceConcept,RECOVERY
+Small Muscle Mass Exercises,ScienceConcept,EXERCISE
+Large Muscle Mass Exercise,ScienceConcept,EXERCISE
+Small Muscle Mass Exercise,ScienceConcept,EXERCISE
+Similar Training,ScienceConcept,PROGRAMMING
+Power Production,ScienceConcept,MECHANISM
+Heavier Loads,ScienceConcept,TRAINING_VARIABLE
+Stress Levels,ScienceConcept,PHYSIOLOGY
+Inappropriate Adaptation,ScienceConcept,OUTCOME
+Excessive Loading,ScienceConcept,TRAINING_VARIABLE
+Synergistic Muscles,ScienceConcept,MECHANISM
+Proprioceptive Development,ScienceConcept,PHYSIOLOGY
+Clear Load Indication,ScienceConcept,TRAINING_VARIABLE
+Very Stressful,ScienceConcept,
+Machines and Free Weights,ScienceConcept,EXERCISE
+Total Training Stress,ScienceConcept,TRAINING_VARIABLE
+Physiological Effects,ScienceConcept,PHYSIOLOGY
+Lower Power Exercises,ScienceConcept,EXERCISE
+Motor Coordination,ScienceConcept,MECHANISM
+Work Performed,ScienceConcept,TRAINING_VARIABLE
+Joules,ScienceConcept,
+Mass Moved,ScienceConcept,TRAINING_VARIABLE
+Power of Exercise,ScienceConcept,MECHANISM
+Rate of Work Production,ScienceConcept,
+Cleans Snatches Jerks,ScienceConcept,EXERCISE
+Overtrained Condition,ScienceConcept,RECOVERY
+Repetitions Performed,ScienceConcept,TRAINING_VARIABLE
+Long-Term Success,ScienceConcept,OUTCOME
+relationship between volume and intensity,ScienceConcept,TRAINING_VARIABLE
+Low Intensity,ScienceConcept,TRAINING_VARIABLE
+restoration of capacity,ScienceConcept,RECOVERY
+quantification of data,ScienceConcept,
+Improper Exercise Selection,ScienceConcept,PROGRAMMING
+Decreased Performance,ScienceConcept,OUTCOME
+Lower Body Power,ScienceConcept,OUTCOME
+Sprint Performance,ScienceConcept,OUTCOME
+Training Speed,ScienceConcept,TRAINING_VARIABLE
+Sprint Speed,ScienceConcept,OUTCOME
+Agility,ScienceConcept,OUTCOME
+Technique Breakdown,ScienceConcept,
+Overuse Injuries,ScienceConcept,RECOVERY
+Parasympathetic Overtraining,ScienceConcept,RECOVERY
+Decreased Testosterone,ScienceConcept,PHYSIOLOGY
+Augmented Cortisol,ScienceConcept,PHYSIOLOGY
+Anabolic-Catabolic Balance,ScienceConcept,PHYSIOLOGY
+Decreased Growth Hormone,ScienceConcept,PHYSIOLOGY
+Fibre Type,ScienceConcept,PHYSIOLOGY
+IIB to IIA,ScienceConcept,PHYSIOLOGY
+Decreased Lactate Responses,ScienceConcept,PHYSIOLOGY
+Decreased Ammonia Responses,ScienceConcept,PHYSIOLOGY
+Diminished Sympathetic Response,ScienceConcept,PHYSIOLOGY
+Mood Disturbances,ScienceConcept,RECOVERY
+Immune Responses,ScienceConcept,PHYSIOLOGY
+Psychological Responses,ScienceConcept,
+Individual Maturity,ScienceConcept,PROGRAMMING
+Carefully Graded,ScienceConcept,PROGRAMMING
+Power in Young Athletes,ScienceConcept,OUTCOME
+Problematic for Children,ScienceConcept,
+Limit Injury Potential,ScienceConcept,RECOVERY
+therapeutic exercise modality,ScienceConcept,PROGRAMMING
+complex exercises,ScienceConcept,EXERCISE
+resistance exercises,ScienceConcept,EXERCISE
+masters athletes,ScienceConcept,
+supervision for safety,ScienceConcept,
+1-RM Strength Improvement,ScienceConcept,OUTCOME
+Plateauing Effect,ScienceConcept,OUTCOME
+Longer Training Period,ScienceConcept,PROGRAMMING
+Stress Hormone Responses,ScienceConcept,PHYSIOLOGY
+Jump Height Power Development,ScienceConcept,OUTCOME
+Power Performance,ScienceConcept,OUTCOME
+Alterations in Neuromuscular System,ScienceConcept,PHYSIOLOGY
+Single Training Mode,ScienceConcept,PROGRAMMING
+Muscle Fibres,ScienceConcept,PHYSIOLOGY
+Fibre Populations,ScienceConcept,PHYSIOLOGY
+Lower Body Pounding,ScienceConcept,
+Adrenal Activation,ScienceConcept,PHYSIOLOGY
+Catabolic Environment,ScienceConcept,PHYSIOLOGY
+Optimal Adaptational Response,ScienceConcept,OUTCOME
+Extreme Volumes,ScienceConcept,TRAINING_VARIABLE
+Strength Characteristics,ScienceConcept,OUTCOME
+Maximal Voluntary Strength,ScienceConcept,OUTCOME
+Training Quantity,ScienceConcept,TRAINING_VARIABLE
+Athletes over 35,ScienceConcept,PROGRAMMING
+Knee Injury,ScienceConcept,
+Knee Integrity,ScienceConcept,
+Tissue Elasticity,ScienceConcept,
+Low Back Pain,ScienceConcept,
+Injury Resistance,ScienceConcept,
+Back Health,ScienceConcept,RECOVERY
+Muscle Strains,ScienceConcept,RECOVERY
+Fatigue Effects,ScienceConcept,RECOVERY
+Safe Weight Room,ScienceConcept,
+Lower Back,ScienceConcept,
+Gloves,ScienceConcept,
+Shoes,ScienceConcept,
+Pumping Blood Difficult,ScienceConcept,
+Lower Back Involvement,ScienceConcept,
+Palm Protection,ScienceConcept,
+Arch Support,ScienceConcept,
+Slipping While Lifting,ScienceConcept,
+Disease Risk,ScienceConcept,
+Mental Health,ScienceConcept,
+Increased Metabolic Capacities,ScienceConcept,PHYSIOLOGY
+Given Metabolic Rate,ScienceConcept,PHYSIOLOGY
+Metabolic Substrates,ScienceConcept,PHYSIOLOGY
+Muscle Function,ScienceConcept,PHYSIOLOGY
+Force Summation,ScienceConcept,MECHANISM
+Force Decrease with Velocity Increase,ScienceConcept,MECHANISM
+Force-Calcium Relationship,ScienceConcept,PHYSIOLOGY
+Adaptation to Demands,ScienceConcept,OUTCOME
+Minimal Contraction,ScienceConcept,MECHANISM
+Sustained Elevation of [Ca2+],ScienceConcept,PHYSIOLOGY
+brief active force,ScienceConcept,MECHANISM
+with repeated activations,ScienceConcept,MECHANISM
+sarcomere length,ScienceConcept,MECHANISM
+during activation,ScienceConcept,MECHANISM
+prior activation,ScienceConcept,MECHANISM
+8 Hz to 70 Hz,ScienceConcept,
+Regulatory Light Chain Phosphorylation,ScienceConcept,PHYSIOLOGY
+Regulatory Light Chain,ScienceConcept,PHYSIOLOGY
+Increased Force,ScienceConcept,OUTCOME
+Crossbridge Deficit,ScienceConcept,MECHANISM
+Increased Velocity,ScienceConcept,TRAINING_VARIABLE
+Rate Constants,ScienceConcept,
+Crossbridge Disengagement,ScienceConcept,MECHANISM
+Motor Unit Activation,ScienceConcept,MECHANISM
+Higher Exercise Intensity,ScienceConcept,TRAINING_VARIABLE
+Threshold Exceedance,ScienceConcept,MECHANISM
+V̇O2max,ScienceConcept,PHYSIOLOGY
+Fibre-Type Distribution,ScienceConcept,PHYSIOLOGY
+Maximal Velocity,ScienceConcept,OUTCOME
+Energy Cost,ScienceConcept,PHYSIOLOGY
+Net Energy Cost,ScienceConcept,
+Sufficient Energy,ScienceConcept,PHYSIOLOGY
+Strength Workouts,ScienceConcept,PROGRAMMING
+Workout Recovery,ScienceConcept,RECOVERY
+Alternative Fuels,ScienceConcept,PHYSIOLOGY
+Sweat Rate,ScienceConcept,PHYSIOLOGY
+Dehydration Risk,ScienceConcept,RECOVERY
+Optimal MPS,ScienceConcept,PHYSIOLOGY
+High-Quality,ScienceConcept,
+Potentiation,ScienceConcept,MECHANISM
+Voluntary Contraction,ScienceConcept,MECHANISM
+Twitch,ScienceConcept,PHYSIOLOGY
+Motor Unit Involvement,ScienceConcept,MECHANISM
+High Intensity Performance,ScienceConcept,OUTCOME
+Subsequent Performance,ScienceConcept,OUTCOME
+Reduction in Performance,ScienceConcept,OUTCOME
+Post Exercise Fatigue,ScienceConcept,RECOVERY
+Repetitive Activation,ScienceConcept,MECHANISM
+Subsequent Exercise Performance,ScienceConcept,OUTCOME
+Motor Cortex to Myocytes,ScienceConcept,MECHANISM
+Signal Transmission,ScienceConcept,MECHANISM
+Glycogen Stores,ScienceConcept,PHYSIOLOGY
+Contractile Response,ScienceConcept,MECHANISM
+Calcium Sensitivity,ScienceConcept,PHYSIOLOGY
+Reduced Force Production,ScienceConcept,OUTCOME
+Motor Units,ScienceConcept,MECHANISM
+Fatigue Mechanism,ScienceConcept,MECHANISM
+Muscle Perfusion,ScienceConcept,PHYSIOLOGY
+Endurance Running Performance,ScienceConcept,OUTCOME
+Endurance Performance,ScienceConcept,OUTCOME
+Myosin Isoform Expression,ScienceConcept,PHYSIOLOGY
+Fiber Type Transformation,ScienceConcept,PHYSIOLOGY
+Energy Cost of Running,ScienceConcept,PHYSIOLOGY
+Velocity Increases,ScienceConcept,OUTCOME
+Shortening Contraction,ScienceConcept,MECHANISM
+Maximal Isometric Force,ScienceConcept,OUTCOME
+Potential Energy,ScienceConcept,MECHANISM
+Large Powerful Muscles,ScienceConcept,OUTCOME
+Endurance Athletes,ScienceConcept,
+Energy Rapidly,ScienceConcept,PHYSIOLOGY
+Endurance Runners,ScienceConcept,
+Fatiguing Consequences,ScienceConcept,RECOVERY
+General Acidosis,ScienceConcept,PHYSIOLOGY
+Increased Extracellular K+,ScienceConcept,PHYSIOLOGY
+Athletic Performance,ScienceConcept,OUTCOME
+High VO2max,ScienceConcept,OUTCOME
+Force Generation,ScienceConcept,MECHANISM
+Actin Filament,ScienceConcept,PHYSIOLOGY
+Myosin Filament,ScienceConcept,PHYSIOLOGY
+Sarcomeres,ScienceConcept,PHYSIOLOGY
+Troponin,ScienceConcept,PHYSIOLOGY
+Sarcomere Shortening,ScienceConcept,MECHANISM
+High Oxidative Capacity,ScienceConcept,PHYSIOLOGY
+High Glycolytic Capacity,ScienceConcept,PHYSIOLOGY
+Crossbridge Alignment,ScienceConcept,PHYSIOLOGY
+Quickly,ScienceConcept,
+superior growth,ScienceConcept,OUTCOME
+muscle size,ScienceConcept,OUTCOME
+in fast-twitch fibers,ScienceConcept,PHYSIOLOGY
+smaller cross-sectional area,ScienceConcept,PHYSIOLOGY
+greater cross-sectional area,ScienceConcept,OUTCOME
+limited hypertrophy capacity,ScienceConcept,OUTCOME
+exercise-induced muscle size increase,ScienceConcept,OUTCOME
+neural and muscular responses,ScienceConcept,MECHANISM
+after resistance training,ScienceConcept,
+for several weeks,ScienceConcept,PROGRAMMING
+neural improvements,ScienceConcept,MECHANISM
+strength gains,ScienceConcept,OUTCOME
+with resistance training,ScienceConcept,
+after regular training,ScienceConcept,
+during high-intensity exercise,ScienceConcept,MECHANISM
+after training,ScienceConcept,
+Low-Threshold Motor Units,ScienceConcept,MECHANISM
+Recruitment Thresholds,ScienceConcept,MECHANISM
+Maximal Discharge Rate,ScienceConcept,MECHANISM
+Motor Unit Function,ScienceConcept,MECHANISM
+Forceful Muscle Contraction,ScienceConcept,MECHANISM
+Opposition to Agonist,ScienceConcept,MECHANISM
+Speed of Contraction,ScienceConcept,TRAINING_VARIABLE
+Dynamic Balance,ScienceConcept,
+1.2% a Day,ScienceConcept,TRAINING_VARIABLE
+Nutrient Delivery,ScienceConcept,RECOVERY
+Myofiber Disruption,ScienceConcept,MECHANISM
+Muscle Tissue Size,ScienceConcept,OUTCOME
+Muscle Length Increase,ScienceConcept,OUTCOME
+Sarcomere Addition,ScienceConcept,MECHANISM
+Sarcomeres in Series,ScienceConcept,PHYSIOLOGY
+Serial Decrease,ScienceConcept,
+Fascicle Length Increase,ScienceConcept,OUTCOME
+Muscle Bulk,ScienceConcept,OUTCOME
+Sarcoplasmic Accumulation,ScienceConcept,PHYSIOLOGY
+Higher Glycogen Content,ScienceConcept,PHYSIOLOGY
+Fluid Storage,ScienceConcept,PHYSIOLOGY
+Parallel Hypertrophy,ScienceConcept,OUTCOME
+Sarcoplasmic Volume,ScienceConcept,PHYSIOLOGY
+Sarcoplasmic Protein,ScienceConcept,PHYSIOLOGY
+Glycogen Concentrations,ScienceConcept,PHYSIOLOGY
+Myosin Concentrations,ScienceConcept,PHYSIOLOGY
+Existing Fibers,ScienceConcept,PHYSIOLOGY
+Muscle Health,ScienceConcept,PHYSIOLOGY
+Satellite Cell Population,ScienceConcept,PHYSIOLOGY
+Contractile Protein Synthesis,ScienceConcept,PHYSIOLOGY
+mRNA Production,ScienceConcept,PHYSIOLOGY
+Myonuclear Domains,ScienceConcept,PHYSIOLOGY
+Satellite Cell Pool,ScienceConcept,PHYSIOLOGY
+Satellite Cell Obliteration,ScienceConcept,PHYSIOLOGY
+Well-Trained People,ScienceConcept,PHYSIOLOGY
+Myofiber Size,ScienceConcept,PHYSIOLOGY
+Myonuclei Count,ScienceConcept,PHYSIOLOGY
+Anabolic Potential,ScienceConcept,PHYSIOLOGY
+Satellite Cell Accretion,ScienceConcept,MECHANISM
+Hyperplasia,ScienceConcept,MECHANISM
+Increased Synthesis,ScienceConcept,PHYSIOLOGY
+Tissue Growth,ScienceConcept,OUTCOME
+IGF-1 Receptor,ScienceConcept,PHYSIOLOGY
+IGF-1Ec Expression,ScienceConcept,PHYSIOLOGY
+Nonhepatic Synthesis,ScienceConcept,PHYSIOLOGY
+IGF-1 Effects,ScienceConcept,PHYSIOLOGY
+Muscle Fiber Differentiation,ScienceConcept,PHYSIOLOGY
+Circulating IGF-1 Levels,ScienceConcept,PHYSIOLOGY
+Amino Acid Incorporation,ScienceConcept,PHYSIOLOGY
+Intact IGF-1 Receptor,ScienceConcept,PHYSIOLOGY
+IGF-1 Action,ScienceConcept,PHYSIOLOGY
+MGF Production,ScienceConcept,PHYSIOLOGY
+IGF-1 Release,ScienceConcept,PHYSIOLOGY
+Testosterone Effects,ScienceConcept,PHYSIOLOGY
+Proteolysis,ScienceConcept,PHYSIOLOGY
+IGFBP-4 Activity,ScienceConcept,PHYSIOLOGY
+Proteolysis Rate,ScienceConcept,PHYSIOLOGY
+Basal Testosterone Levels,ScienceConcept,PHYSIOLOGY
+Protein Translation,ScienceConcept,PHYSIOLOGY
+Muscle Anabolism,ScienceConcept,PHYSIOLOGY
+Contractile Proteins,ScienceConcept,PHYSIOLOGY
+Growth Hormone Production,ScienceConcept,PHYSIOLOGY
+Anabolic Processes,ScienceConcept,PHYSIOLOGY
+Chronic Anabolic Signaling,ScienceConcept,PHYSIOLOGY
+Myokine Synthesis,ScienceConcept,PHYSIOLOGY
+MGF mRNA expression,ScienceConcept,PHYSIOLOGY
+muscle recovery,ScienceConcept,RECOVERY
+post-exercise immune response,ScienceConcept,PHYSIOLOGY
+satellite cell proliferation,ScienceConcept,PHYSIOLOGY
+myofibrillar protein synthesis,ScienceConcept,PHYSIOLOGY
+quiescent satellite cells,ScienceConcept,PHYSIOLOGY
+protein balance,ScienceConcept,PHYSIOLOGY
+Anabolic Actions,ScienceConcept,MECHANISM
+Collagen Synthesis,ScienceConcept,PHYSIOLOGY
+IL-6 Production,ScienceConcept,PHYSIOLOGY
+IL-15 Protein Levels,ScienceConcept,PHYSIOLOGY
+IL-15 mRNA Levels,ScienceConcept,PHYSIOLOGY
+protein breakdown reduction,ScienceConcept,PHYSIOLOGY
+muscle weight increase,ScienceConcept,OUTCOME
+oxidative properties,ScienceConcept,PHYSIOLOGY
+fatigue properties,ScienceConcept,PHYSIOLOGY
+skeletal muscle gene expression,ScienceConcept,PHYSIOLOGY
+muscle mass loss,ScienceConcept,OUTCOME
+myogenic progression,ScienceConcept,PHYSIOLOGY
+muscle protein synthesis,ScienceConcept,PHYSIOLOGY
+Marked Hypertrophy,ScienceConcept,OUTCOME
+Doubling Muscle Mass,ScienceConcept,OUTCOME
+Muscle Tissue Quality,ScienceConcept,PHYSIOLOGY
+Hypertrophy in Slow-Twitch Fibers,ScienceConcept,PHYSIOLOGY
+Net Protein Balance,ScienceConcept,PHYSIOLOGY
+In Series or Parallel,ScienceConcept,
+Growth Response,ScienceConcept,OUTCOME
+Satellite Cell Interaction,ScienceConcept,PHYSIOLOGY
+HGF Release,ScienceConcept,PHYSIOLOGY
+Proliferative Response,ScienceConcept,PHYSIOLOGY
+Myokines Effects,ScienceConcept,PHYSIOLOGY
+Muscle Hypertrophic Adaptations,ScienceConcept,OUTCOME
+greatest effect,ScienceConcept,
+distinct genes,ScienceConcept,PHYSIOLOGY
+MAPK Phosphorylation,ScienceConcept,PHYSIOLOGY
+Mechanotransduction,ScienceConcept,MECHANISM
+important factor,ScienceConcept,
+Molecular Events,ScienceConcept,PHYSIOLOGY
+Intracellular Signal Transduction,ScienceConcept,PHYSIOLOGY
+Nutrient Recovery,ScienceConcept,RECOVERY
+Mechanosensory Elements,ScienceConcept,MECHANISM
+FAK Activation,ScienceConcept,PHYSIOLOGY
+Anabolic Pathways,ScienceConcept,PHYSIOLOGY
+Sensory Signal,ScienceConcept,MECHANISM
+Muscle Protein Balance,ScienceConcept,PHYSIOLOGY
+mRNA Translation,ScienceConcept,PHYSIOLOGY
+Cellular Energy Balance,ScienceConcept,PHYSIOLOGY
+Hypertrophic Adaptation,ScienceConcept,OUTCOME
+Rapamycin,ScienceConcept,PHYSIOLOGY
+mTOR Suppression,ScienceConcept,PHYSIOLOGY
+Downstream Anabolic Effectors,ScienceConcept,PHYSIOLOGY
+Myofiber Growth,ScienceConcept,OUTCOME
+Cellular Stress,ScienceConcept,PHYSIOLOGY
+Satellite Proliferation,ScienceConcept,PHYSIOLOGY
+ERK/TSC2 Pathway,ScienceConcept,PHYSIOLOGY
+Anabolic Effectors,ScienceConcept,PHYSIOLOGY
+IGF-1 Mediated Hypertrophy,ScienceConcept,MECHANISM
+Slower Phenotype,ScienceConcept,PHYSIOLOGY
+Mitochondrial Biogenesis,ScienceConcept,PHYSIOLOGY
+Decrease in Catabolic Factors,ScienceConcept,PHYSIOLOGY
+mTORC2,ScienceConcept,PHYSIOLOGY
+Mechanical Activation,ScienceConcept,MECHANISM
+AMP/ATP Ratio,ScienceConcept,PHYSIOLOGY
+Cellular Energy Homeostasis,ScienceConcept,PHYSIOLOGY
+AMPK Agonists,ScienceConcept,PHYSIOLOGY
+FOXO Transcription Factors,ScienceConcept,PHYSIOLOGY
+Myoblast Differentiation,ScienceConcept,PHYSIOLOGY
+Muscle Growth Response,ScienceConcept,OUTCOME
+Protein Synthesis Rate,ScienceConcept,PHYSIOLOGY
+Hypermuscularity,ScienceConcept,OUTCOME
+Atrophy,ScienceConcept,OUTCOME
+MSTN Expression,ScienceConcept,PHYSIOLOGY
+Superior Hypertrophic Increases,ScienceConcept,OUTCOME
+Fiber Cross-Sectional Area,ScienceConcept,PHYSIOLOGY
+Greater Hypertrophy,ScienceConcept,OUTCOME
+Hypertrophic Effects,ScienceConcept,OUTCOME
+Fast-Twitch Fiber Activation,ScienceConcept,MECHANISM
+Sustained Contraction,ScienceConcept,MECHANISM
+Muscle,ScienceConcept,PHYSIOLOGY
+Occlusion Training,ScienceConcept,MECHANISM
+Heavier Loading,ScienceConcept,TRAINING_VARIABLE
+Myokine Production,ScienceConcept,PHYSIOLOGY
+Higher-Intensity Training,ScienceConcept,TRAINING_VARIABLE
+Thigh Cross-Sectional Area,ScienceConcept,OUTCOME
+BFR Exercise,ScienceConcept,EXERCISE
+Myogenesis,ScienceConcept,PHYSIOLOGY
+Water Balance,ScienceConcept,PHYSIOLOGY
+Volume Regulatory Mechanisms,ScienceConcept,PHYSIOLOGY
+Aquaporin-4,ScienceConcept,PHYSIOLOGY
+Adaptation Potential,ScienceConcept,OUTCOME
+Post-Exercise,ScienceConcept,
+Growth Hormone Release,ScienceConcept,PHYSIOLOGY
+IGF-1 Levels,ScienceConcept,PHYSIOLOGY
+Myofiber Damage,ScienceConcept,MECHANISM
+Local Inflammation,ScienceConcept,PHYSIOLOGY
+Type of Training,ScienceConcept,PROGRAMMING
+Muscular Action Type,ScienceConcept,MECHANISM
+EIMD Manifestation,ScienceConcept,MECHANISM
+Cascade of Responses,ScienceConcept,MECHANISM
+repeated bout effect,ScienceConcept,RECOVERY
+greater myodamage,ScienceConcept,MECHANISM
+calcium-activated neutral proteases,ScienceConcept,PHYSIOLOGY
+after damaging exercise,ScienceConcept,
+EIMD-associated swelling,ScienceConcept,MECHANISM
+connective tissue strength,ScienceConcept,OUTCOME
+increased musculoskeletal stiffness,ScienceConcept,PHYSIOLOGY
+anabolism,ScienceConcept,PHYSIOLOGY
+decreased force-producing capacity,ScienceConcept,OUTCOME
+Myodamage,ScienceConcept,MECHANISM
+Minor Damage,ScienceConcept,MECHANISM
+Cellular Signaling Pathways,ScienceConcept,PHYSIOLOGY
+48 Hours Post-Workout,ScienceConcept,RECOVERY
+Remodeling,ScienceConcept,PHYSIOLOGY
+Cellular Debris Removal,ScienceConcept,PHYSIOLOGY
+Anabolism,ScienceConcept,PHYSIOLOGY
+MAPK Pathway,ScienceConcept,PHYSIOLOGY
+IGF-1 Signaling,ScienceConcept,PHYSIOLOGY
+MAPK Activation,ScienceConcept,PHYSIOLOGY
+Skeletal Muscle Growth,ScienceConcept,OUTCOME
+IGF-1 Upregulation,ScienceConcept,PHYSIOLOGY
+IGF-1 mRNA,ScienceConcept,PHYSIOLOGY
+IGFBP-4 mRNA,ScienceConcept,PHYSIOLOGY
+Repair Process,ScienceConcept,RECOVERY
+Overload-Induced Muscle Growth,ScienceConcept,MECHANISM
+Anticatabolic Processes,ScienceConcept,PHYSIOLOGY
+NSAID Consumption,ScienceConcept,RECOVERY
+Muscle Swelling,ScienceConcept,PHYSIOLOGY
+Adaptive Response,ScienceConcept,OUTCOME
+Signaling Pathways,ScienceConcept,PHYSIOLOGY
+Force-Producing Capacity,ScienceConcept,OUTCOME
+Rate of Hypertrophy,ScienceConcept,OUTCOME
+Important Factor,ScienceConcept,
+Critical to Hypertrophy,ScienceConcept,MECHANISM
+MRI-derived Predictions,ScienceConcept,
+Dual X-Ray Absorptiometry,ScienceConcept,
+DXA-derived data,ScienceConcept,
+DXA,ScienceConcept,
+ADP,ScienceConcept,PHYSIOLOGY
+Multifrequency BIA,ScienceConcept,
+Hydrodensitometry,ScienceConcept,
+muscle size depiction,ScienceConcept,
+distal growth,ScienceConcept,OUTCOME
+midportion growth,ScienceConcept,OUTCOME
+site-specific imaging,ScienceConcept,
+greater hypertrophy,ScienceConcept,OUTCOME
+differences in hypertrophy,ScienceConcept,OUTCOME
+Myofibrillar Hypertrophy,ScienceConcept,OUTCOME
+Ultrasound Measures,ScienceConcept,
+Vastus Lateralis,ScienceConcept,PHYSIOLOGY
+Muscle Changes,ScienceConcept,OUTCOME
+21 Weeks,ScienceConcept,PROGRAMMING
+Ultrasound Testing,ScienceConcept,
+Intramuscular Adaptations,ScienceConcept,PHYSIOLOGY
+Magnetic Resonance Imaging,ScienceConcept,
+CT Imaging,ScienceConcept,
+Exercise-Induced Muscle Hypertrophy,ScienceConcept,OUTCOME
+Muscle Fiber Cross-Sectional Area,ScienceConcept,PHYSIOLOGY
+Evaluating Muscle Hypertrophy,ScienceConcept,OUTCOME
+Hypertrophy Changes,ScienceConcept,OUTCOME
+Unique Insights,ScienceConcept,
+Macroscopic Methods,ScienceConcept,
+muscular response,ScienceConcept,MECHANISM
+phenotypic adaptations,ScienceConcept,OUTCOME
+hypertrophy in animals,ScienceConcept,OUTCOME
+30% to 50% post-surgery,ScienceConcept,TRAINING_VARIABLE
+Sets Repetitions Load,ScienceConcept,TRAINING_VARIABLE
+Number of Sets Performed,ScienceConcept,TRAINING_VARIABLE
+Intra-Cellular Signaling,ScienceConcept,PHYSIOLOGY
+Multiple Set Protocol,ScienceConcept,PROGRAMMING
+Very High Volumes,ScienceConcept,TRAINING_VARIABLE
+4 to 6 Sets,ScienceConcept,TRAINING_VARIABLE
+Dose-Response Relationship,ScienceConcept,MECHANISM
+Recovery Process,ScienceConcept,RECOVERY
+Compound Exercises,ScienceConcept,EXERCISE
+Multiple Muscle Groups,ScienceConcept,EXERCISE
+18-Set Condition,ScienceConcept,TRAINING_VARIABLE
+"9, 18, or 27 Sets",ScienceConcept,TRAINING_VARIABLE
+High-Volume Group,ScienceConcept,
+Greater Muscular Gains,ScienceConcept,OUTCOME
+Training Cycle,ScienceConcept,PROGRAMMING
+Advanced Lifters,ScienceConcept,PROGRAMMING
+Anabolic Signaling Pathways,ScienceConcept,PHYSIOLOGY
+Poor Responders,ScienceConcept,
+48 Hours Recovery,ScienceConcept,RECOVERY
+Increased Training Volume,ScienceConcept,TRAINING_VARIABLE
+Greater Membrane Permeability,ScienceConcept,PHYSIOLOGY
+48 to 72 Hours Rest,ScienceConcept,RECOVERY
+Muscle Perturbations,ScienceConcept,MECHANISM
+Heightened Post-Exercise,ScienceConcept,PHYSIOLOGY
+Greater Volume,ScienceConcept,TRAINING_VARIABLE
+Trained Lifters,ScienceConcept,
+Gains Training Experience,ScienceConcept,
+Muscle Thickness Change,ScienceConcept,OUTCOME
+Greater Increases in Quadriceps Thickness,ScienceConcept,OUTCOME
+1-Day-Per-Week Condition,ScienceConcept,PROGRAMMING
+Low Velocity,ScienceConcept,TRAINING_VARIABLE
+Low Velocity/High Load,ScienceConcept,TRAINING_VARIABLE
+Percentage of 1RM,ScienceConcept,TRAINING_VARIABLE
+Heavy Medium Light,ScienceConcept,TRAINING_VARIABLE
+Volume Management,ScienceConcept,PROGRAMMING
+Viable Training Strategies,ScienceConcept,PROGRAMMING
+More Effective,ScienceConcept,
+Energy,ScienceConcept,PHYSIOLOGY
+80% of maximal contraction,ScienceConcept,TRAINING_VARIABLE
+force output,ScienceConcept,MECHANISM
+full spectrum recruitment,ScienceConcept,MECHANISM
+lower-load training,ScienceConcept,TRAINING_VARIABLE
+equated amplitudes,ScienceConcept,TRAINING_VARIABLE
+60% of 1RM,ScienceConcept,TRAINING_VARIABLE
+Comparable Increases,ScienceConcept,
+Fatigue Resistant,ScienceConcept,PHYSIOLOGY
+More Recruitment,ScienceConcept,MECHANISM
+Optimal Mechanical Tension,ScienceConcept,MECHANISM
+Molecular Responses,ScienceConcept,PHYSIOLOGY
+Phosphorylation of JNK,ScienceConcept,PHYSIOLOGY
+Phosphorylation of ERK1/2,ScienceConcept,PHYSIOLOGY
+Robust Acute Response,ScienceConcept,PHYSIOLOGY
+Hypertrophy Outcomes,ScienceConcept,OUTCOME
+1RM Strength,ScienceConcept,OUTCOME
+Time Efficiency,ScienceConcept,
+Low Intensity Training,ScienceConcept,PROGRAMMING
+Light Load Training,ScienceConcept,TRAINING_VARIABLE
+Muscle Mass Accretion,ScienceConcept,OUTCOME
+Less Muscle Growth,ScienceConcept,OUTCOME
+Minimum Loading Threshold,ScienceConcept,TRAINING_VARIABLE
+Hypertrophy Measurement,ScienceConcept,
+conditions,ScienceConcept,
+20% of 1RM condition,ScienceConcept,TRAINING_VARIABLE
+between conditions,ScienceConcept,
+high-load vs. low-load group,ScienceConcept,TRAINING_VARIABLE
+high over low load,ScienceConcept,TRAINING_VARIABLE
+Significant Increases in CSA,ScienceConcept,OUTCOME
+No Significant Increase in CSA,ScienceConcept,OUTCOME
+Intensity Levels,ScienceConcept,TRAINING_VARIABLE
+3 Days Per Week,ScienceConcept,PROGRAMMING
+2 Days Per Week,ScienceConcept,PROGRAMMING
+Heavy Load Lifting,ScienceConcept,TRAINING_VARIABLE
+Preferential Effect,ScienceConcept,MECHANISM
+High Mechanical Tension,ScienceConcept,MECHANISM
+Buffering Capacity,ScienceConcept,PHYSIOLOGY
+Sufficient Mechanical Tension,ScienceConcept,MECHANISM
+Heterogeneous Hypertrophy,ScienceConcept,OUTCOME
+Site-Specific Hypertrophy,ScienceConcept,OUTCOME
+Triceps Hypertrophy,ScienceConcept,OUTCOME
+Muscle Oxygenation Status,ScienceConcept,PHYSIOLOGY
+Training Variety,ScienceConcept,PROGRAMMING
+Suboptimal Loads,ScienceConcept,TRAINING_VARIABLE
+Neural Patterns Retention,ScienceConcept,MECHANISM
+Whole-Body Muscle Hypertrophy,ScienceConcept,OUTCOME
+Hypertrophy-Specific Routines,ScienceConcept,PROGRAMMING
+More Freely,ScienceConcept,
+Smith Machine Squat,ScienceConcept,EXERCISE
+greatest Anabolic Response,ScienceConcept,PHYSIOLOGY
+Type II Fiber Recruitment,ScienceConcept,MECHANISM
+All Muscle Fibers,ScienceConcept,PHYSIOLOGY
+Stabilizer Muscles,ScienceConcept,PHYSIOLOGY
+Hypertrophic Effect,ScienceConcept,OUTCOME
+Long-Term Growth,ScienceConcept,OUTCOME
+Distinct Morphological Adaptations,ScienceConcept,OUTCOME
+Fascicle Length,ScienceConcept,PHYSIOLOGY
+Pennation Angle,ScienceConcept,PHYSIOLOGY
+Region-Specific Effects,ScienceConcept,OUTCOME
+Nonuniform Changes,ScienceConcept,OUTCOME
+Consistent Training,ScienceConcept,PROGRAMMING
+Supra-Maximal Eccentric Actions,ScienceConcept,MECHANISM
+Three Days Per Week,ScienceConcept,TRAINING_VARIABLE
+Type II Fiber Area,ScienceConcept,PHYSIOLOGY
+Twice Per Week,ScienceConcept,TRAINING_VARIABLE
+Progressively Increased,ScienceConcept,TRAINING_VARIABLE
+muscle thickness,ScienceConcept,OUTCOME
+"short, moderate, long",ScienceConcept,
+eccentric condition,ScienceConcept,MECHANISM
+Reduced Mechanical Tension,ScienceConcept,MECHANISM
+3 Sets,ScienceConcept,TRAINING_VARIABLE
+Ideal Compromise,ScienceConcept,
+Blood Lactate Concentration,ScienceConcept,PHYSIOLOGY
+Reduction of Load,ScienceConcept,TRAINING_VARIABLE
+Favorable Metabolic Environment,ScienceConcept,PHYSIOLOGY
+Volume Load Consideration,ScienceConcept,TRAINING_VARIABLE
+Single-joint Exercises,ScienceConcept,EXERCISE
+Hypertrophic Advantage,ScienceConcept,OUTCOME
+Shorter Rest,ScienceConcept,TRAINING_VARIABLE
+Concentric Eccentric Isometric,ScienceConcept,MECHANISM
+Lifting Cadence,ScienceConcept,TRAINING_VARIABLE
+Maximizing Hypertrophy,ScienceConcept,PROGRAMMING
+Traditional Lifting,ScienceConcept,
+Slow Lifting,ScienceConcept,TRAINING_VARIABLE
+Momentum,ScienceConcept,MECHANISM
+Explosive Concentric Actions,ScienceConcept,MECHANISM
+Faster Velocities,ScienceConcept,TRAINING_VARIABLE
+Greater Muscle Thickness,ScienceConcept,OUTCOME
+Controlled Eccentric Actions,ScienceConcept,MECHANISM
+Concentric/Eccentric Cadence,ScienceConcept,TRAINING_VARIABLE
+Muscular Control,ScienceConcept,MECHANISM
+Inferior Muscle Growth,ScienceConcept,OUTCOME
+Muscle Stimulation,ScienceConcept,MECHANISM
+1RM Load,ScienceConcept,TRAINING_VARIABLE
+Biceps Thickness,ScienceConcept,OUTCOME
+No Significant Differences,ScienceConcept,
+Sets and Repetitions,ScienceConcept,TRAINING_VARIABLE
+Muscle Building,ScienceConcept,OUTCOME
+Superior Hypertrophy,ScienceConcept,OUTCOME
+Hypertrophic Relevance,ScienceConcept,OUTCOME
+Hypertrophy Responses,ScienceConcept,OUTCOME
+Hypertrophic Outcomes,ScienceConcept,OUTCOME
+Large-Muscle Performance,ScienceConcept,OUTCOME
+Triceps Brachii,ScienceConcept,
+Upper-Body Exercise,ScienceConcept,EXERCISE
+Upper-Body Musculature,ScienceConcept,PHYSIOLOGY
+Light to Heavy,ScienceConcept,PROGRAMMING
+Quadriceps Muscle Area,ScienceConcept,PHYSIOLOGY
+Adductors and Gluteus Maximus,ScienceConcept,PHYSIOLOGY
+Significant Growth,ScienceConcept,OUTCOME
+Greater Increases,ScienceConcept,OUTCOME
+Variations in ROM,ScienceConcept,TRAINING_VARIABLE
+Range Of Motion,ScienceConcept,TRAINING_VARIABLE
+Greater Metabolic Stress,ScienceConcept,MECHANISM
+Hypertrophy Training Program,ScienceConcept,PROGRAMMING
+Additional Benefit,ScienceConcept,OUTCOME
+Vastus Lateralis CSA,ScienceConcept,PHYSIOLOGY
+Elbow Extensor CSA,ScienceConcept,OUTCOME
+Lighter Load Training,ScienceConcept,TRAINING_VARIABLE
+Maximal Motor Unit Recruitment,ScienceConcept,MECHANISM
+Nonfailure Protocol,ScienceConcept,PROGRAMMING
+Volume Equated Sets,ScienceConcept,TRAINING_VARIABLE
+Hypertrophic Variable,ScienceConcept,TRAINING_VARIABLE
+Important In Training,ScienceConcept,
+Overtraining Potential,ScienceConcept,RECOVERY
+Resting Testosterone Levels,ScienceConcept,PHYSIOLOGY
+Important For Progression,ScienceConcept,
+Muscle Gains,ScienceConcept,OUTCOME
+Systemic Fatigue,ScienceConcept,RECOVERY
+Nonfunctional Overreaching,ScienceConcept,RECOVERY
+Taxing,ScienceConcept,
+Post-Exercise Recovery,ScienceConcept,RECOVERY
+Volume-Equated Nonfailure,ScienceConcept,TRAINING_VARIABLE
+Training to Fatigue,ScienceConcept,TRAINING_VARIABLE
+Failure Condition,ScienceConcept,TRAINING_VARIABLE
+80% of 1RM,ScienceConcept,TRAINING_VARIABLE
+Whole-Muscle Development,ScienceConcept,OUTCOME
+Optimal Rest Interval,ScienceConcept,TRAINING_VARIABLE
+Active Muscle Contraction,ScienceConcept,MECHANISM
+Hypertrophy-Oriented Program,ScienceConcept,PROGRAMMING
+Sets Taken To Failure,ScienceConcept,TRAINING_VARIABLE
+Earlier In Session,ScienceConcept,PROGRAMMING
+0.5 To 6 Seconds,ScienceConcept,TRAINING_VARIABLE
+Advanced Training Practices,ScienceConcept,PROGRAMMING
+Hypertrophic Mechanisms,ScienceConcept,MECHANISM
+Accumulation Strategies,ScienceConcept,PROGRAMMING
+Intensification Strategies,ScienceConcept,PROGRAMMING
+Gastrocnemius Thickness,ScienceConcept,PHYSIOLOGY
+Extended Loading,ScienceConcept,TRAINING_VARIABLE
+Greater Training Volume,ScienceConcept,TRAINING_VARIABLE
+Resistance Training Hypertrophy,ScienceConcept,OUTCOME
+Hypertrophic Stimulus,ScienceConcept,MECHANISM
+IL-15 Levels,ScienceConcept,PHYSIOLOGY
+Higher Repetitions,ScienceConcept,TRAINING_VARIABLE
+Rest-Pause Group,ScienceConcept,PROGRAMMING
+Intramuscular Hypoxia,ScienceConcept,PHYSIOLOGY
+Thigh Muscle Area,ScienceConcept,OUTCOME
+Results,ScienceConcept,OUTCOME
+Intracellular Anabolic Signaling,ScienceConcept,PHYSIOLOGY
+Pax7+ Cells,ScienceConcept,PHYSIOLOGY
+Whole-Muscle Hypertrophy,ScienceConcept,OUTCOME
+Type II Fiber Cross-Sectional Area,ScienceConcept,PHYSIOLOGY
+Symptoms of DOMS,ScienceConcept,RECOVERY
+Skeletal Muscle Atrophy,ScienceConcept,OUTCOME
+no hypertrophic benefit,ScienceConcept,OUTCOME
+3-minute rest period,ScienceConcept,TRAINING_VARIABLE
+90-second rest period,ScienceConcept,TRAINING_VARIABLE
+drop sets,ScienceConcept,TRAINING_VARIABLE
+two exercises back to back,ScienceConcept,PROGRAMMING
+agonist and antagonist,ScienceConcept,MECHANISM
+same muscle group,ScienceConcept,
+target muscle,ScienceConcept,MECHANISM
+activation levels,ScienceConcept,MECHANISM
+beneficial effect,ScienceConcept,OUTCOME
+Greater Volume Load,ScienceConcept,TRAINING_VARIABLE
+Hypertrophic Training Stimulus,ScienceConcept,MECHANISM
+Negative Impact on Recovery,ScienceConcept,RECOVERY
+Recovery Capacity,ScienceConcept,RECOVERY
+Type II Myofiber Recruitment,ScienceConcept,MECHANISM
+Symmetrical Muscle Development,ScienceConcept,OUTCOME
+Anabolic Stimulus,ScienceConcept,MECHANISM
+Greater Anabolic Signaling,ScienceConcept,MECHANISM
+Greater Load,ScienceConcept,TRAINING_VARIABLE
+Applied Force,ScienceConcept,MECHANISM
+Maximal Forces,ScienceConcept,OUTCOME
+DOMS Severity,ScienceConcept,RECOVERY
+Pressure–Pain Threshold,ScienceConcept,PHYSIOLOGY
+Recovery Strategy,ScienceConcept,RECOVERY
+Muscle-Specific Hypertrophy,ScienceConcept,OUTCOME
+Rectus Femoris Development,ScienceConcept,OUTCOME
+Taxing to Neuromuscular System,ScienceConcept,MECHANISM
+Training Benefits,ScienceConcept,OUTCOME
+Catabolic Pathways,ScienceConcept,PHYSIOLOGY
+Catabolic Signaling,ScienceConcept,PHYSIOLOGY
+Optimal Cost/Benefit Ratio,ScienceConcept,
+AMPK Levels,ScienceConcept,PHYSIOLOGY
+Skeletal Muscle Perfusion,ScienceConcept,PHYSIOLOGY
+"Intensity, Frequency, Volume",ScienceConcept,TRAINING_VARIABLE
+High-Intensity Intervals,ScienceConcept,TRAINING_VARIABLE
+Hypertrophic Changes,ScienceConcept,OUTCOME
+detrimental effect,ScienceConcept,
+Resistance Training Capacity,ScienceConcept,OUTCOME
+Intensity of Effort,ScienceConcept,TRAINING_VARIABLE
+Calf Muscle CSA,ScienceConcept,PHYSIOLOGY
+Resistance Training Adaptations,ScienceConcept,OUTCOME
+Resistance Exercise Stimulus,ScienceConcept,MECHANISM
+Hypertrophic Interference,ScienceConcept,MECHANISM
+High Frequency,ScienceConcept,TRAINING_VARIABLE
+Aerobic Exercise Volume,ScienceConcept,TRAINING_VARIABLE
+Limb Girth Increases,ScienceConcept,OUTCOME
+High Eccentric Component,ScienceConcept,MECHANISM
+Excessive Muscle Damage,ScienceConcept,MECHANISM
+Hypertrophy Outcome,ScienceConcept,OUTCOME
+Resistance Bout,ScienceConcept,TRAINING_VARIABLE
+Heightened Phosphorylation,ScienceConcept,PHYSIOLOGY
+Glycogen-Depleting Aerobic Exercise,ScienceConcept,PROGRAMMING
+Intracellular Signaling Responses,ScienceConcept,PHYSIOLOGY
+order of performance,ScienceConcept,PROGRAMMING
+elbow flexors,ScienceConcept,
+volume of work,ScienceConcept,TRAINING_VARIABLE
+hypertrophy over time,ScienceConcept,OUTCOME
+anabolic response,ScienceConcept,PHYSIOLOGY
+mTOR phosphorylation,ScienceConcept,PHYSIOLOGY
+p70S6K phosphorylation,ScienceConcept,PHYSIOLOGY
+muscular adaptations,ScienceConcept,OUTCOME
+muscle adaptations,ScienceConcept,OUTCOME
+detrimental to Well-Trained Individuals,ScienceConcept,
+Growth Potential,ScienceConcept,OUTCOME
+Sufficient Recovery Intervals,ScienceConcept,TRAINING_VARIABLE
+Gains in Muscle Mass,ScienceConcept,OUTCOME
+Increasing Capillarization,ScienceConcept,PHYSIOLOGY
+Muscle Properties,ScienceConcept,PHYSIOLOGY
+Muscle Size Increase,ScienceConcept,OUTCOME
+Hereditary,ScienceConcept,
+Responders and Nonresponders,ScienceConcept,PHYSIOLOGY
+Hypertrophic Variation,ScienceConcept,TRAINING_VARIABLE
+IL-15Rα Expression,ScienceConcept,PHYSIOLOGY
+miR-378,ScienceConcept,PHYSIOLOGY
+Fiber Type Percentage,ScienceConcept,PHYSIOLOGY
+Lower Type II Areas,ScienceConcept,PHYSIOLOGY
+Muscle Fiber Proportions,ScienceConcept,PHYSIOLOGY
+Gene Promoters,ScienceConcept,PHYSIOLOGY
+Genetic Limitations,ScienceConcept,PHYSIOLOGY
+Muscle Loss,ScienceConcept,OUTCOME
+Sarcopenic Changes,ScienceConcept,OUTCOME
+DNA-Methylation,ScienceConcept,PHYSIOLOGY
+Previous Training Experience,ScienceConcept,PHYSIOLOGY
+Muscle Protein Metabolism,ScienceConcept,PHYSIOLOGY
+Fiber Atrophy,ScienceConcept,OUTCOME
+Apoptosis,ScienceConcept,PHYSIOLOGY
+Reduction of Myofibers,ScienceConcept,PHYSIOLOGY
+Alteration of Properties,ScienceConcept,PHYSIOLOGY
+Advancing Age,ScienceConcept,PHYSIOLOGY
+Older Men,ScienceConcept,
+Elderly Subjects,ScienceConcept,
+Self-Renewal,ScienceConcept,PHYSIOLOGY
+Early Stages,ScienceConcept,PROGRAMMING
+Impaired Recovery,ScienceConcept,RECOVERY
+Fatigue Response,ScienceConcept,PHYSIOLOGY
+Neuromuscular Capacity,ScienceConcept,OUTCOME
+Muscle Mass Loss,ScienceConcept,OUTCOME
+Greater Weekly Dose,ScienceConcept,TRAINING_VARIABLE
+Muscle Protein Breakdown,ScienceConcept,PHYSIOLOGY
+Muscle Maintenance,ScienceConcept,OUTCOME
+Greater Training Dose,ScienceConcept,TRAINING_VARIABLE
+Myogenic Gene Expression,ScienceConcept,PHYSIOLOGY
+Greater Absolute Gains,ScienceConcept,OUTCOME
+Male Bodybuilders,ScienceConcept,
+Accelerated Muscle Loss,ScienceConcept,OUTCOME
+Fundamental Muscle Mass,ScienceConcept,OUTCOME
+Nutrient Transport,ScienceConcept,RECOVERY
+Ceiling Effect,ScienceConcept,OUTCOME
+Maximal Isometric Contractions,ScienceConcept,MECHANISM
+Muscle Mass Gain,ScienceConcept,OUTCOME
+untrained state,ScienceConcept,
+well-trained lifters,ScienceConcept,
+trained subjects,ScienceConcept,
+tissue breakdown,ScienceConcept,PHYSIOLOGY
+myofibrillar proteins,ScienceConcept,PHYSIOLOGY
+specific adaptations,ScienceConcept,OUTCOME
+challenging neuromuscular system,ScienceConcept,MECHANISM
+progressively challenging fibers,ScienceConcept,MECHANISM
+muscular gains,ScienceConcept,OUTCOME
+theoretical concept,ScienceConcept,
+Biological Aging,ScienceConcept,PHYSIOLOGY
+Between Sexes,ScienceConcept,
+Muscle Gain,ScienceConcept,OUTCOME
+Age-Related Muscle Loss,ScienceConcept,OUTCOME
+With Advancing Age,ScienceConcept,PHYSIOLOGY
+people become more trained,ScienceConcept,OUTCOME
+accrete muscle proteins,ScienceConcept,PHYSIOLOGY
+periodized training cycle,ScienceConcept,PROGRAMMING
+hypertrophy-oriented program,ScienceConcept,PROGRAMMING
+actin and myosin filaments,ScienceConcept,PHYSIOLOGY
+approximately resting length,ScienceConcept,MECHANISM
+actin and myosin position,ScienceConcept,PHYSIOLOGY
+Plane of Movement,ScienceConcept,
+Degrees of Freedom,ScienceConcept,MECHANISM
+Maximal Torque,ScienceConcept,OUTCOME
+Latissimus Dorsi,ScienceConcept,PHYSIOLOGY
+Activated Regions,ScienceConcept,MECHANISM
+Hypertrophy Benefits,ScienceConcept,OUTCOME
+Hypertrophy-Oriented Training,ScienceConcept,PROGRAMMING
+Maximal Hypertrophy,ScienceConcept,OUTCOME
+Meta-Analytic Data,ScienceConcept,
+Similar Increases in Muscle Size,ScienceConcept,OUTCOME
+Varying Exercises,ScienceConcept,PROGRAMMING
+Grip Widths,ScienceConcept,TRAINING_VARIABLE
+Greater Amount of Work,ScienceConcept,TRAINING_VARIABLE
+Transverse Plane,ScienceConcept,
+Greater Isolation,ScienceConcept,MECHANISM
+Pectoral Muscles,ScienceConcept,PHYSIOLOGY
+Clavicular Head Activation,ScienceConcept,MECHANISM
+Sternal Head,ScienceConcept,PHYSIOLOGY
+Muscular Stimulation,ScienceConcept,MECHANISM
+Variety of Modalities,ScienceConcept,PROGRAMMING
+Free Weight Exercises,ScienceConcept,EXERCISE
+Middle Head,ScienceConcept,
+Middle Deltoid,ScienceConcept,
+Posterior Deltoid,ScienceConcept,
+Shoulder Flexor,ScienceConcept,PHYSIOLOGY
+Brachioradialis Work,ScienceConcept,EXERCISE
+Long Head Activation,ScienceConcept,MECHANISM
+Medial Lateral Heads,ScienceConcept,PHYSIOLOGY
+Proximal Hypertrophy,ScienceConcept,OUTCOME
+Lengthened Position,ScienceConcept,MECHANISM
+Gluteus Maximus Development,ScienceConcept,OUTCOME
+Gluteus Medius,ScienceConcept,PHYSIOLOGY
+Rectus Femoris,ScienceConcept,PHYSIOLOGY
+Vasti Muscles,ScienceConcept,PHYSIOLOGY
+Symmetrical Development,ScienceConcept,OUTCOME
+Quadriceps Activity,ScienceConcept,PHYSIOLOGY
+Adductor Activation,ScienceConcept,MECHANISM
+Force Output,ScienceConcept,MECHANISM
+Greater Activation,ScienceConcept,MECHANISM
+Semitendinosus,ScienceConcept,PHYSIOLOGY
+Biceps Femoris,ScienceConcept,
+Calf Muscle Activation,ScienceConcept,EXERCISE
+Reverse Crunch Variations,ScienceConcept,EXERCISE
+Lower Abdominals Activation,ScienceConcept,MECHANISM
+Abdominal Region,ScienceConcept,PHYSIOLOGY
+Challenging Movements,ScienceConcept,EXERCISE
+Fitness Component,ScienceConcept,OUTCOME
+Plateau,ScienceConcept,OUTCOME
+Overtrained State,ScienceConcept,RECOVERY
+Muscular Gains,ScienceConcept,OUTCOME
+Superior Anabolic Response,ScienceConcept,PHYSIOLOGY
+Performance Peaks,ScienceConcept,OUTCOME
+time of day,ScienceConcept,TRAINING_VARIABLE
+60% to 75% of 1RM,ScienceConcept,TRAINING_VARIABLE
+80% to 90% of 1RM,ScienceConcept,TRAINING_VARIABLE
+95% of 1RM,ScienceConcept,TRAINING_VARIABLE
+increased intensity,ScienceConcept,TRAINING_VARIABLE
+intensity and volume,ScienceConcept,TRAINING_VARIABLE
+hypertrophy,ScienceConcept,OUTCOME
+performance adaptation,ScienceConcept,OUTCOME
+Periodized Routine,ScienceConcept,PROGRAMMING
+Periodized Program,ScienceConcept,PROGRAMMING
+Site-Specific Measurement,ScienceConcept,
+heavy moderate light sessions,ScienceConcept,PROGRAMMING
+linear nonlinear models,ScienceConcept,PROGRAMMING
+superior increases,ScienceConcept,OUTCOME
+number of repetitions,ScienceConcept,TRAINING_VARIABLE
+similar increases,ScienceConcept,
+muscle hypertrophy,ScienceConcept,OUTCOME
+end of macrocycle,ScienceConcept,PROGRAMMING
+relationship,ScienceConcept,
+progressive reductions,ScienceConcept,PROGRAMMING
+periodized nonperiodized programs,ScienceConcept,PROGRAMMING
+Loading Between 5RM and 15RM,ScienceConcept,TRAINING_VARIABLE
+Biceps Hypertrophy,ScienceConcept,OUTCOME
+Repetitions at 10RM,ScienceConcept,TRAINING_VARIABLE
+Over Course of Study,ScienceConcept,
+2 Sets Per Exercise,ScienceConcept,TRAINING_VARIABLE
+Load Increase,ScienceConcept,TRAINING_VARIABLE
+Slight Gains,ScienceConcept,OUTCOME
+Total-Body Resistance,ScienceConcept,
+Four Days Per Week,ScienceConcept,PROGRAMMING
+Load Progression,ScienceConcept,TRAINING_VARIABLE
+Repetition Scheme,ScienceConcept,TRAINING_VARIABLE
+Skinfold Technique,ScienceConcept,
+First 4 Weeks,ScienceConcept,PROGRAMMING
+Next 4 Weeks,ScienceConcept,PROGRAMMING
+Final 4 Weeks,ScienceConcept,PROGRAMMING
+Nonsignificant Increases,ScienceConcept,OUTCOME
+Sufficient Recovery,ScienceConcept,RECOVERY
+MyoD Expression,ScienceConcept,PHYSIOLOGY
+Sleep Quality,ScienceConcept,RECOVERY
+Low Lean Mass,ScienceConcept,OUTCOME
+Lean Mass Gains,ScienceConcept,OUTCOME
+Decreased Sleep Quality,ScienceConcept,RECOVERY
+Cortisol Levels,ScienceConcept,PHYSIOLOGY
+Adequate Sleep,ScienceConcept,RECOVERY
+Loading for Hypertrophy,ScienceConcept,PROGRAMMING
+end of Macrocycle,ScienceConcept,PROGRAMMING
+progressive increase in intensity,ScienceConcept,TRAINING_VARIABLE
+greater Muscle Protein Accretion,ScienceConcept,PHYSIOLOGY
+recuperative abilities,ScienceConcept,RECOVERY
+greater Neuroendocrine Disruptions,ScienceConcept,PHYSIOLOGY
+over training cycle,ScienceConcept,RECOVERY
+supercompensatory Hypertrophic Response,ScienceConcept,PHYSIOLOGY
+muscles for higher volume,ScienceConcept,
+unilateral Knee Extensions,ScienceConcept,EXERCISE
+Lean Soft-Tissue Mass,ScienceConcept,OUTCOME
+Training Outcomes,ScienceConcept,OUTCOME
+relatively constant,ScienceConcept,
+recovery,ScienceConcept,RECOVERY
+training cycle,ScienceConcept,PROGRAMMING
+increasing volume,ScienceConcept,TRAINING_VARIABLE
+bodily systems,ScienceConcept,PHYSIOLOGY
+free weights,ScienceConcept,EXERCISE
+machines,ScienceConcept,EXERCISE
+upper,ScienceConcept,
+lower,ScienceConcept,
+Lean Mass Increases,ScienceConcept,OUTCOME
+Training Motivation,ScienceConcept,
+Consistent Practice,ScienceConcept,PROGRAMMING
+periodized,ScienceConcept,PROGRAMMING
+continued gains,ScienceConcept,OUTCOME
+integrated into programs,ScienceConcept,PROGRAMMING
+muscle growth,ScienceConcept,OUTCOME
+decrease in Akt phosphorylation,ScienceConcept,PHYSIOLOGY
+caloric restriction,ScienceConcept,RECOVERY
+Protein Losses,ScienceConcept,PHYSIOLOGY
+Lean Tissue Gains,ScienceConcept,OUTCOME
+Anabolic Effect,ScienceConcept,MECHANISM
+Increasing Energy Intake,ScienceConcept,RECOVERY
+Post-Workout,ScienceConcept,
+Cell Function,ScienceConcept,PHYSIOLOGY
+Synthesized by Body,ScienceConcept,
+Translation Initiation,ScienceConcept,PHYSIOLOGY
+Positive Protein Balance,ScienceConcept,PHYSIOLOGY
+Higher Protein Intake,ScienceConcept,RECOVERY
+Protein Substrate,ScienceConcept,PHYSIOLOGY
+Amino Acid Efficiency,ScienceConcept,PHYSIOLOGY
+Lean Tissue Preservation,ScienceConcept,OUTCOME
+Graded Stimulatory Effect,ScienceConcept,MECHANISM
+ATP Regeneration,ScienceConcept,PHYSIOLOGY
+Glycogen,ScienceConcept,PHYSIOLOGY
+AMPK Activity,ScienceConcept,PHYSIOLOGY
+p70S6K Activation,ScienceConcept,PHYSIOLOGY
+Hormone Production,ScienceConcept,PHYSIOLOGY
+High-Carbohydrate Diet,ScienceConcept,RECOVERY
+High-Carbohydrate Intake,ScienceConcept,RECOVERY
+Anabolic Responses,ScienceConcept,PHYSIOLOGY
+Protein Synthesis Response,ScienceConcept,PHYSIOLOGY
+Transit Time,ScienceConcept,
+Non-Negative Protein Balance,ScienceConcept,PHYSIOLOGY
+Protein Utilization,ScienceConcept,PHYSIOLOGY
+Larger Muscle Mass,ScienceConcept,OUTCOME
+Anabolic Effects,ScienceConcept,MECHANISM
+Muscle Glycogen Repletion,ScienceConcept,PHYSIOLOGY
+Glucose Uptake,ScienceConcept,PHYSIOLOGY
+Glucose Entry,ScienceConcept,PHYSIOLOGY
+Glycogen Storage,ScienceConcept,PHYSIOLOGY
+Amino Acids Are Consumed,ScienceConcept,PHYSIOLOGY
+1-Hour Post-Workout Period,ScienceConcept,RECOVERY
+Post-Exercise Anabolic Window,ScienceConcept,RECOVERY
+Pre- and Post-Exercise,ScienceConcept,RECOVERY
+24 Hours,ScienceConcept,RECOVERY
+Limited Resistance-Training Experience,ScienceConcept,PROGRAMMING
+Body Fat Deposition,ScienceConcept,PHYSIOLOGY
+1.6 g/kg/day,ScienceConcept,PHYSIOLOGY
+3 g/kg/day,ScienceConcept,PHYSIOLOGY
+Performance and Anabolism,ScienceConcept,PHYSIOLOGY
+Four Meals,ScienceConcept,
+Peri-Workout Period,ScienceConcept,PROGRAMMING
+Androgen Receptor Expression,ScienceConcept,PHYSIOLOGY
+Stretch-Overload,ScienceConcept,MECHANISM
+Hypertrophy Before Hyperplasia,ScienceConcept,OUTCOME
+Muscle Protein Kinetics,ScienceConcept,PHYSIOLOGY
+Coactivation Adaptations,ScienceConcept,MECHANISM
+Muscle Hypertrophy Response,ScienceConcept,OUTCOME
+Muscle Force Increase,ScienceConcept,OUTCOME
+Fiber Hypertrophy,ScienceConcept,OUTCOME
+Motor Unit Behavior,ScienceConcept,MECHANISM
+Endocrine Organ,ScienceConcept,PHYSIOLOGY
+IGF-I,ScienceConcept,PHYSIOLOGY
+Resistance Exercise Responses,ScienceConcept,PHYSIOLOGY
+Motor Unit Populations,ScienceConcept,MECHANISM
+Skeletal Muscle Fiber Hyperplasia,ScienceConcept,OUTCOME
+Growth Hormone Effects,ScienceConcept,PHYSIOLOGY
+Myostatin Expression,ScienceConcept,PHYSIOLOGY
+Load-Mediated Regulation,ScienceConcept,MECHANISM
+Transcription Factors,ScienceConcept,PHYSIOLOGY
+mRNA expression,ScienceConcept,PHYSIOLOGY
+myosin heavy chain isoforms,ScienceConcept,PHYSIOLOGY
+Muscle Strength Gain,ScienceConcept,OUTCOME
+acute gene expression,ScienceConcept,PHYSIOLOGY
+inflammation,ScienceConcept,PHYSIOLOGY
+eccentric exercise,ScienceConcept,EXERCISE
+skeletal muscle hypertrophy,ScienceConcept,OUTCOME
+Exercise Effects,ScienceConcept,OUTCOME
+Secretory Organ,ScienceConcept,PHYSIOLOGY
+Resistance to Obesity,ScienceConcept,OUTCOME
+Actin Architecture,ScienceConcept,PHYSIOLOGY
+Macrophages,ScienceConcept,PHYSIOLOGY
+Submaximal Exercise,ScienceConcept,EXERCISE
+Ca2+-dependent Calcineurin Signalling,ScienceConcept,PHYSIOLOGY
+Satellite Cell-mediated Hypertrophy,ScienceConcept,PHYSIOLOGY
+Early Skeletal Muscle Hypertrophy,ScienceConcept,OUTCOME
+Skeletal Muscle Fiber Hypertrophy,ScienceConcept,OUTCOME
+Skeletal Muscle Cell Fusion,ScienceConcept,PHYSIOLOGY
+Plasma Levels,ScienceConcept,PHYSIOLOGY
+IL-6 Expression,ScienceConcept,PHYSIOLOGY
+Contraction Speed,ScienceConcept,MECHANISM
+Myotrauma,ScienceConcept,MECHANISM
+GH Secretion,ScienceConcept,PHYSIOLOGY
+IGF-I Secretion,ScienceConcept,PHYSIOLOGY
+Skeletal Muscle Size,ScienceConcept,OUTCOME
+Myoblast Proliferation,ScienceConcept,PHYSIOLOGY
+Protein Metabolism,ScienceConcept,PHYSIOLOGY
+Calpain Hypothesis,ScienceConcept,MECHANISM
+Phenotype Mechanisms,ScienceConcept,MECHANISM
+Neuromuscular Implications,ScienceConcept,MECHANISM
+Sarcoplasmic Wounding,ScienceConcept,MECHANISM
+Neuromuscular Function,ScienceConcept,OUTCOME
+Unique Activation Strategies,ScienceConcept,MECHANISM
+p70 S6 Kinase Phosphorylation,ScienceConcept,PHYSIOLOGY
+Muscle Fiber Adaptations,ScienceConcept,PHYSIOLOGY
+PI3 Kinase,ScienceConcept,PHYSIOLOGY
+Work-Induced Mechanism,ScienceConcept,MECHANISM
+Myofibrillar Disruption,ScienceConcept,MECHANISM
+Moderate Exercise,ScienceConcept,OUTCOME
+Acid-Base Balance,ScienceConcept,PHYSIOLOGY
+Blood Flow Restriction Exercise,ScienceConcept,EXERCISE
+IGF-I Signaling,ScienceConcept,PHYSIOLOGY
+Heavy-Resistance Protocols,ScienceConcept,PROGRAMMING
+Satellite Cell Transplantation,ScienceConcept,
+Tissue Damage,ScienceConcept,MECHANISM
+Selenoprotein-Deficient Mice,ScienceConcept,
+Repeated Sprints,ScienceConcept,EXERCISE
+Exercise-Induced Injury,ScienceConcept,RECOVERY
+Cellular Responses,ScienceConcept,PHYSIOLOGY
+ATP-Induced Increase,ScienceConcept,PHYSIOLOGY
+Myostatin Gene Expression,ScienceConcept,PHYSIOLOGY
+Hypertrophic Signaling,ScienceConcept,MECHANISM
+mRNA Expression,ScienceConcept,PHYSIOLOGY
+Myoglobin Concentration,ScienceConcept,PHYSIOLOGY
+Cyclooxygenase-1 and -2,ScienceConcept,PHYSIOLOGY
+Fatiguing Exercise,ScienceConcept,EXERCISE
+Load and Repetition Duration,ScienceConcept,TRAINING_VARIABLE
+Akt1 Deficiency,ScienceConcept,PHYSIOLOGY
+Anabolic Signals,ScienceConcept,PHYSIOLOGY
+COX2 Pathway,ScienceConcept,PHYSIOLOGY
+Tension,ScienceConcept,MECHANISM
+Arachidonic Acid,ScienceConcept,PHYSIOLOGY
+Intermittent Hypoxic Resistance Training,ScienceConcept,PROGRAMMING
+Nutrients and Growth Factors,ScienceConcept,PHYSIOLOGY
+Resistance Exercise Protocols,ScienceConcept,PROGRAMMING
+Ibuprofen,ScienceConcept,RECOVERY
+Low-Intensity Resistance Exercise,ScienceConcept,TRAINING_VARIABLE
+Weight-Lifting Exercise,ScienceConcept,EXERCISE
+Metabolic Consequences,ScienceConcept,PHYSIOLOGY
+Stretch-induced Prostaglandins,ScienceConcept,PHYSIOLOGY
+Strength vs Endurance Exercise,ScienceConcept,OUTCOME
+Cycle Training,ScienceConcept,EXERCISE
+Satellite Cell,ScienceConcept,PHYSIOLOGY
+Contractile Strength,ScienceConcept,OUTCOME
+Sarcolemmal Permeability,ScienceConcept,PHYSIOLOGY
+High-Volume Resistance Training,ScienceConcept,TRAINING_VARIABLE
+Elbow Flexors Adaptation,ScienceConcept,OUTCOME
+DXA and Bioimpedance,ScienceConcept,
+Androgen Receptor mRNA,ScienceConcept,PHYSIOLOGY
+Greater Muscular Adaptations,ScienceConcept,OUTCOME
+Blood Flow-Restricted Training,ScienceConcept,PROGRAMMING
+Protein Synthetic Responses,ScienceConcept,PHYSIOLOGY
+Muscle Fiber Growth,ScienceConcept,PHYSIOLOGY
+Cardiorespiratory Fitness,ScienceConcept,OUTCOME
+Resistance Training Responses,ScienceConcept,OUTCOME
+Resistance Training Outcomes,ScienceConcept,OUTCOME
+Higher-Load Resistance Training,ScienceConcept,TRAINING_VARIABLE
+Neuroendocrine Responses,ScienceConcept,PHYSIOLOGY
+Osteogenic Response,ScienceConcept,OUTCOME
+Muscle Size Changes,ScienceConcept,OUTCOME
+Full Range Strength,ScienceConcept,OUTCOME
+Strength and Aerobic Capacity,ScienceConcept,OUTCOME
+after Resistance Exercise,ScienceConcept,
+Tension and Electrical Activity,ScienceConcept,MECHANISM
+Load Dependence,ScienceConcept,MECHANISM
+Additional Strength Gains,ScienceConcept,OUTCOME
+Muscle Hypertrophy Gains,ScienceConcept,OUTCOME
+Concentric and Eccentric Exercise,ScienceConcept,MECHANISM
+Strength and Body Composition,ScienceConcept,OUTCOME
+Protective Effect,ScienceConcept,OUTCOME
+Physiological Adaptations,ScienceConcept,OUTCOME
+Initial Resistance Training,ScienceConcept,PROGRAMMING
+Gaining Muscular Strength,ScienceConcept,OUTCOME
+Hormonal Output,ScienceConcept,PHYSIOLOGY
+Loading Strategies,ScienceConcept,PROGRAMMING
+Knee Joint Angle,ScienceConcept,
+Metabolic Responses,ScienceConcept,PHYSIOLOGY
+Endogenous Hormones,ScienceConcept,PHYSIOLOGY
+Neuromuscular Responses,ScienceConcept,MECHANISM
+Muscle Mass Gains,ScienceConcept,OUTCOME
+Functional Performance,ScienceConcept,OUTCOME
+Strength Measures,ScienceConcept,OUTCOME
+Repetition Performance,ScienceConcept,OUTCOME
+Testosterone Delivery,ScienceConcept,PHYSIOLOGY
+Repetitions in Reserve,ScienceConcept,TRAINING_VARIABLE
+Jump Performance,ScienceConcept,OUTCOME
+S6 Kinase Phosphorylation,ScienceConcept,PHYSIOLOGY
+Architectural Changes,ScienceConcept,PHYSIOLOGY
+Drop-set Method,ScienceConcept,PROGRAMMING
+Cluster Training,ScienceConcept,PROGRAMMING
+Myokines Associated with Hypertrophy,ScienceConcept,PHYSIOLOGY
+Neuromuscular Fatigue,ScienceConcept,RECOVERY
+Paired Set Training,ScienceConcept,PROGRAMMING
+Inflammation Responses,ScienceConcept,PHYSIOLOGY
+Cell Stress Responses,ScienceConcept,PHYSIOLOGY
+Anabolic Signalling,ScienceConcept,PHYSIOLOGY
+Bench Press Exercise,ScienceConcept,EXERCISE
+Accentuated Eccentric Training,ScienceConcept,PROGRAMMING
+Compensatory Muscle Hypertrophy,ScienceConcept,OUTCOME
+Concurrent Aerobic Exercise,ScienceConcept,PROGRAMMING
+Concurrent Exercise,ScienceConcept,PROGRAMMING
+Circuit Resistance Training,ScienceConcept,PROGRAMMING
+Exercise and Training,ScienceConcept,PROGRAMMING
+ERK1/2 Signaling,ScienceConcept,PHYSIOLOGY
+Molecular Adaptations,ScienceConcept,PHYSIOLOGY
+4E-BP1 Phosphorylation,ScienceConcept,PHYSIOLOGY
+S6K1 Phosphorylation,ScienceConcept,PHYSIOLOGY
+Signalling Pathways,ScienceConcept,PHYSIOLOGY
+Endurance Exercise,ScienceConcept,EXERCISE
+Aerobic Exercise Training,ScienceConcept,PROGRAMMING
+Endurance Exercise Training,ScienceConcept,PROGRAMMING
+Oxidative Capacity,ScienceConcept,PHYSIOLOGY
+Interference Effects,ScienceConcept,MECHANISM
+Hormonal Adaptations,ScienceConcept,PHYSIOLOGY
+MicroRNA Expression,ScienceConcept,PHYSIOLOGY
+Muscle Phenotypes,ScienceConcept,PHYSIOLOGY
+Strength Training Response,ScienceConcept,OUTCOME
+Hypertrophic Responses,ScienceConcept,OUTCOME
+Unilateral Resistance Training,ScienceConcept,PROGRAMMING
+Resistance Training-Induced Muscle Hypertrophy,ScienceConcept,OUTCOME
+Signaling Changes,ScienceConcept,PHYSIOLOGY
+Insulin-like Growth Factor 1,ScienceConcept,PHYSIOLOGY
+Inflammatory Markers,ScienceConcept,PHYSIOLOGY
+Mixed Muscle Protein Synthesis,ScienceConcept,PHYSIOLOGY
+Epigenetic Memory,ScienceConcept,PHYSIOLOGY
+Androgens,ScienceConcept,PHYSIOLOGY
+Physical Training,ScienceConcept,PROGRAMMING
+Excessive Training Load,ScienceConcept,TRAINING_VARIABLE
+Heavy Resistance Exercises,ScienceConcept,EXERCISE
+Performance Changes,ScienceConcept,OUTCOME
+Hormonal Milieu,ScienceConcept,PHYSIOLOGY
+Resistance Band Placement,ScienceConcept,TRAINING_VARIABLE
+Physical Function,ScienceConcept,OUTCOME
+Pelvic Floor Contraction,ScienceConcept,MECHANISM
+Periodized Strength Regimens,ScienceConcept,PROGRAMMING
+Trunk Exercises,ScienceConcept,EXERCISE
+Lat Pull-Down,ScienceConcept,EXERCISE
+Plantar Flexion,ScienceConcept,EXERCISE
+Leg Muscle Activity,ScienceConcept,PHYSIOLOGY
+Catabolic Effects,ScienceConcept,PHYSIOLOGY
+Short-Term Resistance Training,ScienceConcept,PROGRAMMING
+Hamstrings Exercise,ScienceConcept,EXERCISE
+Set-Volume Calculation,ScienceConcept,TRAINING_VARIABLE
+Serum Hormone Concentrations,ScienceConcept,PHYSIOLOGY
+Gluteus Maximus Portions,ScienceConcept,PHYSIOLOGY
+Linear Periodized Training,ScienceConcept,PROGRAMMING
+Triceps Brachii Strength,ScienceConcept,OUTCOME
+Volume And Intensity,ScienceConcept,TRAINING_VARIABLE
+Transcriptional Activity,ScienceConcept,PHYSIOLOGY
+Lean Mass Accretion,ScienceConcept,OUTCOME
+ERK1/2 and Akt Signaling,ScienceConcept,PHYSIOLOGY
+Glycogen and Triglyceride,ScienceConcept,PHYSIOLOGY
+Muscle Insulin Signaling,ScienceConcept,PHYSIOLOGY
+Body Mass,ScienceConcept,OUTCOME
+Carbohydrate Co-ingestion,ScienceConcept,RECOVERY
+Nutritional Factors,ScienceConcept,RECOVERY
+Isometric Exercise Performance,ScienceConcept,OUTCOME
+Resistance Exercise Recovery,ScienceConcept,RECOVERY
+Glycogen Resynthesis,ScienceConcept,PHYSIOLOGY
+Body Fat,ScienceConcept,OUTCOME
+Intramyocellular Lipid,ScienceConcept,PHYSIOLOGY
+Protein Homeostasis,ScienceConcept,PHYSIOLOGY
+Resistance Training Gains,ScienceConcept,OUTCOME
+Fat Free Mass,ScienceConcept,OUTCOME
+Resistance Exercise Performance,ScienceConcept,OUTCOME
+Protein Kinetics,ScienceConcept,PHYSIOLOGY
+Muscle Protein Anabolism,ScienceConcept,PHYSIOLOGY
+Blast Growth Factor,ScienceConcept,PHYSIOLOGY
+Performance Improvement,ScienceConcept,OUTCOME
+Performance Output,ScienceConcept,OUTCOME
+Strength Output,ScienceConcept,OUTCOME
+Muscle Adapts,ScienceConcept,OUTCOME
+Greater Muscle Bulk,ScienceConcept,OUTCOME
+Protein Synthesis Exceeds Breakdown,ScienceConcept,PHYSIOLOGY
+Sarcomeres In Series,ScienceConcept,PHYSIOLOGY
+Sarcomere Length,ScienceConcept,PHYSIOLOGY
+Increases in Protein Synthesis,ScienceConcept,PHYSIOLOGY
+Growth and Differentiation,ScienceConcept,PHYSIOLOGY
+JNK,ScienceConcept,PHYSIOLOGY
+Hypertrophic Effectors,ScienceConcept,MECHANISM
+Satellite Cell Differentiation,ScienceConcept,MECHANISM
+Hormonal Alterations,ScienceConcept,PHYSIOLOGY
+Response to Resistance Exercise,ScienceConcept,OUTCOME
+Osmotic Changes,ScienceConcept,PHYSIOLOGY
+Muscular Atrophy,ScienceConcept,OUTCOME
+Glycogen Storage Capacity,ScienceConcept,PHYSIOLOGY
+Excitation Coupling,ScienceConcept,MECHANISM
+Increased Fiber Degradation,ScienceConcept,PHYSIOLOGY
+Anabolic Hormonal Response,ScienceConcept,PHYSIOLOGY
+Muscle Pump,ScienceConcept,MECHANISM
+Extracellular Pressure Gradient,ScienceConcept,PHYSIOLOGY
+Phosphocreatine System,ScienceConcept,PHYSIOLOGY
+Greater Muscle Tension,ScienceConcept,MECHANISM
+Acute GH Release,ScienceConcept,PHYSIOLOGY
+Acute Testosterone Levels,ScienceConcept,PHYSIOLOGY
+Greater Recovery,ScienceConcept,RECOVERY
+Muscular Metabolic Stress,ScienceConcept,MECHANISM
+Rebound Effect,ScienceConcept,RECOVERY
+Uniform Growth,ScienceConcept,OUTCOME
+Muscle Partitioning,ScienceConcept,PHYSIOLOGY
+Architectural Compartments,ScienceConcept,PHYSIOLOGY
+Larger Testosterone Increases,ScienceConcept,PHYSIOLOGY
+Larger GH Increases,ScienceConcept,PHYSIOLOGY
+Underdeveloped Muscles,ScienceConcept,OUTCOME
+Differing Activation Patterns,ScienceConcept,MECHANISM
+Over 200 Muscles,ScienceConcept,
+full recovery of strength,ScienceConcept,RECOVERY
+metabolic stress,ScienceConcept,MECHANISM
+mechanical tension,ScienceConcept,MECHANISM
+satisfactory compromise,ScienceConcept,
+rest intervals,ScienceConcept,TRAINING_VARIABLE
+anabolic processes,ScienceConcept,PHYSIOLOGY
+muscular performance,ScienceConcept,OUTCOME
+maximum force capacity,ScienceConcept,OUTCOME
+increased capillary density,ScienceConcept,PHYSIOLOGY
+improved mitochondrial capacity,ScienceConcept,PHYSIOLOGY
+Greater Hypoxia,ScienceConcept,PHYSIOLOGY
+Metabolic Buildup,ScienceConcept,MECHANISM
+GH Levels,ScienceConcept,PHYSIOLOGY
+Greater Number of MUs,ScienceConcept,MECHANISM
+Potential for Overtraining,ScienceConcept,RECOVERY
+Resting IGF-1,ScienceConcept,PHYSIOLOGY
+Resting Testosterone,ScienceConcept,PHYSIOLOGY
+muscle tension,ScienceConcept,MECHANISM
+6–12 reps,ScienceConcept,TRAINING_VARIABLE
+60–90 seconds,ScienceConcept,TRAINING_VARIABLE
+anabolic milieu,ScienceConcept,PHYSIOLOGY
+fast to moderate speeds,ScienceConcept,TRAINING_VARIABLE
+slower speeds,ScienceConcept,TRAINING_VARIABLE
+higher-volume overreaching,ScienceConcept,PROGRAMMING
+optimal muscle tissue,ScienceConcept,
+Regional Muscle Hypertrophy,ScienceConcept,OUTCOME
+Increased Skeletal Muscle Mass,ScienceConcept,OUTCOME
+Muscle IGF-I Concentrations,ScienceConcept,PHYSIOLOGY
+IGF-I Induced Hypertrophy,ScienceConcept,PHYSIOLOGY
+c-Jun Activity,ScienceConcept,PHYSIOLOGY
+c-Jun Pathway,ScienceConcept,PHYSIOLOGY
+necessary stimulus,ScienceConcept,MECHANISM
+Isometric Force,ScienceConcept,MECHANISM
+Hormone Levels,ScienceConcept,PHYSIOLOGY
+IGF-I mRNA Expression,ScienceConcept,PHYSIOLOGY
+Muscle Power,ScienceConcept,OUTCOME
+Strength Loss,ScienceConcept,OUTCOME
+Growth Factor Responses,ScienceConcept,PHYSIOLOGY
+Electromyographic Analysis,ScienceConcept,MECHANISM
+Molecular Determinants,ScienceConcept,PHYSIOLOGY
+Voluntary Isotonic Lengthening,ScienceConcept,MECHANISM
+Hormone Status,ScienceConcept,PHYSIOLOGY
+Changes in Muscle Mass,ScienceConcept,OUTCOME
+Resistance Exercise Sets,ScienceConcept,TRAINING_VARIABLE
+Resistance Exercise Programs,ScienceConcept,PROGRAMMING
+Multiple-Set Programs,ScienceConcept,PROGRAMMING
+Desmin and Actin,ScienceConcept,PHYSIOLOGY
+Growth Hormone Treatment,ScienceConcept,PHYSIOLOGY
+selection of exercises,ScienceConcept,PROGRAMMING
+training adaptations,ScienceConcept,OUTCOME
+work performed,ScienceConcept,TRAINING_VARIABLE
+the work,ScienceConcept,TRAINING_VARIABLE
+volume and intensity,ScienceConcept,TRAINING_VARIABLE
+training sessions,ScienceConcept,TRAINING_VARIABLE
+training response,ScienceConcept,OUTCOME
+specific muscle groups,ScienceConcept,
+greater stimulus,ScienceConcept,MECHANISM
+performance improvement,ScienceConcept,OUTCOME
+force production,ScienceConcept,MECHANISM
+progression,ScienceConcept,PROGRAMMING
+desired velocity,ScienceConcept,TRAINING_VARIABLE
+Specific Adaptations,ScienceConcept,OUTCOME
+Target Physical Capacities,ScienceConcept,OUTCOME
+Time Dimension,ScienceConcept,
+Specific Training Goals,ScienceConcept,PROGRAMMING
+Smallest Planning Unit,ScienceConcept,PROGRAMMING
+three phases,ScienceConcept,PROGRAMMING
+fatigue,ScienceConcept,RECOVERY
+adaptation level,ScienceConcept,OUTCOME
+alarm phase,ScienceConcept,RECOVERY
+resistance stage,ScienceConcept,
+athletic preparedness,ScienceConcept,OUTCOME
+Physiological System,ScienceConcept,PHYSIOLOGY
+Resistance Involved,ScienceConcept,TRAINING_VARIABLE
+Core Stability,ScienceConcept,OUTCOME
+Balance and Stability,ScienceConcept,OUTCOME
+Lumbar Spine Injury,ScienceConcept,RECOVERY
+Low-Back Pain,ScienceConcept,RECOVERY
+Position Statement,ScienceConcept,
+Musculotendinous Strains,ScienceConcept,MECHANISM
+Sports Injury,ScienceConcept,
+Barbell Hang Clean,ScienceConcept,EXERCISE
+Explosive Lifting,ScienceConcept,EXERCISE
+Triceps Strength,ScienceConcept,OUTCOME
+Hips and Legs,ScienceConcept,EXERCISE
+Explosive Movement,ScienceConcept,MECHANISM
+Bar Acceleration,ScienceConcept,MECHANISM
+Barbell Push Press,ScienceConcept,EXERCISE
+Back Arching,ScienceConcept,MECHANISM
+Barbell,ScienceConcept,
+Body Position,ScienceConcept,MECHANISM
+Upper Back Strength,ScienceConcept,OUTCOME
+Pull-Up Performance,ScienceConcept,OUTCOME
+Thigh Adductors,ScienceConcept,
+Muscles,ScienceConcept,PHYSIOLOGY
+Ligaments,ScienceConcept,PHYSIOLOGY
+Tendons,ScienceConcept,PHYSIOLOGY
+Keeping Torso Erect,ScienceConcept,TRAINING_VARIABLE
+Torso,ScienceConcept,
+Muscles Surrounding Knee,ScienceConcept,PHYSIOLOGY
+Bar Position,ScienceConcept,TRAINING_VARIABLE
+Leg Strength,ScienceConcept,OUTCOME
+Lift Performance,ScienceConcept,OUTCOME
+Heel Positioning,ScienceConcept,TRAINING_VARIABLE
+Knee Alignment,ScienceConcept,
+Lift Efficiency,ScienceConcept,MECHANISM
+hamstring strength,ScienceConcept,OUTCOME
+hip strength,ScienceConcept,OUTCOME
+leg strength,ScienceConcept,OUTCOME
+upper pectoral strength,ScienceConcept,OUTCOME
+back arching,ScienceConcept,EXERCISE
+elbow position,ScienceConcept,
+muscle control,ScienceConcept,MECHANISM
+stability during lift,ScienceConcept,MECHANISM
+strength and stability,ScienceConcept,OUTCOME
+triceps strength,ScienceConcept,OUTCOME
+bench contact,ScienceConcept,EXERCISE
+strength,ScienceConcept,OUTCOME
+Force Absorption,ScienceConcept,MECHANISM
+Eccentric Stretch,ScienceConcept,MECHANISM
+Concentric Shortening,ScienceConcept,MECHANISM
+General Strength Gains,ScienceConcept,OUTCOME
+Injury Likelihood,ScienceConcept,
+Dynamic Environment,ScienceConcept,
+structural changes,ScienceConcept,PHYSIOLOGY
+functional changes,ScienceConcept,OUTCOME
+exercise outcomes,ScienceConcept,OUTCOME
+injury risks,ScienceConcept,RECOVERY
+sports injuries,ScienceConcept,RECOVERY
+nutrient effects,ScienceConcept,PHYSIOLOGY
+tissue growth,ScienceConcept,PHYSIOLOGY
+recovery after training,ScienceConcept,RECOVERY
